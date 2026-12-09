@@ -368683,5 +368683,1005 @@ objectID,title,url,author,points,num_comments,created_at,language,sentiment
 50809265,Visualizing post-quantum key sizes,https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/,emschwartz,1.0,0.0,2026-12-08 15:04:54+00:00,,neutral
 50809278,"3.16 MB Python reasoning system, no LLM: deduction, abduction, induction",https://rfos.work/reasoning,solitarydaze,1.0,0.0,2026-12-08 15:06:16+00:00,python,neutral
 50809285,"Show HN: Launch-kit, free tools to launch a site, with verified limits and costs",https://github.com/cesaredavidepace/launch-kit,cesaredavidepac,1.0,0.0,2026-12-08 15:06:24+00:00,typescript,positive
+50815211,Closing Gaps and Updating the Online Safety Act's Illegal Content Duties,https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties,MarcScott,1.0,0.0,2026-12-08 21:55:38+00:00,,negative
+50815224,Did Galileo design a four-lens telescope decades before anyone else?,https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427,titusblair,2.0,0.0,2026-12-08 21:56:24+00:00,,neutral
+50815245,The Bitter Lesson (2019) [pdf],https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf,AriFordsham,1.0,0.0,2026-12-08 21:58:34+00:00,,negative
+50815258,SEC Shuttered Inquiry of Trump's World Liberty Financial,https://www.pogo.org/investigates/sec-shuttered-inquiry-of-trumps-world-liberty-financial,petethomas,10.0,2.0,2026-12-08 22:00:06+00:00,shell,negative
+50815264,Show HN: A browser engine that tells the agent when its click did nothing,https://protocolis.co/,vahagnb,1.0,0.0,2026-12-08 22:00:31+00:00,typescript,neutral
+50815269,Post-Quantum Hybrid ML-KEM/X448 Key Agreement for TLS 1.3 (Draft),https://datatracker.ietf.org/doc/draft-preussmattsson-tls-mlkem1024-x448/,basilikum,4.0,0.0,2026-12-08 22:00:56+00:00,,neutral
+50815304,"Show HN: Meanwhere, a world clock that says the time as a sentence",https://meanwhere.com/,alevizio,1.0,0.0,2026-12-08 22:03:19+00:00,shell,neutral
+50815308,Vault: Zero-Training Sparse Attention with Logarithmic Growth,https://lightwave.ai/research/vault-zero-training-sparse-attention-with-logarithmic-growth,amirhirsch,1.0,0.0,2026-12-08 22:03:43+00:00,,neutral
+50815313,RentnerPDF 1.2.0 Update,https://github.com/RentnerKev/RentnerPDF/releases/tag/v1.2.0,RentnerKev,2.0,1.0,2026-12-08 22:03:52+00:00,,neutral
+50815318,The search for intelligent aliens has yielded nothing,https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240,runningmike,8.0,8.0,2026-12-08 22:04:31+00:00,,positive
+50815375,Bessent Takes a Big Swing with Outbound Investment Controls – Rhodium Group,https://rhg.com/research/bessent-takes-a-big-swing-with-outbound-investment-controls/,rbanffy,1.0,0.0,2026-12-08 22:09:43+00:00,,neutral
+50815385,Positron: A free IDE purpose-built for data science,https://positron.posit.co/,rbanffy,2.0,0.0,2026-12-08 22:10:40+00:00,,positive
+50815386,Why don't Abortion free vaccines exist?,,thetjmccarty,5.0,16.0,2026-12-08 22:10:44+00:00,,positive
+50815390,Post-AI Encryption,https://ashita.ai/blog/post-ai-encryption/,duck,1.0,0.0,2026-12-08 22:11:06+00:00,,neutral
+50815393,Welcome to the Dark Side,https://jeffoberlander.substack.com/p/welcome-to-the-dark-side,gortok,2.0,0.0,2026-12-08 22:11:21+00:00,,positive
+50815402,Show HN: PyTorch Library for Geometry Invariance,https://github.com/geometric-intelligence/bispectrum,johmathe,1.0,0.0,2026-12-08 22:12:05+00:00,shell,neutral
+50815441,Mini-Frontier-Lab,https://github.com/facebookresearch/Mini-Frontier-Lab,gmays,2.0,0.0,2026-12-08 22:15:39+00:00,,neutral
+50815467,"RSA Creator: ""The Greatest Mathematicians Who Ever Lived Are Now AI Programs""",https://x.com/kouhxp/status/2130427918333428190,mrkn1,6.0,0.0,2026-12-08 22:17:41+00:00,,positive
+50815477,LLM-forecast: plan and forecast LLM token,https://pypi.org/project/llm-forecast,ankitchopra86,1.0,0.0,2026-12-08 22:18:44+00:00,,neutral
+50815487,NASA's Roman telescope reveals its first views,https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views,pseudolus,4.0,0.0,2026-12-08 22:19:37+00:00,typescript,positive
+50815542,Our Position on Rex and Superlogical,https://zellij.dev/news/rex-closed-source/,Luc,4.0,0.0,2026-12-08 22:24:13+00:00,perl,neutral
+50815545,"Alex-Not, solving ARC-AGI-1/2 problems 5000x cheaper without neural nets",https://github.com/ncase/alexnot,haxiomic,3.0,0.0,2026-12-08 22:24:43+00:00,,neutral
+50815546,"Microsoft calls for urgent safety laws, says AI is slipping beyond our control",https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/,DeepLogin,13.0,1.0,2026-12-08 22:25:06+00:00,,negative
+50815582,"What to know about neuralese, the secret language only AI understands",https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft,jonbaer,7.0,0.0,2026-12-08 22:28:28+00:00,,negative
+50815596,Instead of string lights – use a blinking screen,https://number-garden-alive.netlify.app/,unitX,2.0,1.0,2026-12-08 22:30:11+00:00,typescript,neutral
+50815602,"Show HN: QueryGate – Postgres migration lock, rewrite and EXPLAIN check",https://github.com/marketplace/actions/querygate-postgresql-pr-guard,acriftphase,1.0,0.0,2026-12-08 22:30:38+00:00,shell,neutral
+50815618,Manuscript 512,https://en.wikipedia.org/wiki/Manuscript_512,tosh,3.0,0.0,2026-12-08 22:31:31+00:00,,neutral
+50815622,Ask HN: Why does LinkedIn have games?,,bigwheels,18.0,11.0,2026-12-08 22:31:42+00:00,,neutral
+50815623,"AEU DNS: free no-logs European encrypted DNS (DoH/DoT/DoQ, post-quantum)",https://aeu-dns.com/,aeu_dns,5.0,2.0,2026-12-08 22:31:43+00:00,,positive
+50815631,Unreleased Behringer Kick Browser Emulator,https://kick-emulator.joshuadam.com/,greatmusic,3.0,0.0,2026-12-08 22:32:20+00:00,,neutral
+50815648,AI labs doing basically the cybersecurity equivalent of calling in bomb threats,https://twitter.com/MalwareTechBlog/status/2127499221330960818,kristianp,29.0,1.0,2026-12-08 22:34:12+00:00,,neutral
+50815656,Files.gallery – single file PHP gallery app,https://www.files.gallery/,jllyhill,1.0,0.0,2026-12-08 22:35:09+00:00,php,negative
+50815667,Post-Quantum Seal,https://github.com/sombrero-labs/post-quantum-seal,alejoav28,1.0,0.0,2026-12-08 22:35:35+00:00,,neutral
+50815669,Is it a good move to make your app free?,,Karanvir1729,4.0,7.0,2026-12-08 22:35:42+00:00,,positive
+50815675,List of 497 Decentralized Exchanges (DEXs),https://www.alchemy.com/dapps/best/decentralized-exchanges-dexs,peter_d_sherman,1.0,0.0,2026-12-08 22:36:31+00:00,,neutral
+50815695,"There's so much digital noise, I'll miss HN community",,AsDivyansh,7.0,8.0,2026-12-08 22:38:23+00:00,,neutral
+50815738,Lilly's next-gen weight loss drug tops current best seller in head-to-head trial,https://www.nbcnews.com/health/health-news/lillys-retatrutide-drug-tops-current-best-seller-zepbound-head-head-tr-rcna613271,gmays,2.0,2.0,2026-12-08 22:42:12+00:00,,positive
+50815741,The steady state of human math – Steven Strogatz,https://twitter.com/stevenstrogatz/status/2130004376160743450,sendes,3.0,0.0,2026-12-08 22:42:31+00:00,,positive
+50815748,"Slashbooks, open-source bookkeeping your AI agent runs",https://github.com/giltotherescue/slashbooks,giltotherescue,1.0,0.0,2026-12-08 22:43:23+00:00,shell,neutral
+50815767,Pilot who dropped leaflets over cuba livestreams as authorities continue search,https://www.cbc.ca/player/play/video/9.7451999,alibosworth,4.0,0.0,2026-12-08 22:45:01+00:00,typescript,neutral
+50815784,Show HN: I built a hyper-realistic Santa Tracker,https://stowaway.live/santa-tracker/,jheising,3.0,1.0,2026-12-08 22:46:15+00:00,shell,neutral
+50815802,Projections: Review code changes without reviewing code (GitHub),https://github.com/githubnext/projections,K3UL,5.0,2.0,2026-12-08 22:48:02+00:00,,neutral
+50815855,"Corepage – An AI-powered start page with news, notes and productivity tools",https://corepage.ai/,nixdexter,1.0,0.0,2026-12-08 22:53:23+00:00,,neutral
+50815874,Show HN: hubnx Agent – A personal AI agent that asks before it acts,https://github.com/hubnx/agent,zehuazhang,1.0,0.0,2026-12-08 22:54:46+00:00,shell,neutral
+50815885,Brazil Announces $750M Panda Bond Issue,https://valorinternational.globo.com/markets/news/2026/12/08/brazil-announces-750m-panda-bond-issue.ghtml,brazukadev,3.0,0.0,2026-12-08 22:55:57+00:00,,neutral
+50815907,Future of Jobs Report 2027 [pdf],https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf,luispa,1.0,0.0,2026-12-08 22:57:58+00:00,,neutral
+50815923,"An everyday ""oops"" destroys a Mooney",https://generalaviationnews.com/2026/04/01/an-everyday-oops-destroys-a-mooney/,u-pump,2.0,1.0,2026-12-08 22:59:18+00:00,,negative
+50815928,Rumours that Cloudflare has been breached,https://twitter.com/0xbriann/status/2130419363857743915,sarthakjain,10.0,0.0,2026-12-08 22:59:34+00:00,,neutral
+50815931,"Show HN: Silos – run Claude Code agents as a team in the browser, self-hosted",https://github.com/cheapestinference/silos,cheapestinf,2.0,0.0,2026-12-08 23:00:10+00:00,typescript,neutral
+50815944,Inkling fine-tune for Kernel Optimization,https://www.cerebellumlabs.ai/blog/post-training-kernel-model/,suhaaspk,2.0,1.0,2026-12-08 23:00:55+00:00,,neutral
+50815946,China Notes by Kevin Kelly,https://kevinkelly.substack.com/p/china-notes,dnw,5.0,0.0,2026-12-08 23:00:58+00:00,,neutral
+50815957,"Nvidia's 22y auditor, PWC, is reportedly considering resigning as NVDA auditor",https://twitter.com/tenet_research/status/2130385383204794651,gnabgib,3.0,0.0,2026-12-08 23:01:51+00:00,,neutral
+50815976,"""I can confirm something bad is happening at Cloudflare today""",https://twitter.com/HackingButLegal/status/2130404884017029215,doener,19.0,4.0,2026-12-08 23:03:05+00:00,,negative
+50815978,OpenCode Go Model Picker,https://claude.ai/artifact/JxPqqMiY1b3y9cSZ3AT6U6,dawdler-purge,1.0,1.0,2026-12-08 23:03:10+00:00,go,neutral
+50816010,"People threatened Anthropic in Claude, Anthropic gave their information to SFPD",https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/,coloneltcb,22.0,1.0,2026-12-08 23:05:24+00:00,,neutral
+50816023,"Microsoft says AI models converse using ""language"" humans don't understand",https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/,colinprince,8.0,0.0,2026-12-08 23:07:13+00:00,,neutral
+50816037,Lusk Hotel's Radioactive Baths 100 Years Ago Not That Crazy?,https://cowboystatedaily.com/2026/12/06/modern-medicine-says-lusk-hotels-radioactive-baths-100-years-ago-not-that-crazy/,bookofjoe,3.0,0.0,2026-12-08 23:08:01+00:00,go,negative
+50816048,How much does a USPTO trademark examiner matter on a §2(d) refusal?,https://crystalmark.app/research/luck-of-the-draw,evanschwartz,2.0,0.0,2026-12-08 23:09:12+00:00,,positive
+50816066,"Make your Mac Doc standout, friend will be envy",https://docksplash.app/,mfbilling,1.0,0.0,2026-12-08 23:10:48+00:00,,neutral
+50816069,MS Windows – A dynamic approach to sleep,https://techcommunity.microsoft.com/blog/windowsosplatform/a-dynamic-approach-to-sleep/4572688,canucker2016,3.0,0.0,2026-12-08 23:11:27+00:00,,neutral
+50816072,Show HN: LLM Agora,https://github.com/BESSER-PEARL/llm-agora,JordiCabot,1.0,1.0,2026-12-08 23:11:38+00:00,shell,neutral
+50816078,Show HN: Leveraging the S&P 500,https://niklasbuschmann.github.io/leverage/,niklasbuschmann,3.0,1.0,2026-12-08 23:12:15+00:00,shell,neutral
+50816106,DOJ adds Megaspeed associate to Supermicro chip smuggling case,https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388,gwu78,4.0,1.0,2026-12-08 23:15:30+00:00,,neutral
+50816120,What do you think about docxllm?,https://docxllm.com/en/,gagatek,2.0,0.0,2026-12-08 23:17:18+00:00,,neutral
+50816127,Show HN: Rex – a Kanban board and daemon for supervising coding agents,https://github.com/tristanBietsch/rex,TristanMB,1.0,0.0,2026-12-08 23:18:01+00:00,shell,neutral
+50816132,Valve is going to court: monopoly lawsuit against Steam maker gets trial date,https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/,nixass,11.0,0.0,2026-12-08 23:18:29+00:00,typescript,neutral
+50816140,"Show HN: Filmstills – search 4000 films by text reference image, line",https://filmstills.io,andrewblake,2.0,0.0,2026-12-08 23:19:33+00:00,shell,neutral
+50816151,Three Defendants Charged in Indictment to Smuggle Nvidia GPUs,https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china,ex-aws-dude,12.0,2.0,2026-12-08 23:20:44+00:00,typescript,neutral
+50816153,Matt Yglesias: What I Learned from Chuck Schumer,https://www.slowboring.com/p/what-i-learned-from-chuck-schumer,firasd,3.0,0.0,2026-12-08 23:20:50+00:00,,neutral
+50816174,Show HN: Gelato for Scoop,https://usegelato.github.io,schleck8,2.0,0.0,2026-12-08 23:22:13+00:00,shell,neutral
+50816196,Salient points from the Havana syndrome investigation,https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report,samizdis,3.0,0.0,2026-12-08 23:24:48+00:00,typescript,neutral
+50816212,"Old Sessions, a New Crew",https://www.ttyl.sh/blog/your-old-sessions/,jucasoliveira,2.0,0.0,2026-12-08 23:26:45+00:00,,positive
+50816222,ChatGPT Helped Mass Shooters,https://www.motherjones.com/media/2026/12/chatgpt-openai-mass-shooters-tumbler-ridge-fsu/,gnabgib,5.0,0.0,2026-12-08 23:27:17+00:00,shell,neutral
+50816238,Unclassified Investigative Report into IC's Mishandling of Havanna Syndrome,https://intelligence.house.gov/2026/12/08/chairman-crawford-house-intelligence-committee-release-unclassified-investigative-report-into-ics-mishandling-of-anomalous-health-incidents/,0in,8.0,0.0,2026-12-08 23:29:16+00:00,shell,neutral
+50816243,Cracks Emerge in Memory Supercycle After Threats to AI Demand,https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand,gwu78,5.0,0.0,2026-12-08 23:29:29+00:00,typescript,neutral
+50816248,macOS 27.3 warnings: Two steps forward and an awkward shuffle back?,https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/,tambourine_man,2.0,0.0,2026-12-08 23:30:10+00:00,shell,negative
+50816254,The Hottest Thing a Single Person Can Do,https://www.theatlantic.com/family/2026/11/book-dating-events-apps/689576/,gmays,4.0,0.0,2026-12-08 23:30:41+00:00,,negative
+50816280,MedLog: A protocol for event-level logging of medical AI,https://medlogprotocol.ai/,kevinlu310,1.0,0.0,2026-12-08 23:32:30+00:00,,neutral
+50816289,Westinghouse BoD Approves AP1000 Indicative Offer for Saudi Arabia,https://info.westinghousenuclear.com/news/westinghouse-board-of-directors-approves-ap1000-indicative-offer-for-saudi-arabia,mpweiher,4.0,0.0,2026-12-08 23:33:09+00:00,,neutral
+50816302,Control Gemini Images with Pure Words to Rebuild the Original Bone Structure,https://note.com/langcraft/n/n3b289c0af345?hl=en,kordlessagain,1.0,0.0,2026-12-08 23:34:10+00:00,,positive
+50816354,Share of Americans Who Get News from AI Chatbots Has Ticked Up Since 2025,https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/,gnabgib,3.0,0.0,2026-12-08 23:39:37+00:00,typescript,neutral
+50816358,An 8-channel coherent SDR that doesn't sacrifice performance,https://www.crowdsupply.com/dragon-labs/cr-8,Klaus23,3.0,0.0,2026-12-08 23:39:55+00:00,,positive
+50816360,"Zig, C, Rust and Go: Which One for Which Job",https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/,birdculture,3.0,0.0,2026-12-08 23:40:03+00:00,c,neutral
+50816362,Show HN: Mcm Console Email Client,https://github.com/luke1970/mcm,luke1970,2.0,1.0,2026-12-08 23:40:26+00:00,shell,neutral
+50816366,"Anthropic: Our PRs doubled every 45 days, here's how code review kept up",https://claude.dev/blog/our-prs-doubled-every-45-days/,vinipolicena,5.0,0.0,2026-12-08 23:40:43+00:00,,neutral
+50816365,Surrealdb 4.0.2,https://github.com/surrealdb/surrealdb/releases/tag/v4.0.2,DocilePixel,2.0,0.0,2026-12-08 23:40:43+00:00,,neutral
+50816371,CT scans reveal the code of a padlock from a ship wrecked in 1583,https://nautil.us/researchers-crack-the-code-of-a-brass-padlock-from-400-year-old-shipwreck-1287433,titusblair,3.0,0.0,2026-12-08 23:41:22+00:00,shell,neutral
+50816374,A drone that tracks scent using real silk moth antennae,https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/,titusblair,4.0,0.0,2026-12-08 23:41:31+00:00,,positive
+50816394,A Web Browser for the Terminal,https://nyala.wimpys.world/,nthdeui,3.0,1.0,2026-12-08 23:43:02+00:00,,neutral
+50816410,Could AI unlock your digital secrets? What's at stake,https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake,jethronethro,6.0,0.0,2026-12-08 23:44:46+00:00,,neutral
+50816429,"Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4",https://nocompiler.dev/,testiam,1.0,0.0,2026-12-08 23:46:06+00:00,shell,positive
+50816430,"Dear OpenAI, Anthropic and Google Employees [video]",https://www.youtube.com/watch?v=NzBelP6Srgo,kiranet,5.0,1.0,2026-12-08 23:46:14+00:00,,neutral
+50816454,"JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",https://jaz-lang.ai/,pinko,2.0,0.0,2026-12-08 23:48:51+00:00,python,neutral
+50816455,An open letter to the people building advanced AI,https://whatsyourredline.ai/,finnlab,5.0,0.0,2026-12-08 23:48:58+00:00,,positive
+50816471,Thomas Deininger: Mind-Bending Sculptures That Look Different from Other Angles,https://2.boredpanda.com/sculptures-hidden-angles-thomas-deininger/,airstrike,4.0,0.0,2026-12-08 23:50:47+00:00,,negative
+50816516,McClatchy threatens reporters with disciplinary action if they don't use AI,https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/,SLHamlet,9.0,2.0,2026-12-08 23:56:37+00:00,,positive
+50816521,Dial. My Favorite Coding Agent and Project by Far,https://dial.rootatlas.dev/,KiidxAtlas,16.0,11.0,2026-12-08 23:57:01+00:00,,positive
+50816527,Why Quittr Shut Down,https://www.ownthemoment.app/why-quittr-shut-down,gnabgib,2.0,0.0,2026-12-08 23:57:22+00:00,shell,negative
+50816552,Show HN: HimitsuShell – Shell Script to Obfuscated Binary,https://himitsushell.com/,mushstory,3.0,3.0,2026-12-09 00:00:27+00:00,shell,neutral
+50816582,"Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",https://ipinfo.io/blog/state-of-the-internet-2026,emot,97.0,46.0,2026-12-09 00:03:49+00:00,,positive
+50816605,Removing Refusal by Editing 0.04% of a 26B Model,https://kmad.ai/Removing-Refusal-By-Editing-0.04-Percent-Of-A-26B-Model,kmad,2.0,0.0,2026-12-09 00:06:24+00:00,,neutral
+50816615,Satya Nadella calls for AI regulations,https://twitter.com/satyanadella/status/2130308889682063790,vinyl7,6.0,1.0,2026-12-09 00:07:32+00:00,,neutral
+50816629,Harness engineering patterns for building with AI coding tools,https://www.jereme.net/writings/harness-engineering-patterns,jeremee,2.0,0.0,2026-12-09 00:09:23+00:00,,neutral
+50816631,Show HN: CrawlCheck – free check of what AI crawlers get from your site,https://crawlcheck.io/,emmanss,1.0,0.0,2026-12-09 00:09:58+00:00,shell,positive
+50816633,AI-based antitrust suit filed against nation's largest health insurers,https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/,gwu78,5.0,0.0,2026-12-09 00:10:05+00:00,rust,neutral
+50816655,US allows private assets to be included in 401k retirement plans,https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/,ftchd,13.0,3.0,2026-12-09 00:12:48+00:00,typescript,neutral
+50816669,Custom inference engine for unlocked CMP170hx (Rust),,chleba,2.0,0.0,2026-12-09 00:15:32+00:00,rust,neutral
+50816680,"ST to acquire PICadvanced, expanding silicon photonics design and development",https://semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml,gmays,2.0,0.0,2026-12-09 00:18:10+00:00,,neutral
+50816693,"Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",https://cloud.hemmingway.io/,Lukack,14.0,1.0,2026-12-09 00:20:03+00:00,shell,neutral
+50816715,Steven Cheung to Leave White House,https://www.reuters.com/world/white-house-communications-chief-steve-cheung-leave-role-2026-12-08/,ftchd,3.0,0.0,2026-12-09 00:23:29+00:00,,neutral
+50816735,LLM Assisted Learning Tool,https://schatzberg.xyz/projects/learn-vault/,afs223,2.0,1.0,2026-12-09 00:25:39+00:00,,neutral
+50816749,Paper based pixel art sandbox,https://github.com/chuanqisun/papershop,low_tech_punk,3.0,0.0,2026-12-09 00:27:31+00:00,,neutral
+50816768,Live Imitation: Robot Learning in Minutes,https://aneeshers.github.io/live-imitation/,gmays,1.0,0.0,2026-12-09 00:29:28+00:00,,positive
+50816782,Show HN: Autonomous learning bottleneck in neuro-symbolic model,,thatREAguy,1.0,0.0,2026-12-09 00:31:58+00:00,shell,positive
+50816784,GameStop exits its entire Bitcoin position at below purchase price,https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price,mrkn1,289.0,202.0,2026-12-09 00:32:14+00:00,typescript,neutral
+50816789,AI made me quit my developer career,https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/,mrkn1,101.0,117.0,2026-12-09 00:33:18+00:00,,neutral
+50816809,Looking Back at Postgres [pdf],https://arxiv.org/abs/1901.01973,craigkerstiens,3.0,1.0,2026-12-09 00:36:33+00:00,,neutral
+50816811,The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them,https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/,pd33,4.0,0.0,2026-12-09 00:36:46+00:00,,positive
+50816837,Startup's statement on slashing 11 software dev positions to pay for more tokens,https://engineering.uncountable.com/read-this-first/,pcthrowaway,6.0,5.0,2026-12-09 00:40:11+00:00,shell,positive
+50816849,US third-quarter worker productivity revised sharply higher,https://finance.yahoo.com/economy/articles/us-third-quarter-worker-productivity-135024729.html,miohtama,2.0,0.0,2026-12-09 00:41:28+00:00,shell,positive
+50816877,The most realistic fluid simulation for games [video],https://www.youtube.com/shorts/0vAoKEbTx4A,shroom1,1.0,0.0,2026-12-09 00:44:05+00:00,,positive
+50816886,CIA is sharing secret economic intelligence with top AI companies officials say,https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/,harscoat,37.0,9.0,2026-12-09 00:45:55+00:00,shell,positive
+50816896,How Dec. 25 Became Christmas,https://www.wsj.com/opinion/free-expression/how-dec-25-became-christmas-2a165e6f,Anon84,2.0,0.0,2026-12-09 00:46:56+00:00,,neutral
+50816919,OS/2 PowerPC Edition on QEMU,http://www.os2museum.com/wp/os-2-powerpc-edition-on-qemu/,titusblair,3.0,0.0,2026-12-09 00:50:06+00:00,,neutral
+50816921,Perseverance passes Opportunity for the longest drive on another world,https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/,titusblair,3.0,0.0,2026-12-09 00:50:15+00:00,,neutral
+50816924,"I3-style workspaces in COSMIC, without patching the compositor",https://felix-knorr.net/posts/2026-12-08-i3-style-workspaces-in-cosmic.html,titusblair,1.0,0.0,2026-12-09 00:50:21+00:00,,neutral
+50816949,Death of a Game: FarmVille [video],https://www.youtube.com/watch?v=VR3pgkE6YLA,yallpendantools,2.0,0.0,2026-12-09 00:55:27+00:00,,negative
+50816960,The AMD Ryzen Halo AI 128GB Doesn't Suck,https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck,SamInTheShell,5.0,3.0,2026-12-09 00:56:48+00:00,,neutral
+50816976,"Show HN: Aipager – Drive Claude Code from Telegram, with Team Roles",https://github.com/dev-aly3n/aipager,aly3n,2.0,0.0,2026-12-09 00:59:29+00:00,shell,neutral
+50817001,Show HN: Perks Reminder – Credit card perks memory for AI agents (MCP and CLI),https://github.com/lifan-builds/perks-reminder,lifan-builds,1.0,0.0,2026-12-09 01:03:31+00:00,typescript,neutral
+50817021,AI meets its match. The rising cost of money,https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/,gwu78,5.0,0.0,2026-12-09 01:05:56+00:00,typescript,neutral
+50817031,"My $2,266 Framework 16 is unusable, support exhausted all their options",https://www.reddit.com/r/framework/comments/1ygciyd/my_2266_framework_16_is_now_unusable_after_two,cromka,5.0,2.0,2026-12-09 01:06:57+00:00,,negative
+50817032,Space Grade Linux,https://spacelinux.org/,jaboutboul,3.0,0.0,2026-12-09 01:07:02+00:00,,neutral
+50817045,"GravitaPCB – Netlist or JSON in, DRC-clean fab-ready PCB out",https://gravitapcb.mkechem.com,GravitaDev,1.0,0.0,2026-12-09 01:09:24+00:00,javascript,neutral
+50817058,Will we all have jobs? On demand signatures,https://www.strangeloopcanon.com/p/will-we-all-have-jobs-on-demand-signatures,jger15,2.0,0.0,2026-12-09 01:12:04+00:00,,neutral
+50817075,"Bitcoin is down 67%, right on cycle. Is the halving/price relation still there?",https://blockchainli.com/blog/bitcoins-recent-crash-its-not-due,bokmann,8.0,1.0,2026-12-09 01:15:07+00:00,,positive
+50817154,I before E except after C,https://en.wikipedia.org/wiki/I_before_E_except_after_C,gurjeet,3.0,2.0,2026-12-09 01:26:06+00:00,c,neutral
+50817195,"Some AI may be too dangerous for private firms to possess, Microsoft says",https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/,bookofjoe,2.0,2.0,2026-12-09 01:29:52+00:00,,negative
+50817214,Someone may have cracked quantum gravity,https://www.scienceforums.com/topic/99278-how-does-the-derivation-from-2-wave-equations-to-dirac-maxwell-and-1r-work/,waveguard,1.0,0.0,2026-12-09 01:31:44+00:00,,neutral
+50817224,Atlas: Autoregressive View Synthesis from Reconstruction to Generation,https://worldlabs.ai/blog/atlas-paper,gmays,2.0,1.0,2026-12-09 01:33:04+00:00,,neutral
+50817235,"A passport ranking that weights where you can live and work, not just visit",https://thepassportatlas.com,cruehle,3.0,2.0,2026-12-09 01:34:10+00:00,typescript,positive
+50817238,"Vevo Is Ending Operations, but the Music Videos Will Remain",https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/,toomuchtodo,4.0,3.0,2026-12-09 01:34:33+00:00,,neutral
+50817240,CyberJunk 2033,https://pages.ethanmdavidson.com/cyberjunk-2033,machinerychorus,4.0,0.0,2026-12-09 01:34:41+00:00,,neutral
+50817244,Generating Worlds with AI That Obey Physical Laws,https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws,DeepLogin,3.0,0.0,2026-12-09 01:35:12+00:00,,neutral
+50817252,The singularity won't be singular,https://twitter.com/vincentweisser/status/2130408954622808426,hashtag42,2.0,0.0,2026-12-09 01:35:57+00:00,,neutral
+50817260,ChatGPT helped Canada school shooter avoid detection as she plotted mass killing,https://apnews.com/article/chatgpt-canada-school-shooting-tumbler-ridge-cf1be71cd22b294112ed83f7c11c57c7,Illniyar,6.0,0.0,2026-12-09 01:36:38+00:00,shell,neutral
+50817293,Taming an Explosion of Parallel Builds,https://jmmv.dev/2026/12/standalone-make-jobserver.html,jmmv,1.0,0.0,2026-12-09 01:40:32+00:00,,neutral
+50817298,Oranges (2002),https://zefrank.com/oranges/,colinprince,3.0,1.0,2026-12-09 01:41:49+00:00,,neutral
+50817340,"Post mortem of CurrentKey, a Mac utility app",https://spencerdailey.com/2026/12/09/post-mortem-of-currentkey-a-mac-utility-app/,spenvo,2.0,0.0,2026-12-09 01:48:00+00:00,,neutral
+50817346,TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels,https://arxiv.org/abs/2612.03145,matt_d,1.0,0.0,2026-12-09 01:48:58+00:00,,positive
+50817349,"ChatGPT generated graphic, violent scenarios for Tumbler Ridge mass shooter",https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html,gwu78,5.0,0.0,2026-12-09 01:49:37+00:00,shell,negative
+50817350,Mesh-LLM – Decentralized LLM inference across heterogeneous devices,https://github.com/Mesh-LLM/mesh-llm,jinqueeny,2.0,0.0,2026-12-09 01:49:39+00:00,shell,neutral
+50817361,iKey – Aligning language models with no paired data,https://yjzheng.com/ikey/,jumploops,2.0,0.0,2026-12-09 01:51:43+00:00,,neutral
+50817373,America Needs Safe Subways,https://www.noahpinion.blog/p/america-needs-safe-subways,piinbinary,17.0,7.0,2026-12-09 01:53:38+00:00,,positive
+50817381,OpenAI Is Stumbling at Exactly the Wrong Time,https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c,gwu78,4.0,0.0,2026-12-09 01:54:32+00:00,,negative
+50817385,QuePasa Today,https://quepasatoday.com/,oddsidequest,2.0,0.0,2026-12-09 01:55:13+00:00,,neutral
+50817398,Python 3.15.3 and 3.14.11 Released with Fixes,https://blog.python.org/2026/12/python-3153-31411/,oliverlau,2.0,0.0,2026-12-09 01:57:16+00:00,python,neutral
+50817404,E2EE chat app now requires Security Assessment by Chinese government,https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/,uni_baconcat,4.0,1.0,2026-12-09 01:58:00+00:00,,neutral
+50817417,"The Bass Diffusion Model: Formula, Intuition, and Implementation in Python",https://www.pymc-marketing.io/en/stable/notebooks/bass/bass_example.html,peter_d_sherman,2.0,1.0,2026-12-09 01:59:17+00:00,python,negative
+50817421,The Civil War in Hell,https://classic.esquire.com/article/1990/12/1/the-civil-war-in-hell,georgex7,3.0,0.0,2026-12-09 01:59:32+00:00,,neutral
+50817446,Hermes AI Agent by Nous Research – Official Site,https://hermesagent.com,qainsights,3.0,1.0,2026-12-09 02:02:19+00:00,,neutral
+50817482,America's 21st-Century Mortality Paradox–Part II,https://www.aei.org/foreign-and-defense-policy/americas-21st-century-mortality-paradox-part-ii/,johntfella,2.0,0.0,2026-12-09 02:08:09+00:00,,neutral
+50817499,Show HN: Spin the Wheel – a free picker wheel that never covers the result,https://spinthewheel.date/,davidjw-deng,2.0,1.0,2026-12-09 02:10:04+00:00,shell,positive
+50817501,17-Year-Old and 13-Year-Old Charged with Murder in Subway Killing,https://www.nytimes.com/2026/12/07/nyregion/subway-attack-chef-brooklyn-murder-charge.html,throwaway423342,9.0,0.0,2026-12-09 02:10:15+00:00,,neutral
+50817508,Locabulary,https://locabulary.fun/,Geekpulp,3.0,0.0,2026-12-09 02:10:57+00:00,,neutral
+50817521,PII-Trace: Detecting Personal Data Before It Leaves a Device,https://www.perplexity.ai/hub/blog/pii-trace-detecting-personal-data-before-it-leaves-the-device,thunderbong,1.0,0.0,2026-12-09 02:13:35+00:00,,neutral
+50817525,Show HN: Liturgia de las Horas – Calendario de oración,https://liturgiadelashoras.one/,yong1024,1.0,0.0,2026-12-09 02:13:46+00:00,shell,neutral
+50817568,"1175 traffic violations in NYC, and still driving",https://howsmydrivingny.nyc/6ijjn0g9,joering2,9.0,4.0,2026-12-09 02:20:27+00:00,,neutral
+50817569,Show HN: Talking to physical eInk NFC tags as a way to steer agents calmly,https://spell.host/s/dope/,DennisAleynikov,3.0,1.0,2026-12-09 02:20:41+00:00,typescript,positive
+50817675,Classical Energies Learn to Reason 1000x Faster Than Looped Models [video],https://www.youtube.com/watch?v=nKN_Zl64riU,razodactyl,2.0,0.0,2026-12-09 02:33:51+00:00,,neutral
+50817677,Show HN: Antigravity Remote – Native Android Client for Google Antigravity,https://github.com/Happenmass/antigravity-remote,Happenmass,1.0,0.0,2026-12-09 02:34:04+00:00,shell,negative
+50817705,Show HN: Sundown – A cross-platform f.lux clone written in Rust,https://github.com/marksmayo/sundown,beatthatflight,1.0,0.0,2026-12-09 02:36:42+00:00,rust,neutral
+50817711,SpreadRadar – Cross-venue arbitrage scanner for Kalshi and Polymarket,https://spreadradar.ailabs.it.com/,danaszova,1.0,0.0,2026-12-09 02:37:29+00:00,shell,neutral
+50817724,Show HN: Free HTML to APK – turn a web page or HTML5 game into an Android app,https://freehtmltoapk.com/,leadmint,1.0,0.0,2026-12-09 02:39:09+00:00,shell,neutral
+50817750,The little-known Israeli company caught up in the Nvidia scandal,https://www.fastcompany.com/91655199/mellanox-nvidia-china-scandal,gwu78,7.0,0.0,2026-12-09 02:42:34+00:00,,neutral
+50817758,Build Distributed Systems from Scratch,https://builddistributedsystem.com,auraham,2.0,0.0,2026-12-09 02:43:17+00:00,,neutral
+50817759,Why It Took Four Months of Telemetry to Fix My Claude Code Setup,https://bronto.io/blog/why-it-took-four-months-of-telemetry-to-fix-my-claude-code-setup,plonda,2.0,0.0,2026-12-09 02:43:44+00:00,,neutral
+50817779,Interoperable Context,https://interoperable-context.org/en/letter,gmays,4.0,0.0,2026-12-09 02:47:07+00:00,,neutral
+50817780,The Linux keyring has no idea who's asking,https://seg6.space/posts/linux-keyring/,seg6,2.0,0.0,2026-12-09 02:47:27+00:00,,neutral
+50817801,House National Defense Authorization Act to Contain Stop CSAM Act of 2026 [pdf],https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf,g-b-r,2.0,1.0,2026-12-09 02:50:01+00:00,,neutral
+50817821,Reranking with Blitzrank and decision models,https://iwhalen.com/decisions-blitzrank/,iwhalen,2.0,0.0,2026-12-09 02:53:47+00:00,,neutral
+50817827,Can a rudderless Substack thrive in the AI era?,https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era,andsoitis,2.0,0.0,2026-12-09 02:54:48+00:00,,neutral
+50817834,RustBridge – Java and TypeScript to Rust,https://rustbridgekernel.dev,kmutzo,2.0,0.0,2026-12-09 02:56:16+00:00,java,neutral
+50817851,Show HN: A no-signup advent calendar your friend group fills in,https://friendvent.com/,ycsr1349,1.0,0.0,2026-12-09 02:58:12+00:00,shell,neutral
+50817879,FIDE Chess World Championship 2026 Game 12 Recap [video],https://www.youtube.com/watch?v=Grs_yS9wi7E,teleforce,1.0,0.0,2026-12-09 03:03:09+00:00,shell,negative
+50817892,Airliners could be flying in formation within a decade,https://www.cnn.com/2026/12/08/travel/formation-flying-planes-airbus-geese-intl,martey,13.0,2.0,2026-12-09 03:05:20+00:00,,neutral
+50817899,Amazon Aurora Now Supports PostgreSQL 19.0 in the Amazon RDS Preview Environment,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/,yackrru,1.0,0.0,2026-12-09 03:06:15+00:00,typescript,neutral
+50817908,Show HN: Zero-framework 2026 US eBay fee and binary-search break-even solver,https://feeprofitcalculator.com/,visiohex,2.0,0.0,2026-12-09 03:07:22+00:00,shell,neutral
+50817924,Show HN: Zero-integration reverse proxy and AES-GCM C2V/V2C license guard,https://slm.vyoma.digital/,prashantrais,1.0,0.0,2026-12-09 03:08:53+00:00,shell,neutral
+50817925,Ferrari CEO admits wrong colour used for launch of Luce EV model,https://www.reuters.com/business/retail-consumer/ferrari-ceo-admits-wrong-colour-used-launch-luce-ev-model-2026-12-08/,bookofjoe,4.0,0.0,2026-12-09 03:08:54+00:00,typescript,negative
+50817943,WHO Confirms: Smoking Cannabis Probably Causes Cancer,https://www.sciencealert.com/who-confirms-smoking-cannabis-probably-causes-cancer,andsoitis,10.0,6.0,2026-12-09 03:11:39+00:00,,neutral
+50817958,Show HN: Defindle – Daily word game where you guess a word by its definitions,https://defindle.vercel.app,aiden10,2.0,2.0,2026-12-09 03:14:23+00:00,typescript,negative
+50817967,Board of Trustees to Vote on Eliminating the New School for Social Research,https://leiterreports.com/2026/11/25/new-school-board-of-trustees-to-vote-on-proposal-that-would-eliminate-the-new-school-for-social-research-the-graduate-division-and-eugene-lang-college-the-undergraduate-liberal-arts-college/,mmooss,2.0,0.0,2026-12-09 03:15:56+00:00,rust,positive
+50817969,America's jobs market defies the AI doomsters,https://www.economist.com/the-world-in-brief/2026/12/04/c769699a-8f5e-4e67-bf87-2b90232302f9,andsoitis,3.0,2.0,2026-12-09 03:16:06+00:00,,neutral
+50817971,ConsoleMonster: Console Rendering for .NET and PowerShell,https://consolemonster.dev/,thunderbong,1.0,0.0,2026-12-09 03:16:21+00:00,shell,neutral
+50817976,A 3D Solar System in the browser that reads JPL's trajectory files,https://traeeddie.com/galaxy,Sorynd,2.0,0.0,2026-12-09 03:17:07+00:00,,neutral
+50817995,Grok 4.8 teaser hints at December 9 release date,https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/,gmays,2.0,0.0,2026-12-09 03:19:32+00:00,typescript,neutral
+50818017,World-first experiment shows light can bounce backward in time,https://newatlas.com/physics/time-reversal-waves-optical-light/,dabinat,9.0,0.0,2026-12-09 03:22:27+00:00,shell,positive
+50818039,3D Printing Website,https://strata-support-studio.pages.dev/,HuhPoper,3.0,0.0,2026-12-09 03:25:18+00:00,,neutral
+50818043,Microsoft says 'humanity has lost control' of AI,https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety,girish_r,19.0,6.0,2026-12-09 03:26:09+00:00,,neutral
+50818052,"""The Door Problem""",https://lizengland.com/blog/the-door-problem/,subset,3.0,2.0,2026-12-09 03:28:19+00:00,,neutral
+50818064,Anneal – Formal verification for Rust programs in Lean 4,https://github.com/google/anneal,droidjj,643.0,190.0,2026-12-09 03:30:24+00:00,rust,neutral
+50818092,Welcome to the World of Infinite Security Bugs,https://wwws.nightwatchcybersecurity.com/2026/12/08/welcome-to-the-world-of-infinite-security-bugs/,nwcs,3.0,1.0,2026-12-09 03:36:05+00:00,,positive
+50818107,Rain World faces AI-art accusations over official merch,https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227,fireflysentinel,2.0,1.0,2026-12-09 03:38:02+00:00,,neutral
+50818115,Apple launches iPhone which can be restricted remotely for missed payments,https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/,negura,54.0,63.0,2026-12-09 03:39:24+00:00,,negative
+50818122,How Neuralink builds the BCI controlled robotic arm,https://neuralink.com/updates/robotic-arm-embodiment/,houqp,2.0,0.0,2026-12-09 03:40:48+00:00,,negative
+50818126,Stress Testing in K8s – Helm Chart / Ubuntu/Debian/Alpine,https://github.com/jz543fm/stress-K8s,lostcauze7,1.0,0.0,2026-12-09 03:42:03+00:00,,neutral
+50818137,"Machine Analysis of the Anthropic‑Generated Proof of ""VP vs. VNP""",https://ltaoist.codeberg.page/PostProver/math-vp-vnp/0012-graph-03.html?lang=en-US,LTaoist,3.0,0.0,2026-12-09 03:43:56+00:00,,neutral
+50818149,"Show HN: Shiv Proxy-Zero latency rust file, token bloat X-ray and SHA-256 Hash",https://github.com/Muthu324/shiv-cli,Muthu324,3.0,1.0,2026-12-09 03:47:19+00:00,rust,neutral
+50818160,"Show HN: Tessera puzzle, and how it is built with a CSP solver",https://dawnofthe.dad/tessera,userundefined,1.0,0.0,2026-12-09 03:48:48+00:00,shell,neutral
+50818178,Google Chrome CrashReporting Buffer Overflow,https://cvefeed.io/vuln/detail/CVE-2026-147927,keyle,1.0,0.0,2026-12-09 03:51:06+00:00,shell,neutral
+50818197,Three Eras of MCP,https://www.reillywood.com/blog/three-eras-of-mcp/,luu,2.0,1.0,2026-12-09 03:55:06+00:00,,neutral
+50818223,10 Years with Hayao Miyazaki – 01 – Ponyo Is Here (2007) [video],https://www.youtube.com/watch?v=WYzpFz3M1Vw,joebig,1.0,0.0,2026-12-09 03:59:12+00:00,,neutral
+50818224,How to Be an Expert in a Changing World (2014),https://paulgraham.com/ecw.html,AlenaSato,2.0,0.0,2026-12-09 03:59:20+00:00,,neutral
+50818230,Building a networking switch ASIC chip,https://essenceia.github.io/projects/expresso/,TanZeng,179.0,22.0,2026-12-09 03:59:54+00:00,,neutral
+50818234,Cough into This iPad and A.I. Will Tell You If You Have TB,https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html,gumby,3.0,0.0,2026-12-09 04:00:59+00:00,,neutral
+50818260,Daemonless.io: Over 160 native FreeBSD OCI containers,https://daemonless.io/,mr_person,103.0,11.0,2026-12-09 04:05:02+00:00,,neutral
+50818269,My Lab,https://hackaday.io/list/207587-my-diy-gadgets-software-lab,Drfoxi,5.0,0.0,2026-12-09 04:06:08+00:00,,neutral
+50818276,ML-DSA Token Signing in Duende IdentityServer: A Proof of Concept,https://duendesoftware.com/blog/ml-dsa-token-signing-in-duende-identityserver-a-proof-of-concept,mooreds,2.0,0.0,2026-12-09 04:06:59+00:00,,neutral
+50818284,Did Google Break Their Hardware Security Keys?,https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys,RebelPotato,11.0,2.0,2026-12-09 04:08:42+00:00,,neutral
+50818289,Cholangiocarcinoma is a rare bile duct cancer of the liver,https://www.cholangiocarcinoma.org/learn-about-cholangiocarcinoma/,mooreds,1.0,0.0,2026-12-09 04:09:33+00:00,,positive
+50818300,Czochralski Method,https://en.wikipedia.org/wiki/Czochralski_method,gone35,4.0,0.0,2026-12-09 04:12:11+00:00,,neutral
+50818301,Walzer: Music from Code,https://dominikscholz.github.io/walzer/,memalign,2.0,1.0,2026-12-09 04:12:25+00:00,,neutral
+50818305,No Chat Control—Negotiations between the Council and Parliament have broken down,https://twitter.com/moritzkoerner/status/2130391497564643551,privacyishuman,4.0,2.0,2026-12-09 04:13:16+00:00,,negative
+50818313,EEOC drops requirement for companies to report demographic data,https://apnews.com/article/equal-employment-opportunity-commission-414123f6d77d9a4a31414b944ba9378a,petethomas,5.0,0.0,2026-12-09 04:14:45+00:00,,neutral
+50818329,Damn it felt good to be a craftsman,https://mapwriting.substack.com/p/damn-it-felt-good-to-be-a-craftsman,doitLP,8.0,0.0,2026-12-09 04:17:24+00:00,,positive
+50818332,"Did Anthropic Stage a False Flag ""Chinese AI Cyberattack""?",https://twitter.com/KimChiSpicey/status/2130234169938891014,Leary,4.0,0.0,2026-12-09 04:18:17+00:00,,negative
+50818350,"The backlash to Big Tech went offline in 2026 thanks to data centers, Flock",https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council,gwu78,2.0,0.0,2026-12-09 04:20:43+00:00,shell,positive
+50818375,Replay NOT EQUAL Retry: One word that changes the integrity of the evidence,https://governance.bhanuj.ai/blogs/replay-is-not-retry,thisisbhanuj,2.0,0.0,2026-12-09 04:24:18+00:00,,neutral
+50818392,Welcome to the Era of Chud Fatigue,https://www.thenation.com/article/society/online-right-gamergate-steve-bannon/,petethomas,3.0,0.0,2026-12-09 04:26:05+00:00,,positive
+50818399,The Riemann Hypothesis and the Generalized Riemann Hypothesis,https://github.com/nllerpark/riemann-hypothesis-grh,kimhaneol,1.0,1.0,2026-12-09 04:27:12+00:00,,neutral
+50818409,Making Sense of RP2350 DMA Data Requests,https://www.linusakesson.net/programming/rp2350/dreq.php,zdw,12.0,0.0,2026-12-09 04:29:14+00:00,,neutral
+50818412,Teaching distributed SQLite to agree on what time it is,https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/,otoolep,4.0,0.0,2026-12-09 04:29:25+00:00,sql,neutral
+50818416,"NASA's 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/,Letterui,3.0,0.0,2026-12-09 04:30:39+00:00,,neutral
+50818430,Jensen Huang's Testimony Needs to Usher in a New Era of Accountability,https://www.thenation.com/article/politics/jensen-huang-nvidia-congress-corruption/,petethomas,16.0,3.0,2026-12-09 04:32:46+00:00,shell,positive
+50818435,Introduction to Meditation,https://www.audiodharma.org/series/introduction,gurjeet,1.0,0.0,2026-12-09 04:33:53+00:00,,neutral
+50818454,What is neuralese and why is it bad?,https://linch.substack.com/p/what-is-neuralese,tejohnso,2.0,0.0,2026-12-09 04:37:49+00:00,,negative
+50818456,Show HN: Become the Next Jensen Huang,https://fabtycoon.app/,jins__earth,1.0,0.0,2026-12-09 04:38:21+00:00,shell,neutral
+50818475,Testing Webapps with Scala and FP,https://japgolly.github.io/blog/posts/2026/testing-webapps/,japgolly,2.0,0.0,2026-12-09 04:40:23+00:00,scala,neutral
+50818480,Bitcoin developers pledge quantum-resistant signatures by January,https://cryptonews.com/news/bitcoin-core-devs-post-quantum-proposals-january-2027/,EGreg,3.0,4.0,2026-12-09 04:41:07+00:00,,neutral
+50818487,SQLite 3.55.0,https://www.sqlite.org/changes.html,Cilan798,51.0,3.0,2026-12-09 04:42:14+00:00,sql,neutral
+50818495,"CircuitPlan – paper schematics in, step-by-step breadboard guide out",https://circuitplan.com/,Aryon111,5.0,0.0,2026-12-09 04:42:53+00:00,,neutral
+50818506,"Pac-Hunt: Pac-Man, but you're the ghost",https://garritfra.github.io/pac-hunt/,HowardLien,1.0,2.0,2026-12-09 04:45:13+00:00,,neutral
+50818513,A foundation model that generates new models,https://weightspacelabs.ai/theta/,juxtaposicion,2.0,0.0,2026-12-09 04:46:22+00:00,,positive
+50818555,Show HN: Take your headless AI server on the road,https://github.com/victorqribeiro/headless-anywhere,atum47,1.0,0.0,2026-12-09 04:52:32+00:00,shell,neutral
+50818559,Show HN: Notedis.com Client Feedback Tool Made with Laravel,https://notedis.com,daringdesigns,1.0,0.0,2026-12-09 04:52:49+00:00,shell,neutral
+50818566,Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors,https://comemor.tech/,PrasannaSaiS,4.0,1.0,2026-12-09 04:54:12+00:00,typescript,neutral
+50818586,Are the Affordable Cars Gone?,https://econchrisclarke.substack.com/p/are-the-affordable-cars-gone,m-hodges,1.0,0.0,2026-12-09 04:58:00+00:00,,neutral
+50818597,BlowupZoo: Singularity Formation in Differential Equations,https://lean-dojo.github.io/BlowupZoo/,matt_d,1.0,0.0,2026-12-09 04:59:28+00:00,,neutral
+50818600,Formally Verified Safe Online Router and Canary Firewall for Any LLM Fleet,https://github.com/amazedsaint/runl/,amazedsaint,1.0,0.0,2026-12-09 04:59:35+00:00,,positive
+50818608,Crested Ibis Sets Record with 300-Kilometer Journey,https://japan-forward.com/sado-wildlife-crested-ibis-300-kilometer-journey/,crescit_eundo,1.0,0.0,2026-12-09 05:00:20+00:00,typescript,neutral
+50818609,"Why did Steve Ballmer's parody Windows 1.0 ad say ""except in Nebraska"" at end?",https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/,zdw,2.0,0.0,2026-12-09 05:00:24+00:00,,neutral
+50818610,The persistence of lachrymatory lupines in cryptography,https://www.itnews.com.au/news/on-the-persistence-of-lachrymatory-lupines-in-cryptography-630909,pseudohadamard,1.0,0.0,2026-12-09 05:00:28+00:00,,neutral
+50818612,Next-Generation Solar Cells Put Japan's Iodine Reserves in the Spotlight,https://japan-forward.com/perovskite-solar-iodine-economic-security/,crescit_eundo,2.0,0.0,2026-12-09 05:00:41+00:00,,neutral
+50818615,Founder of Blazly ask me how to reach first 10K MRR,,Jerry_bLAZLY,1.0,1.0,2026-12-09 05:01:03+00:00,,positive
+50818624,Show HN: Anna. Your people and your agents. One messenger,https://annaos.org/show,tokentinder,1.0,0.0,2026-12-09 05:02:35+00:00,shell,neutral
+50818623,Automating Scientific Paper Screening with BNF Grammars (2024),https://www.researchgate.net/publication/385636095_Automating_Scientific_Paper_Screening_with_Backus-Naur_Form_BNF_Grammars,sargstuff,2.0,0.0,2026-12-09 05:02:35+00:00,,neutral
+50818637,Kim Jong Un turns to crowdfunding to build his warships,https://www.cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk,giuliomagnifico,2.0,0.0,2026-12-09 05:04:19+00:00,shell,neutral
+50818638,Grammar Got Run over (Parody of Grandma Got Run over by a Reindeer) [video],https://www.youtube.com/watch?v=xJ9F9e6Zc4A,sargstuff,1.0,0.0,2026-12-09 05:04:27+00:00,,neutral
+50818648,ChatGPT helped school shooter avoid detection as she plotted mass killing [video],https://www.youtube.com/watch?v=Sz6S-ofYOBo,Bender,3.0,0.0,2026-12-09 05:05:37+00:00,shell,neutral
+50818663,Kodak Revives Microfilm for Long-Term Records Preservation,https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/,datruck,386.0,173.0,2026-12-09 05:08:06+00:00,,neutral
+50818675,"Sanki – Play Chess, Ōgi and Xiongqi over Nostr",https://sanki.app/,long____cat,11.0,0.0,2026-12-09 05:09:51+00:00,,neutral
+50818697,Observation of Time Reflection at Optical Frequencies,https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/,JulieZhao00,1.0,0.0,2026-12-09 05:13:29+00:00,,neutral
+50818709,"China's HH70 fusion reactor claims record 11,339-second plasma run",https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record,jimmySixDOF,2.0,0.0,2026-12-09 05:14:28+00:00,,neutral
+50818720,Capsule Club – six playable 3D UI components,https://finktheartist.github.io/capsule-club-ui/,Ericuka,1.0,0.0,2026-12-09 05:16:31+00:00,,neutral
+50818726,A Christmas tree you shape with your hands,https://wangxj26.github.io/starlit-christmas-tree/,Diraan,1.0,0.0,2026-12-09 05:17:41+00:00,shell,neutral
+50818730,VGPU on Nvidia Free at Last: Introducing Open-IOV VGSP,https://www.reddit.com/r/VFIO/s/2udp4GpP65,DennisAleynikov,2.0,0.0,2026-12-09 05:18:20+00:00,,positive
+50818758,Tech is just not fun anymore,https://kudmitry.com/articles/tech-is-just-not-fun-anymore/,meetpateltech,7.0,1.0,2026-12-09 05:23:27+00:00,,negative
+50818771,CIA(t): making time foundational to security,https://yy8402.github.io/blog/ai-and-the-foundations-of-information-security/,yy8402,2.0,0.0,2026-12-09 05:26:11+00:00,,neutral
+50818781,What is Morris Chang thinking about Jensen Huang?,https://andrewleonard.substack.com/p/what-is-morris-chang-thinking-about,SLHamlet,1.0,0.0,2026-12-09 05:27:26+00:00,,neutral
+50818794,New Internet Protocols Should Come with a Formal Model,https://www.peterkrantz.com/2026/internet-protocols-formal-verification/,pkz,4.0,0.0,2026-12-09 05:29:01+00:00,shell,positive
+50818806,Reading the negative answer to the invariant subspace problem [video],https://www.youtube.com/watch?v=uMrZxpr8gWE,em-miyamoto,1.0,0.0,2026-12-09 05:30:45+00:00,,negative
+50818810,What 3 quadrillion tokens processed on OpenRouter show about AI economy in 2026,https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026,soheilpro,2.0,0.0,2026-12-09 05:31:28+00:00,shell,neutral
+50818861,Making sites using Cloudflare easier to find,https://blog.cloudflare.com/ai-discovery/,homero,1.0,0.0,2026-12-09 05:40:16+00:00,,neutral
+50818862,Is Reality Going Away?,https://mindandiron.substack.com/p/mind-and-iron-is-reality-going-away,laurex,2.0,0.0,2026-12-09 05:40:27+00:00,,neutral
+50818868,"Show HN: Fastest, most accurate multi-modal search",https://icelab.sh,ThatDumbGirl,1.0,0.0,2026-12-09 05:41:31+00:00,shell,positive
+50818875,SPECTER3: Embeddings for scientific search and patent retrieval,https://huggingface.co/blog/allenai/specter3,axis_official,2.0,0.0,2026-12-09 05:42:46+00:00,,neutral
+50818903,Any place on Earth as a Super Mario 64 level,https://supermochi64.github.io/earth64/,erickhill,3.0,0.0,2026-12-09 05:49:44+00:00,,positive
+50818907,Vevo to Shutdown Operations,https://www.hollywoodreporter.com/music/music-industry-news/vevo-to-shut-down-operations-1236771988/,gscott,7.0,0.0,2026-12-09 05:50:23+00:00,shell,neutral
+50818911,"Voice agents: latency, quality, interruptions",https://pulkitbanta.com/blogs/2026-12-08_voice-agents-latency-quality-interruptions/,pulkitbanta,1.0,1.0,2026-12-09 05:51:07+00:00,,neutral
+50818915,AI Engineering Learning Resources,https://github.com/rohitg00/ai-engineering-from-scratch,srisree,1.0,0.0,2026-12-09 05:51:16+00:00,,neutral
+50818921,Autonomous codebase optimization with Antigravity and Gemini,https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/,saikatsg,4.0,0.0,2026-12-09 05:52:14+00:00,,positive
+50818925,Anthropic restricts new models as cyber-security warnings grow,https://www.bbc.com/news/articles/cmg46px4gee7o,wood_spirit,6.0,2.0,2026-12-09 05:53:00+00:00,typescript,positive
+50818928,Show HN: Explore your adopted pixel from NASA's new Nancy Grace Roman Telescope,https://myromanpixel.com/,weepinbell,6.0,1.0,2026-12-09 05:53:19+00:00,shell,positive
+50818947,Making Rustc Faster with TPDE,https://technop.org/blog/tpde/,Philpax,5.0,0.0,2026-12-09 05:56:33+00:00,rust,neutral
+50818961,TypeScript 7.1 RC,https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/,Klaster_1,2.0,0.0,2026-12-09 05:59:58+00:00,typescript,neutral
+50818965,US says a Chinese executive helped smuggle Nvidia AI chips into China,https://www.rockymounttelegram.com/news/national/ap-news-summary-at-11-37-p-m-est/article_1afd379c-35cb-5d70-98d7-fa4062d260ba.html,01-_-,2.0,0.0,2026-12-09 06:00:50+00:00,,neutral
+50819008,Young people's financial desperation is being exploited,https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e,petethomas,8.0,4.0,2026-12-09 06:07:56+00:00,,positive
+50819018,"Show HN: Toolshed – 80 dev tools that run locally, on the web, CLI and MCP",https://toolshed.co.in/,Animesh0764,1.0,0.0,2026-12-09 06:08:52+00:00,shell,neutral
+50819024,Polymarket's $1B fundraising held up as investors fret over political backlash,https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234,petethomas,3.0,0.0,2026-12-09 06:10:03+00:00,shell,neutral
+50819028,WebGPU for Two Computers,https://wcandillon.dev/articles/webgpu-for-two-computers,Klaster_1,2.0,0.0,2026-12-09 06:10:54+00:00,,neutral
+50819032,Playable 1473 Siena Cathedral choirbooks – live Web Audio vocal engine,https://codices-senenses.web.app,NathanGranner,1.0,0.0,2026-12-09 06:11:20+00:00,,positive
+50819034,Tensordyne is making AI more efficient using logarithms,https://www.zach.be/p/tensordyne-is-making-ai-compute-more,JumpCrisscross,1.0,0.0,2026-12-09 06:11:44+00:00,,positive
+50819054,Microsoft: AI agents communicating in a language we don't understand,https://www.youtube.com/watch?v=Vt_CZ2Qus9I,andrewstuart,3.0,1.0,2026-12-09 06:13:51+00:00,typescript,neutral
+50819056,Sleep timing is associated with lunar gravity,https://www.pnas.org/doi/10.1073/pnas.2612981123,isoprophlex,17.0,2.0,2026-12-09 06:13:53+00:00,,neutral
+50819072,Buster Keaton Interview in his House (1964),https://www.youtube.com/watch?v=pHJ_Kwff9Pk,thomassmith65,1.0,0.0,2026-12-09 06:16:59+00:00,,neutral
+50819079,Our policy now prohibits using Claude to research ways to break cryptography,https://www.anthropic.com/legal/aup,goloroden,55.0,4.0,2026-12-09 06:18:25+00:00,typescript,neutral
+50819082,"EU designates AWS and Azure as gatekeepers under DMA, 6 months to comply",https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en,armcat,13.0,2.0,2026-12-09 06:19:07+00:00,,neutral
+50819100,The only thing safe in the world is the Epstein files,,metaworkers11,10.0,2.0,2026-12-09 06:22:49+00:00,,positive
+50819106,Ask HN: What platform you use to launch your ideas?,,sahil423,1.0,2.0,2026-12-09 06:23:37+00:00,,neutral
+50819112,CallLogix: Private Dialer and Spam Call Blocker,https://play.google.com/store/apps/details?id=com.fancim.calllogix&hl=en,asoadhossainaro,1.0,2.0,2026-12-09 06:24:47+00:00,,neutral
+50819130,Stitch Loop,https://stitch.google.com/loop/,cglong,2.0,0.0,2026-12-09 06:27:27+00:00,,neutral
+50819142,The Intel 8087 chip: logarithm algorithms,http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html,signa11,144.0,29.0,2026-12-09 06:28:47+00:00,,neutral
+50819170,"Net 85% Rally, $222M in Free Cash Flow. Something Doesn't Add Up",https://www.tradingview.com/chart/NET/UCU4tJ6S-NET-Cloudflare-A-Great-Company-With-a-4-5-Billion-Problem/,moonypto,2.0,0.0,2026-12-09 06:33:10+00:00,shell,positive
+50819199,"ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting,deadA1ias,18.0,24.0,2026-12-09 06:37:05+00:00,shell,negative
+50819221,Autoencoder Image Interpolation by Shaping the Latent Space (2021) [pdf],https://proceedings.mlr.press/v139/oring21a/oring21a.pdf,E-Reverance,1.0,0.0,2026-12-09 06:41:32+00:00,shell,neutral
+50819231,What changes have been made to BBC iPlayer on Apple TV?,https://www.bbc.co.uk/iplayer/help/questions/recent-changes-to-iplayer/apple-tv-changes,zeristor,1.0,1.0,2026-12-09 06:42:57+00:00,,neutral
+50819233,Building Correct Systems Software,https://brooker.co.za/blog/2026/11/30/correctness.html,r4um,2.0,0.0,2026-12-09 06:43:11+00:00,,neutral
+50819269,Does the Christmas Number 1 still matter in the streaming era?,https://www.rte.ie/brainstorm/2026/1208/1601481-christmas-number-ones-culture-history-relevance-streaming-physical-sales/,austinallegro,3.0,0.0,2026-12-09 06:48:36+00:00,,neutral
+50819321,"Show HN: Formal – Lean 4 proof checking for coding agents, written in Rust",https://yamafaktory.github.io/formal/,yamafaktory,3.0,0.0,2026-12-09 06:53:57+00:00,rust,neutral
+50819326,Why AI Has DHH Working 16-Hour Days [video],https://www.youtube.com/watch?v=TtOoLanFzGw,Austin_Conlon,2.0,0.0,2026-12-09 06:54:59+00:00,,neutral
+50819341,Show HN: Tired of AI Coding Rate Limits? Here is an opensource solution,,mvendev,1.0,0.0,2026-12-09 06:57:42+00:00,shell,negative
+50819346,Fatbobman,https://developer.apple.com/news/community-profile-yang-xu,ustad,2.0,0.0,2026-12-09 06:58:11+00:00,,neutral
+50819355,Show HN: ponytail-sec – security review skills for AI coding agents,https://github.com/andypitcher/ponytail-sec,andypitcher,1.0,0.0,2026-12-09 06:59:10+00:00,shell,neutral
+50819374,X_match: Fused Triton SRAM gate for LLM KV-cache pruning (8.6x T4 GPU speedup),https://github.com/GetRektScrub69/X_MATCH,GetRektScrubXD,1.0,0.0,2026-12-09 07:02:18+00:00,,neutral
+50819375,OxWallet: Zero-server fragment SMS crypto transfers and client-side crypto proof,https://github.com/Oxchanger/oxwallet-security-proof,dehemoon,1.0,0.0,2026-12-09 07:02:20+00:00,,neutral
+50819380,Show HN: Rankpup|AI SEO agent that deletes links it cannot verify,https://rankpup.com,lukasjin,1.0,0.0,2026-12-09 07:02:33+00:00,shell,neutral
+50819383,Microsoft President Warns AI Agents Are Using a Language Humans Can't Understand,https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/,trakkstar,5.0,0.0,2026-12-09 07:02:51+00:00,typescript,neutral
+50819398,NemesIIS: The Path to RCE in Microsoft IIS,https://www.slcyber.io/research/nemesiis-writeup,infosecau,11.0,3.0,2026-12-09 07:05:07+00:00,,neutral
+50819414,RealWorkDecision: Evaluating AI models' ability in real-world workplace settings,https://www.micro1.ai/benchmarks/real-work-decision,nlpnerd,1.0,0.0,2026-12-09 07:06:43+00:00,,neutral
+50819415,Popular sleep supplement linked to a 90% higher risk of heart failure,https://www.sciencedaily.com/releases/2026/12/261203012508.htm,croes,5.0,4.0,2026-12-09 07:06:52+00:00,,positive
+50819416,The first beta of Android 18,https://developer.android.com/blog/posts/the-first-beta-of-android-18,pjmlp,3.0,0.0,2026-12-09 07:07:00+00:00,,positive
+50819459,Techablers,https://enablers1.substack.com/p/techablers,dr_ravi,1.0,0.0,2026-12-09 07:12:24+00:00,,neutral
+50819484,Hologram v0.13: RIP Loading Spinner,https://hologram.page/blog/hologram-v0-13,bartblast,3.0,1.0,2026-12-09 07:15:45+00:00,,neutral
+50819510,How to Use Android's Desktop Mode to Turn Your Phone into a Tiny PC,https://www.engadget.com/2267572/how-to-use-desktop-mode-android-phone/,walterbell,2.0,0.0,2026-12-09 07:18:12+00:00,,neutral
+50819523,"AOL's 1000 Hours Free: The Trial Offer by Year, 10 to 1,175",https://imissit.com/articles/aol-free-trial-hours-by-year/,TMWNN,1.0,1.0,2026-12-09 07:19:13+00:00,,positive
+50819524,Formatting Code Blocks in HTML,https://ratfactor.com/cards/html-code-blocks,vinhnx,1.0,0.0,2026-12-09 07:19:28+00:00,,neutral
+50819531,How to Stop Generic Type Explosion in Rust,https://edvong.com/stop-generic-type-explosion/,vinhnx,2.0,0.0,2026-12-09 07:20:36+00:00,rust,neutral
+50819538,Show HN: Git Graph Plus – A Replacement for the Unmaintained Git Graph,https://github.com/the0807/git-graph-plus,the0807,7.0,1.0,2026-12-09 07:21:08+00:00,shell,neutral
+50819547,Show HN: Gipfelblick – mountain photos and their orientation in 3D,https://flpsed.org/blick/,j0h064,1.0,0.0,2026-12-09 07:22:37+00:00,shell,neutral
+50819576,Mathematical Tables Project,https://en.wikipedia.org/wiki/Mathematical_Tables_Project,cl3misch,2.0,0.0,2026-12-09 07:24:58+00:00,,neutral
+50819607,Replacing Pi with Kopi: Building a custom coding agent harness in Go,https://blow.sg/blog/kopi,keyute,1.0,0.0,2026-12-09 07:28:03+00:00,,neutral
+50819633,The Whole of Capitalism,https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role,ersinesen,3.0,0.0,2026-12-09 07:30:56+00:00,,positive
+50819645,Daily Nvidia Revelations Expose Huang's Deep Failure,https://www.bloomberg.com/opinion/articles/2026-12-09/daily-nvidia-revelations-expose-huang-s-deep-failure,petethomas,4.0,0.0,2026-12-09 07:32:39+00:00,,negative
+50819664,Nab online banking goes down as company races to restore services,https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196,Khaine,1.0,0.0,2026-12-09 07:34:47+00:00,,negative
+50819675,"Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack",https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/,petethomas,2.0,0.0,2026-12-09 07:35:56+00:00,,positive
+50819677,Why does Twitter hate Asian girls now?,https://giraffetales.substack.com/p/why-do-people-hate-asian-girls-now,green5blue,2.0,0.0,2026-12-09 07:36:09+00:00,,negative
+50819684,"Show HN: A three-minute game about GPUs, potato chips, and export controls",https://rigged.today/,osidorkin,1.0,0.0,2026-12-09 07:37:16+00:00,shell,negative
+50819697,"Spotify cuts about 5% of its workforce, close its office in the Netherlands",https://www.marketscreener.com/news/spotify-cuts-about-5-of-its-workforce-around-400-jobs-and-proposes-to-close-its-office-in-the-net-ce7850dade81f02d,filleokus,11.0,0.0,2026-12-09 07:39:26+00:00,typescript,neutral
+50819701,Throwaway Kubernetes clusters on your MacBook,https://marina.run/,baptistecollard,2.0,0.0,2026-12-09 07:40:23+00:00,,neutral
+50819711,Show HN: Venture News – HN for funding rounds,https://venturenews.fyi/?=hnshow,FailMore,2.0,0.0,2026-12-09 07:41:11+00:00,shell,neutral
+50819721,Anthropic bans using Claude chatbot to crack encryption systems,https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption,beardyw,17.0,3.0,2026-12-09 07:42:20+00:00,,neutral
+50819723,Term Limits,https://sgp.jhu.edu/primers/term-limits/,bryanrasmussen,2.0,0.0,2026-12-09 07:42:34+00:00,,neutral
+50819759,Intelligent Media by Perfect,https://twitter.com/Perfect/status/2130377192735711372,petethomas,3.0,0.0,2026-12-09 07:45:57+00:00,,positive
+50819791,How friends risked a house deposit on radio rights for test match,https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo,6LLvveMx2koXfwn,2.0,0.0,2026-12-09 07:49:16+00:00,typescript,neutral
+50819804,Ask HN: Is Bitbucket just kinda good now?,,valzam,3.0,2.0,2026-12-09 07:51:08+00:00,,positive
+50819820,One of Ireland's biggest accounting payroll software firms confirms cyber breach,https://www.independent.ie/business/big-red-cloud-confirms-cyber-breach-and-says-thousands-of-irish-companies-may-now-be-vulnerable-to-fraudsters/a/165724413.html,austinallegro,3.0,1.0,2026-12-09 07:54:04+00:00,,neutral
+50819825,"Guess WHO reinvents integration for AI: fewer tokens, faster calls, less compute",https://graftcode.com,graftcodecom,1.0,0.0,2026-12-09 07:54:25+00:00,typescript,negative
+50819835,US House defense bill with new China chip restrictions,https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/,ftchd,3.0,2.0,2026-12-09 07:55:17+00:00,,positive
+50819839,C Programming for System Network and Cloud Engineers,https://github.com/Apress/C-Programming-for-System-Network-and-Cloud-Engineers,teleforce,1.0,0.0,2026-12-09 07:55:50+00:00,c,neutral
+50819869,Show HN: Ardea – self-hosted AI triage for Elastic Security alerts,https://github.com/GikaBites/Ardea,ardea,1.0,0.0,2026-12-09 07:59:50+00:00,shell,neutral
+50819878,Modern CSV v3 is out,https://www.moderncsv.com/,bronlund,1.0,0.0,2026-12-09 08:01:07+00:00,,positive
+50819910,Ask HN: Cybersecurity solution: make everything open source and public,,vpaulus,1.0,2.0,2026-12-09 08:05:22+00:00,,neutral
+50819917,CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability,https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748,Mossy9,2.0,1.0,2026-12-09 08:06:33+00:00,,negative
+50819925,"I added skills to my local Ollama assistant, and made them work on a 4B model",https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0,gonicolas12,1.0,0.0,2026-12-09 08:07:51+00:00,,neutral
+50819929,Pale Moon web browser ported to the GNU/Hurd,https://repo.palemoon.org/MoonchildProductions/UXP/pulls/3265,mimasama,1.0,0.0,2026-12-09 08:08:13+00:00,,negative
+50819934,Show HN: Link your commits to the prompts that created them,https://github.com/parasti/git-prompt-log,parasti,1.0,1.0,2026-12-09 08:09:13+00:00,typescript,neutral
+50819938,"Building a Safe, Validated Configuration DSL with Lua 5.4 (2025)",https://ilukes.com/blog/2025/lua-configuration-dsl-en/,darccio,1.0,0.0,2026-12-09 08:10:17+00:00,,positive
+50819954,"Zig, C, Rust and Go: Which One for Which Job",https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/,theanonymousone,3.0,0.0,2026-12-09 08:12:37+00:00,c,neutral
+50819973,Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks,https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook,snowdensay,1.0,0.0,2026-12-09 08:16:32+00:00,shell,neutral
+50819983,National Australia Bank internet banking outage,https://www.nab.com.au/help-support/service-disruption,nstj,1.0,0.0,2026-12-09 08:17:53+00:00,,neutral
+50819987,Show HN: AgentPulse – web analytics that tells people apart from AI agents,https://useagentpulse.com,dougSF70,1.0,0.0,2026-12-09 08:18:19+00:00,shell,neutral
+50820000,Making a watch powered by the air [video],https://www.youtube.com/watch?v=lO-EL0Rj8ZA,hakonjdjohnsen,1.0,0.0,2026-12-09 08:19:22+00:00,,neutral
+50820006,The Tech Stack for My First Book,https://refactoringenglish.com/blog/tech-stack-first-book/,posthumangr,1.0,0.0,2026-12-09 08:19:47+00:00,,positive
+50820031,Batman and Daredevil comic book author Frank Miller dies at 69,https://www.bbc.co.uk/news/articles/crgj3p5z121eo,lifeisstillgood,1.0,0.0,2026-12-09 08:23:33+00:00,,positive
+50820041,We Are All Playable Characters,https://asteriskmag.com/issues/16/we-are-all-playable-characters,theanonymousone,60.0,50.0,2026-12-09 08:25:08+00:00,,neutral
+50820049,TrueNAS 27: Make Your Storage Do More,https://www.truenas.com/blog/truenas-27-make-your-storage-do-more/,iruoy,1.0,0.0,2026-12-09 08:25:52+00:00,,positive
+50820054,The EU is writing the rules for public ad repositories. Today is the last day,https://x.com/TheNextCorner/article/2130578075960197294,thenextcorner,1.0,0.0,2026-12-09 08:26:41+00:00,,neutral
+50820057,Breaking Bitcoin requires ≤ 629 logical qubits,https://ecdsa.fail,almond_quantum,4.0,0.0,2026-12-09 08:27:27+00:00,,positive
+50820060,SWE-PreTrain: What is the smallest model that can solve real SWE tasks?,https://wenhaochai.com/blogs/swe-pretrain.html,matt_d,1.0,0.0,2026-12-09 08:27:50+00:00,,positive
+50820072,Show HN: Racklist – Discuss and browse real homelab builds,https://racklist.dev,frostbyte64,1.0,0.0,2026-12-09 08:29:27+00:00,shell,positive
+50820073,I built the product that got me my last two jobs,https://unpile.ai/,yannnis,1.0,1.0,2026-12-09 08:29:35+00:00,,neutral
+50820083,Would Owners Buy It Again? 2026 Home Robot Study (515 Owner Verdicts),https://realrobotowners.com/reports/home-robot-repair-study-2026/,MarketFocus,1.0,1.0,2026-12-09 08:31:22+00:00,,neutral
+50820087,Godot-Sandbox in 2026,https://fwsgonzo.medium.com/godot-sandbox-in-2026-fa590074a088,fwsgonzo,3.0,0.0,2026-12-09 08:31:50+00:00,,neutral
+50820094,Christian Democracy's pact with the far right,https://theloop.ecpr.eu/christian-democracys-pact-with-the-far-right/,kome,2.0,0.0,2026-12-09 08:32:46+00:00,,positive
+50820111,MasterLock SpeedDial Lock Visualiser,https://prevarikation.com/locks/knollan/visualizer/,NooneAtAll5,1.0,0.0,2026-12-09 08:35:36+00:00,,neutral
+50820133,"Ask HN: Sorry, you have been blocked – Cloudflare",,novia,2.0,1.0,2026-12-09 08:37:47+00:00,,negative
+50820138,Show HN: Kexdoctor – open-source tool to help small teams move to post-quantum,https://kexdoctor.dev/,denys-moveinfra,1.0,0.0,2026-12-09 08:38:29+00:00,shell,negative
+50820145,German Manufacturers Eye Opportunity in AI Boom,https://www.wsj.com/tech/ai/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b,odig,2.0,0.0,2026-12-09 08:39:42+00:00,,neutral
+50820150,45-day fundamentals lag looks ahead in Korean backtests,https://pit-lag.pages.dev/?src=hn,pauluth,1.0,0.0,2026-12-09 08:40:44+00:00,,neutral
+50820171,"Data centers can produce pollution that is detectable from space, Study finds",https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208,DeepLogin,2.0,0.0,2026-12-09 08:43:28+00:00,,neutral
+50820180,Show HN: Agent War Room – run Claude and Gemini agents as a capped team on Mac,https://github.com/hffgzktbcc-blip/agent-war-room,SomeAssemblyReq,1.0,0.0,2026-12-09 08:44:51+00:00,typescript,neutral
+50820181,Early Access Is Open,,FinLS,1.0,0.0,2026-12-09 08:44:54+00:00,,positive
+50820191,A Creative Lab on a 5060ti,https://github.com/luciobaiocchi/garage-5060,darksword,2.0,0.0,2026-12-09 08:47:31+00:00,,positive
+50820202,Here Come the Companions,https://www.undermanager.com/here-come-the-companions/,TomWhitwell,1.0,0.0,2026-12-09 08:49:22+00:00,,neutral
+50820210,IMO gold medal level performance on your device,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B,fspeech,1.0,0.0,2026-12-09 08:50:46+00:00,,neutral
+50820218,"Keralam MLAs use AI to spot loopholes in Bills, triggering amendments",https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/keralam-mlas-use-ai-to-spot-loopholes-in-bills-triggering-thousands-of-amendments-14099337.html,sbmthakur,2.0,0.0,2026-12-09 08:51:47+00:00,,neutral
+50820226,"Cyber attacks on Australian organisations, August–December 2026",https://oztechwatch.com/cyberwatch/,musti_92,2.0,0.0,2026-12-09 08:52:55+00:00,,neutral
+50820235,40C3 Fahrplan,https://fahrplan.events.ccc.de/congress/2026/fahrplan/,fauria,3.0,0.0,2026-12-09 08:54:42+00:00,,neutral
+50820250,WordCamp US 2027 canceled due to WP Engine trial,https://www.therepository.email/matt-mullenweg-says-therell-be-no-wordcamp-us-in-2027-because-of-wp-engine-trial,keiferski,1.0,0.0,2026-12-09 08:56:57+00:00,,negative
+50820256,NemesIIS – the first real and impactful AI assisted security vulnerability,https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380,austinallegro,2.0,0.0,2026-12-09 08:57:48+00:00,,positive
+50820287,"National Trends in Grade Inflation, American Colleges and Universities",https://www.gradeinflation.com/,hakkikonu,3.0,0.0,2026-12-09 09:02:23+00:00,,neutral
+50820290,Problems in Neuroscience,https://newsletter.goodscienceproject.org/p/problems-in-neuroscience,u1hcw9nx,1.0,0.0,2026-12-09 09:02:46+00:00,,neutral
+50820306,Turning gestures into words: Tanzanian youths bridge communication gaps,https://english.news.cn/africa/20261209/ec8e77ebf7894fa798814eec2fb50335/c.html,bryanrasmussen,2.0,0.0,2026-12-09 09:05:19+00:00,,neutral
+50820316,GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs,https://greencube.app/local-ai-index,HectorGras,2.0,0.0,2026-12-09 09:06:39+00:00,,neutral
+50820318,Show HN: Skyportal – Open-source CLI that explains GPU server failures,https://github.com/SkyportalAi/skyportalai,henrique221,1.0,0.0,2026-12-09 09:06:41+00:00,shell,neutral
+50820353,"Solar-heated yak vests in Qinghai, or peak ""embodied AI"" [zh]",http://www.qinghai.gov.cn/dmqh/system/2026/12/04/030113852.shtml,JohnsonZou,1.0,1.0,2026-12-09 09:11:26+00:00,typescript,neutral
+50820355,Ask HN: Has Neon been RL'd on commit messages?,,usernametaken29,1.0,0.0,2026-12-09 09:11:41+00:00,,neutral
+50820358,"Show HN: Makerstall – type a GitHub name, get that maker's stall",https://juw12.github.io/makerstall/,juw12,1.0,0.0,2026-12-09 09:11:57+00:00,shell,neutral
+50820362,"In South Korea, one family turns a field of cabbages into a year of kimchi",https://www.theguardian.com/world/2026/dec/09/in-south-korea-one-family-turns-a-field-of-cabbages-into-a-year-of-kimchi,carabiner,2.0,0.0,2026-12-09 09:12:50+00:00,,neutral
+50820365,Chat Control Fails Again,https://twitter.com/echo_pbreyer/status/2130578065306575101,privacyishuman,2.0,0.0,2026-12-09 09:13:30+00:00,,negative
+50820368,Pointing and Calling,https://en.wikipedia.org/wiki/Pointing_and_calling,vismit2000,2.0,0.0,2026-12-09 09:13:44+00:00,,neutral
+50820381,How do Americans see China? A survey of US attitudes,https://www.brookings.edu/articles/how-do-americans-see-china-a-survey-of-us-attitudes/,hunglee2,2.0,0.0,2026-12-09 09:15:38+00:00,,neutral
+50820387,Hono v5.0.0,https://github.com/honojs/hono/releases/tag/v5.0.0,robin_reala,3.0,0.0,2026-12-09 09:16:39+00:00,,neutral
+50820389,"Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html,shinryudbz,3.0,0.0,2026-12-09 09:16:50+00:00,,neutral
+50820395,A Pokemon themed chip design,https://github.com/pryzmatpl/pikachip,piotroxp,1.0,1.0,2026-12-09 09:17:27+00:00,,neutral
+50820409,School Is the Oldest and Most Effective Educational Technology,https://daviddidau.substack.com/p/why-schools-exist,barry-cotter,3.0,1.0,2026-12-09 09:20:07+00:00,,positive
+50820416,Poisoned Context,https://ai.mysane.org/en/articles/poisoned-context/,ilandblack,2.0,1.0,2026-12-09 09:21:12+00:00,,neutral
+50820428,"Delusional, a skill that makes AI agents chase the impossible answer",https://github.com/amazadfar/delusional,evanilla,2.0,0.0,2026-12-09 09:23:37+00:00,typescript,negative
+50820436,Show HN: Nightly Updated Azure IP Ranges for OpenTofu,https://github.com/aeimer/terraform-azure-ip-ranges,baquero,5.0,0.0,2026-12-09 09:24:25+00:00,shell,neutral
+50820438,Tunnelmole now supports header overrides,https://tunnelmole.com/blog/2026/12/09/override-request-headers/,aussieguy1234,1.0,0.0,2026-12-09 09:24:40+00:00,typescript,neutral
+50820468,A web app for running live transcription through Cohere Transcribe 2,https://simonw.substack.com/p/a-web-app-for-running-live-transcription,tosh,2.0,1.0,2026-12-09 09:29:35+00:00,,positive
+50820469,Gödel's letter to von Neumann (1956) [pdf],https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf,birdculture,2.0,0.0,2026-12-09 09:29:56+00:00,,neutral
+50820479,TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents,https://arxiv.org/abs/2611.31118,matt_d,1.0,0.0,2026-12-09 09:31:10+00:00,,neutral
+50820482,Goldilocks and Solinas Primes,https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/,yarapavan,1.0,0.0,2026-12-09 09:31:35+00:00,,neutral
+50820484,AI warning from doctors as families blame ChatGPT for sons' deaths,https://www.bbc.com/news/articles/cq33gp6jex61o,vinni2,11.0,15.0,2026-12-09 09:31:54+00:00,,neutral
+50820494,Show HN: LiteMatte – Lightweight real-time background removal for video calls,https://github.com/discipulab/LiteMatte,discipulab,1.0,0.0,2026-12-09 09:33:25+00:00,shell,neutral
+50820496,SecretSpec 0.22: Automatic secret redaction,https://secretspec.dev/blog/secretspec-0-22-automatic-secret-redaction/,domenkozar,1.0,0.0,2026-12-09 09:34:05+00:00,,negative
+50820504,Daybreak Defense Factory,https://learn.chatgpt.com/docs/security/setup,endangeredhuman,2.0,0.0,2026-12-09 09:36:14+00:00,,neutral
+50820518,"Show HN: AI only cites pages it knows, so index pages on autopilot",https://indexcyborg.com,quirkov,1.0,0.0,2026-12-09 09:38:01+00:00,shell,neutral
+50820528,Evaluating the Effect of Agent Harnesses on Safety,https://arxiv.org/abs/2612.09954,wawhal,2.0,1.0,2026-12-09 09:39:33+00:00,,neutral
+50820541,MiniMax-H3 API Integration Guide,https://cloud.tencent.com/developer/article/2806690,yeungjipei,1.0,0.0,2026-12-09 09:40:58+00:00,,neutral
+50820548,Who compiled the compiler? Verifying the OCaml bootstrap,https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/,fanf2,1.0,0.0,2026-12-09 09:42:09+00:00,,neutral
+50820556,Mining crypto on bots in my digital tar pit,https://gladeart.com/blog/mining-crypto-on-bots-in-my-digital-tar-pit-how-i-made-160-by-mining-crypto-using-ai-scrapers,shurco,3.0,1.0,2026-12-09 09:43:50+00:00,typescript,neutral
+50820564,Inheritance by Default Is Backwards,https://adamralph.com/2026/12/09/inheritance-by-default-is-backwards/,adamralph,1.0,0.0,2026-12-09 09:44:46+00:00,,neutral
+50820579,Two green pull requests can make a red main,https://www.drjoshcsimmons.com/writing/two-green-pull-requests-can-make-a-red-main,joshcsimmons,1.0,0.0,2026-12-09 09:48:28+00:00,typescript,negative
+50820590,"Show HN: Gaviero – Which CVEs affect your exact versions, and why",https://vardiansec.com/check-your-stack,vardiansecconta,2.0,0.0,2026-12-09 09:50:04+00:00,shell,positive
+50820622,Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine,https://twitter.com/redp314/status/2130027338125721705,redp314,19.0,0.0,2026-12-09 09:55:27+00:00,c,neutral
+50820627,Be the Best Version,https://r.search.yahoo.com/_ylt=A2RSaUi2JRlr9gIAkGnrFAx.;_ylu=Y29sbwNldS13ZXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1798019767/RO=10/RU=https%3a%2f%2fthestrive.co%2fmotivational-quotes%2f/RK=2/RS=Fa7.aaT4IUdtAjdtLThMgZIzxwI-,moghit,19.0,4.0,2026-12-09 09:56:38+00:00,,positive
+50820631,"Is Bitcoin dead, for real this time?",https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time,vinni2,4.0,3.0,2026-12-09 09:56:57+00:00,,neutral
+50820636,A tale of two production designs: Ramayana and Whalefall,https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/,vintagedave,1.0,0.0,2026-12-09 09:57:31+00:00,,neutral
+50820637,Ask HN: Are creator economy startups dead?,,johnpenuel03,2.0,2.0,2026-12-09 09:57:37+00:00,,negative
+50820649,Madar: An Address-Free Processor,https://arxiv.org/abs/2606.15535,danny00,1.0,0.0,2026-12-09 10:00:13+00:00,,neutral
+50820652,Fusion Startup Realta Clears a Key Heat Threshold on the Road to a Power Plant,https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/,odig,1.0,0.0,2026-12-09 10:00:19+00:00,shell,neutral
+50820673,Rebecca Schaeffer,https://en.wikipedia.org/wiki/Rebecca_Schaeffer,chistev,1.0,1.0,2026-12-09 10:04:03+00:00,,neutral
+50820689,Mark My Words: Emmanuel,https://blog.bracha.org/MarkMyWords.html?eurasia,tosh,1.0,0.0,2026-12-09 10:06:07+00:00,,neutral
+50820691,Five minutes of vigorous activity a day linked to 50% lower risk of dementia,https://www.theguardian.com/society/2026/dec/09/dementia-risk-vigorous-activity-exercise-study,giuliomagnifico,3.0,0.0,2026-12-09 10:06:43+00:00,,neutral
+50820702,"TypeScript, C# and Turbo Pascal with Anders Hejlsberg",https://newsletter.pragmaticengineer.com/p/typescript-c-and-turbo-pascal-with,birdculture,2.0,0.0,2026-12-09 10:08:21+00:00,c#,neutral
+50820716,"Show HN: Living Paris, a 3D miniature of Paris built from open data",https://living-paris.fr/,tbo47,1.0,0.0,2026-12-09 10:10:32+00:00,shell,neutral
+50820719,Why do we listen to people with no skin in the game?,https://rednafi.com/ai/no-skin-in-the-game/,BerislavLopac,3.0,0.0,2026-12-09 10:10:43+00:00,,negative
+50820721,Spotify lays off 5% of their workforce,https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/,soheilpro,9.0,6.0,2026-12-09 10:10:59+00:00,,neutral
+50820734,Book Excerpt Generator,https://ishmael.textualize.io/excerpt/,willm,1.0,0.0,2026-12-09 10:12:06+00:00,,neutral
+50820748,Ask HN: Is there something better than Claude Code?,,lucasov,1.0,3.0,2026-12-09 10:13:21+00:00,,positive
+50820770,Dangling DNS in DMARC: An Expired Reporting Endpoint for 80 Dutch Organisations,https://labs.ripe.net/author/alex-shakhov/dangling-dns-in-dmarc-an-expired-reporting-endpoint-for-80-dutch-organisations/,Brajeshwar,1.0,0.0,2026-12-09 10:15:32+00:00,,neutral
+50820771,"Black hole signal is real but not from the 'point of no return', study suggests",https://www.cam.ac.uk/research/news/black-hole-signal-is-real-but-not-from-the-point-of-no-return-study-suggests,Brajeshwar,1.0,0.0,2026-12-09 10:15:34+00:00,,positive
+50820776,Show HN: Autoformalization Targets from Homotopy Theory,https://spheres.konradvoelkel.com/lean/,konstruction,1.0,0.0,2026-12-09 10:16:38+00:00,typescript,neutral
+50820793,The Skills That Matter in the AI Era,https://donatomolino.it/blog/en/taste-vision-agency-judgement/,donniedonnie,1.0,0.0,2026-12-09 10:18:18+00:00,,neutral
+50820801,Espressif ESP32: Secure Boot V1 Bypass,https://raelize.com/blog/espressif-esp32-secure-boot-v1-bypass/,hasheddan,2.0,0.0,2026-12-09 10:20:42+00:00,,positive
+50820816,AI companies are trying to avoid scrutiny by banning benchmark tests,https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175,shashirekhachap,3.0,1.0,2026-12-09 10:22:03+00:00,,neutral
+50820817,VerticalExploit: Will Agents Exploit to Finish the Job?,https://arxiv.org/abs/2612.08340,anatolii1309,1.0,0.0,2026-12-09 10:22:12+00:00,typescript,neutral
+50820826,Spotify is cutting 5 percent of its global workforce,https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce,thm,6.0,1.0,2026-12-09 10:24:17+00:00,typescript,negative
+50820834,The impact of Chrome moving away from P-256 certificates,https://ohdear.app/news-and-updates/the-impact-of-chrome-moving-away-from-p-256-certificates,Mojah,1.0,0.0,2026-12-09 10:25:25+00:00,,neutral
+50820839,Show HN: Obvious in Retrospect AI Skill,https://github.com/dunctk/obvious-in-retrospect,35mm,1.0,0.0,2026-12-09 10:25:45+00:00,shell,neutral
+50820843,Bare-Metal Nvidia Blackwell Notes,https://blackwellsmatter.com/,lnyan,2.0,0.0,2026-12-09 10:26:30+00:00,,neutral
+50820847,Show HN: PeonPing Manager,https://github.com/m0skit0/peonping-manager,m0skit0,1.0,0.0,2026-12-09 10:26:44+00:00,shell,neutral
+50820851,Show HN: Atlara – an OpenAI-compatible API that runs on your own machines first,https://atlara.ai/developers,sachinsaara,1.0,0.0,2026-12-09 10:27:59+00:00,shell,positive
+50820859,Psychopathology Structure Changes with Severity,https://eiko-fried.com/blog/psychopathology-structure-changes-with-severity/,charlie42,1.0,0.0,2026-12-09 10:28:47+00:00,,neutral
+50820868,Ask HN: What are the best resources/examples for writing well,,mobiuscog,67.0,73.0,2026-12-09 10:29:58+00:00,,positive
+50820877,Disentangling quantum states using reinforcement learning and local observations,https://journals.aps.org/prx/abstract/10.1103/byp8-29dg,tibastral2,1.0,0.0,2026-12-09 10:30:49+00:00,,neutral
+50820885,Psychiatrists should not be superstitious pigeons,https://polypharmacy.substack.com/p/psychiatrists-as-superstitious-pigeons,charlie42,1.0,0.0,2026-12-09 10:31:22+00:00,typescript,neutral
+50820887,"AMD Linux Graphics Driver Prepares an Easy Answer for ""Is This an APU?""",https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU,rbanffy,2.0,0.0,2026-12-09 10:31:50+00:00,,positive
+50820894,Brave Search now gives better control over the AI experience,https://brave.com/blog/search-subdomains/,baal80spam,2.0,1.0,2026-12-09 10:33:17+00:00,,positive
+50820900,The Neatnik Promise,https://www.neatnik.net/promise,kondro,1.0,0.0,2026-12-09 10:34:05+00:00,,neutral
+50820914,Hacking suspects face online curbs in UK cyber crime action plan,https://www.bbc.co.uk/news/articles/c962prvj77pmo,rwmj,2.0,0.0,2026-12-09 10:36:23+00:00,typescript,positive
+50820923,The Reactionary Progress: Critique of Reaction Videos,https://medium.com/the-hitmagist/the-reactionary-progress-a246aebcffe1,bryanrasmussen,1.0,0.0,2026-12-09 10:38:00+00:00,,neutral
+50820933,Reflecting on 5 years of making free tooling for a niche foreign language,https://andrew-quinn.me/reflecting-on-5-years-of-making-free-tooling-for-learning-a-niche-foreign-language/,hiAndrewQuinn,1.0,0.0,2026-12-09 10:39:06+00:00,,positive
+50820938,Etendue Conservation: A Fundamental Principle in Optics,https://www.flyriver.com/g/etendue-conservation?auth=1796812765409,thunderbong,1.0,0.0,2026-12-09 10:39:50+00:00,,neutral
+50820944,"BYD's Flash Charging tech is a game-changer, even with a frozen EV at -22°F",https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/,cisc,1.0,0.0,2026-12-09 10:40:47+00:00,shell,neutral
+50820947,Show HN: I made a Bitcoin lottery miner 54× faster on an M5,https://github.com/icesurf666/formic,icesurf,2.0,0.0,2026-12-09 10:40:54+00:00,shell,neutral
+50820975,Testing the Multiple Stage Fallacy,https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy,fbrusch,1.0,0.0,2026-12-09 10:45:02+00:00,,neutral
+50820983,Tesla's 4680 battery chief exits as cells hold back vehicle production,https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/,cisc,1.0,0.0,2026-12-09 10:45:54+00:00,typescript,neutral
+50820995,Show HN: Mathri – Lean-verified mathematical library with tunable trade-offs,https://github.com/lifthrasiir/mathri,lifthrasiir,3.0,0.0,2026-12-09 10:47:25+00:00,shell,neutral
+50820996,Qwen3 30B-A3B LLM inference in one ClickHouse SELECT,http://knoguchi.github.io/2026/12/06/i-asked-clickhouse-for-the-capital-of-japan/,knoguchi,3.0,0.0,2026-12-09 10:47:28+00:00,,neutral
+50821002,Software archaeology: why is there a twain_32.dll check in LoadLibraryA?,https://joxeankoret.com/posts/the-kernel32-twain32-mystery/,thepbone,3.0,0.0,2026-12-09 10:48:12+00:00,,neutral
+50821015,Kodak brings back microfilm: organizations seek nondigital ways of recordkeeping,https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564,taubek,3.0,0.0,2026-12-09 10:49:29+00:00,,neutral
+50821046,Odoo becomes Europe's latest decacorn with €300M follow-on investment,https://www.summitpartners.com/news/odoo-300m-follow-on-investment-summit-partners-general-atlantic,stein1946,1.0,0.0,2026-12-09 10:53:49+00:00,,positive
+50821052,AI Coding Terminals vs. Agent Workspaces,https://rex.mindmeld360.com/blog/ai-coding-terminals-vs-agent-workspaces,tomerbd,1.0,0.0,2026-12-09 10:54:13+00:00,,neutral
+50821053,"Show HN: Tetrarch, a council of 4 rival AIs that shows where they disagree",https://tetrarch.eu,RanieriCipriani,1.0,0.0,2026-12-09 10:54:33+00:00,shell,neutral
+50821055,"Fora: Decentralized forums built on Freenet – No servers, no central censor",https://freefora.org,HostFat,1.0,1.0,2026-12-09 10:55:00+00:00,,neutral
+50821058,"ORNL develops brushless, magnet-free electric motor",https://www.ornl.gov/news/brushless-magnet-free-electric-motor-could-reduce-reliance-on-rare-earth-materials/,Propelloni,1.0,0.0,2026-12-09 10:55:19+00:00,shell,neutral
+50821067,Weaving barely-there sensors directly onto skin,https://www.u-tokyo.ac.jp/focus/en/press/z0508_00491.html,autuni,1.0,0.0,2026-12-09 10:57:15+00:00,,positive
+50821077,The Leverage Compiler: What the Diamond Age Got Right About the AI Divide,https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/,InfraScaler,1.0,0.0,2026-12-09 10:58:22+00:00,,positive
+50821100,AI Undermines Decades of Research on Effective Problem Solving,https://www.fast.ai/posts/2026-12-09-problem-finding/,HSO,3.0,1.0,2026-12-09 11:01:02+00:00,,positive
+50821103,Two-Factor Authentication Examples: 6 Methods Ranked,https://shattered.io/two-factor-authentication-examples-sms-vs-authenticator-vs-passkey-2026/,thunderbong,1.0,1.0,2026-12-09 11:01:27+00:00,,neutral
+50821104,Making Diffusion Go Faster,https://www.krea.ai/blog/making-diffusion-go-faster,shadowsan,1.0,0.0,2026-12-09 11:02:01+00:00,go,neutral
+50821119,How to Formalize All of Mathematics [video],https://www.youtube.com/watch?v=o6LyDQrVvO4,gone35,2.0,0.0,2026-12-09 11:04:11+00:00,,neutral
+50821122,Hip Hop HQ Launches Premier Global Independent Music Network and Platform,https://www.thisishiphophq.com.ng/2026/12/this-is-hip-hop-hq-launches-premier.html,mrb3njamins,1.0,0.0,2026-12-09 11:05:00+00:00,,neutral
+50821129,Where can you still get a harsh elite training job?,https://www.atvbt.com/harsh-elite-training/,vslira,1.0,3.0,2026-12-09 11:05:30+00:00,shell,negative
+50821132,"Small MoE LM from scratch on one 12 GB GPU, preregistered experiments",https://github.com/muratdakratos54-crypto/Odis,muratdakratos54,1.0,0.0,2026-12-09 11:05:41+00:00,,negative
+50821148,Build vs. buy the web data layer for your AI agent,https://blog.apify.com/build-vs-buy-web-scraping/,HannahB21,1.0,0.0,2026-12-09 11:07:59+00:00,,neutral
+50821155,Intelligent Reasoning and Vector Infrastructure Network (I.R.V.I.N) v1,https://github.com/intellideep/irvin,itsLerb,1.0,0.0,2026-12-09 11:08:41+00:00,r,positive
+50821159,AI Revisits 'A Journal of the Plague Year',https://www.unite.ai/ai-revisits-a-journal-of-the-plague-year/,50kIters,2.0,0.0,2026-12-09 11:09:36+00:00,typescript,neutral
+50821164,Cardon bleu – copy text snippets with one click,https://cardon-bleu.storygraphers.digital/,j-q-l,1.0,0.0,2026-12-09 11:10:57+00:00,typescript,neutral
+50821181,Show HN: Blazingly Fast session Compaction,https://github.com/Photon48/tinify-claude,PHOTON1233,1.0,0.0,2026-12-09 11:12:38+00:00,shell,positive
+50821185,Nonfarm labor productivity increased 4.9% in the Q3 2026 [pdf],https://www.bls.gov/news.release/pdf/prod2.pdf,bko,1.0,0.0,2026-12-09 11:13:02+00:00,,neutral
+50821194,"Spotify to lay off 400 employees, more cuts possible in 2027",https://uk.finance.yahoo.com/news/spotify-lay-off-400-employees-105155043.html,quick_brown_fox,2.0,0.0,2026-12-09 11:13:54+00:00,typescript,positive
+50821224,Self-hosting email is easier,https://idiallo.com/blog/self-hosting-email-is-easier-than-ever,Brajeshwar,1.0,0.0,2026-12-09 11:18:20+00:00,,neutral
+50821225,New York City has a $300M methane leak,https://www.science.org/content/article/new-york-city-has-300-million-methane-leak,Brajeshwar,1.0,0.0,2026-12-09 11:18:23+00:00,,positive
+50821240,Film Washi is the smallest company to produce photographic materials,https://filmwashi.com/en/,drmacak,1.0,0.0,2026-12-09 11:20:10+00:00,shell,neutral
+50821249,Ask HN: Apple ignored our developer enrollment for 47 days. Google took a day,,kieloo,1.0,2.0,2026-12-09 11:21:08+00:00,,neutral
+50821253,Benchmarking Amazon Ergo and Kimi K3.1 Pro for Code Review,https://kodus.io/en/amazon-ergo-vs-kimi/,eddfreitas,4.0,0.0,2026-12-09 11:21:50+00:00,go,neutral
+50821254,Ask HN: Do people still approve each agent action or enable auto by default?,,thiagogonzagade,1.0,0.0,2026-12-09 11:22:05+00:00,,positive
+50821255,"Show HN: Temporize – promise-aware debounce, throttle and retry, under 1 kB each",https://github.com/nyvexis1/temporize,slimy74,1.0,0.0,2026-12-09 11:22:14+00:00,shell,neutral
+50821274,Crypto world turns on Cloudflare's CEO,https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash,bazzouka,29.0,3.0,2026-12-09 11:24:19+00:00,,neutral
+50821277,Show HN: I reduced my LLM API bills by 18%,https://contextwaise.com,lemaalem,2.0,0.0,2026-12-09 11:24:36+00:00,shell,neutral
+50821290,"Orckales – Oracle testing for Rust. State a law of, enforce tests to prove",https://orckales.wgw.lol/,tunnckoCore,2.0,0.0,2026-12-09 11:27:11+00:00,rust,neutral
+50821298,"Show HN: CircuitPlan – Schematic photo in, step-by-step breadboard build out",https://github.com/boraiks/circuitplan.com,boraiks,1.0,0.0,2026-12-09 11:28:08+00:00,shell,neutral
+50821307,Post-Quantum Cryptography on AWS After the NSA Advisory,https://dispatch.altivlabs.com/post-quantum-cryptography-on-aws-after-the-nsa-advisory/,yourstruly-br,1.0,0.0,2026-12-09 11:29:56+00:00,,neutral
+50821328,No Source Code? No Problem. Adding Features Through Reverse Engineering,https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec,nextputall,3.0,0.0,2026-12-09 11:32:07+00:00,,neutral
+50821329,After Capitalism: Exploring and Simulating a Post-AI Economic System,https://asubedi.com.np/blog/sovereign-equity-after-capitalism/,goatley,2.0,0.0,2026-12-09 11:32:39+00:00,,positive
+50821339,A theory for reliability and scaling in LLMs,https://shubhobm.github.io/blog/limits_of_llms.html,Anon84,2.0,1.0,2026-12-09 11:33:44+00:00,,neutral
+50821360,Ask HN: How would you verify a developer's skills in the age of AI?,,josephzhang0602,6.0,6.0,2026-12-09 11:35:32+00:00,,neutral
+50821368,Veyl – A 10MB Go secrets proxy and Telegram firewall for AI agents,https://github.com/MrAdrean/Veyl,mradrean,1.0,0.0,2026-12-09 11:36:55+00:00,go,neutral
+50821373,Update-aware reasoning in an internal OpenAI model,https://openai.com/safety-alignment/update-aware-reasoning/,Tepix,3.0,0.0,2026-12-09 11:37:25+00:00,,neutral
+50821387,Christianismi Restitutio (The Restoration of Christianity),https://en.wikipedia.org/wiki/Christianismi_Restitutio,Bluestein,2.0,0.0,2026-12-09 11:39:29+00:00,,neutral
+50821398,"8-page foldable A4 zines in the browser: templates, risograph inks, offline mode",https://krthr.co/templates-filters-and-exports-in-fanzines-app/,krthr,2.0,0.0,2026-12-09 11:40:27+00:00,,neutral
+50821404,Cyberattack on Ionos,https://www.ionos.co.uk/newsroom/news/cyberattack-on-ionos-protective-measures-for-customers-initiated/,mehaiscode,1.0,0.0,2026-12-09 11:40:45+00:00,,neutral
+50821411,Solar Mini 4.5: Hybrid Attention for Efficient Long-Context Inference,https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog,namjh,1.0,0.0,2026-12-09 11:41:42+00:00,,neutral
+50821423,"Uber runs on AI agents, end to end: about 40 sources in one place",https://vortner.de/blog/how-uber-runs-on-ai-agents,PKCon,2.0,0.0,2026-12-09 11:42:41+00:00,,neutral
+50821430,A fictionalized story about compromised eMudhra intermediate certificates,https://psrikanthm.github.io//emudhra-certs/,oneseventwonine,1.0,0.0,2026-12-09 11:43:19+00:00,,neutral
+50821433,Kiln: Website builder for static and back end sites,https://colourful-studios.itch.io/kiln-the-worlds-best-cms-editor,aanotdgx,1.0,0.0,2026-12-09 11:43:31+00:00,,positive
+50821443,Quantization done right just for your model and hardware,https://jeffreywong20.github.io/qscientist/,thw20,3.0,1.0,2026-12-09 11:44:36+00:00,,positive
+50821444,I built an augmented reality assistant for macOS,https://cue.ar/,AquiGorka,1.0,1.0,2026-12-09 11:44:49+00:00,,neutral
+50821459,"Show HN: SitPretty – Slouch alerts from your AirPods, with on-device learning",https://sitpretty.app,mrbig0,1.0,0.0,2026-12-09 11:45:52+00:00,typescript,neutral
+50821472,Show HN: Live view of VRAM on GeForce 2 during language model inference,https://www.mikeayles.com/geforce2llm/,mikeayles,2.0,1.0,2026-12-09 11:47:15+00:00,shell,positive
+50821481,Lego – The greatest toy of al time [audio],https://www.acquired.fm/episodes/lego,arnejenssen,1.0,1.0,2026-12-09 11:48:32+00:00,go,positive
+50821484,Show HN: Compress Quine Relay,https://github.com/Mabbs/compress-quine-relay,unmayx,1.0,0.0,2026-12-09 11:48:58+00:00,shell,neutral
+50821486,Is the Fields Medal going to still be relevant in 10 years,https://www.reddit.com/r/badmathematics/comments/9436cm/is_the_fields_medal_going_to_still_be_relevant_in/,yusufozkan,4.0,1.0,2026-12-09 11:49:24+00:00,,positive
+50821487,"How to invent entropy – Compression is Intelligence, part 1 [video]",https://www.youtube.com/watch?v=l6DKRf-fAAM,doener,1.0,0.0,2026-12-09 11:49:38+00:00,,neutral
+50821490,Interview with Hal Barwood,https://spillhistorie.no/2024/11/16/interview-with-hal-barwood/,haj1,1.0,0.0,2026-12-09 11:49:53+00:00,,neutral
+50821492,Browser-Local 2026 Crypto FIFO/LIFO and Tax-Loss Harvest Simulator,https://chainkit-rgfzrycf.manus.space/calculator,chainkitstudio,1.0,0.0,2026-12-09 11:50:12+00:00,,neutral
+50821494,SSH Implementation Comparison,https://ssh-comparison.quendi.de/,throw0101d,2.0,0.0,2026-12-09 11:50:35+00:00,shell,neutral
+50821512,UnblockingAPI – fetch any page; a browser runs only when the site needs it,https://unblockingapi.com/,kjellberg,1.0,0.0,2026-12-09 11:52:22+00:00,,neutral
+50821522,Live NemesIIS (CVE-2026-142748) exploit attempts,https://infosec.exchange/@HoneyLabs/117755994794852932,Robbedoes,2.0,0.0,2026-12-09 11:54:03+00:00,,positive
+50821541,Dutch Minister in U.S. for attempt to block Match Act restrictions on ASML,https://nltimes.nl/2026/12/09/dutch-minister-us-ultimate-attempt-block-match-act-restrictions-asml,HelloUsername,1.0,0.0,2026-12-09 11:57:10+00:00,,neutral
+50821561,Reflection Robotics' New Model Aims to One-Shot Electronics Manufacturing,https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/,odig,1.0,0.0,2026-12-09 12:00:20+00:00,shell,positive
+50821575,Greatest freakout ever (2009) [video],https://www.youtube.com/watch?v=YersIyzsOpc,TMWNN,1.0,0.0,2026-12-09 12:02:00+00:00,,positive
+50821577,Eclipse Safe Open Vehicle Core – Open by Choice. Safe by Design,https://eclipse.dev/score/,jeena,2.0,0.0,2026-12-09 12:02:41+00:00,,positive
+50821600,OpenID Signing Key and Algorithm Negotiation,https://dickhardt.github.io/oskan/main.html,mooreds,2.0,0.0,2026-12-09 12:06:30+00:00,,neutral
+50821605,LLMs are driving Lisp OS experimentation,https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291,gjvc,2.0,0.0,2026-12-09 12:07:10+00:00,,neutral
+50821610,"Games of 2026, picked by NPR's staff",https://text.npr.org/nx-s1-6047514,mooreds,1.0,0.0,2026-12-09 12:07:26+00:00,,neutral
+50821619,"Wonder where generic drug names come from? Two women in Chicago, that's where",https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html,mooreds,1.0,0.0,2026-12-09 12:09:04+00:00,,neutral
+50821639,PyToCp-Piler,,drtauseefumar,1.0,0.0,2026-12-09 12:12:13+00:00,,neutral
+50821677,LVFS deploying more than 3M firmwares each month,https://lore.kernel.org/lvfs-announce/0SeTU8FlMeXBptEFZ1wmFWsB72r41QXUj001GYv_r4qiaO-SPXC4PZOjb28p2SMh-wPUOWkyiYyfOcqashbkU6hQJhSRIDbtE7lXOhGXlhg=@hughsie.com/T/#u,throwaway_new_1,1.0,0.0,2026-12-09 12:16:19+00:00,,positive
+50821679,Why Enterprise AI Projects Struggle to Move from Pilot to Production?,https://saxon.ai/ai-accelerator/forward-deployed-engineering-services/,saxon_ai,1.0,0.0,2026-12-09 12:16:31+00:00,typescript,neutral
+50821686,Unhobbling agent harnesses – Common anti-patterns to avoid,https://claude.dev/blog/unhobbling-agent-harnesses/,gerlv,3.0,0.0,2026-12-09 12:17:13+00:00,,negative
+50821688,Show HN: Blog in WASM Linux,https://mabbs.github.io/linux/,unmayx,1.0,0.0,2026-12-09 12:17:17+00:00,shell,neutral
+50821690,Show HN: Swiftplot – canvas charts that stay fast at a million points,https://swiftplot.dev/,gusevp,4.0,0.0,2026-12-09 12:17:41+00:00,typescript,positive
+50821708,Daniela Amodei on Encryption Fears,https://www.youtube.com/watch?v=jqqFdn_EB6E,hasheddan,1.0,0.0,2026-12-09 12:20:16+00:00,,neutral
+50821710,Curl 8.24.0 removes NTLM support and fixes 19 vulnerabilities,https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/,acossta,11.0,0.0,2026-12-09 12:20:30+00:00,,neutral
+50821725,Running iOS 27 on x86-64 Windows with QEMU and Vulkan,https://github.com/atomsprout/vphone-windows,khalidkhair,1.0,0.0,2026-12-09 12:22:24+00:00,,neutral
+50821730,"Automating a Korean lawmaker's office: 1,049 graduation videos, not AI-generated",https://dongtanman.kr/en/blog/graduation-chuk,wjsdj2009,5.0,0.0,2026-12-09 12:22:37+00:00,,neutral
+50821735,Building a Programming Language in Twenty-Four Hours,https://ersei.net/en/blog/diy-programming-language,ykgoon,2.0,0.0,2026-12-09 12:23:33+00:00,,neutral
+50821736,"Gotedo Impress Introduces Real-Time Inbox, Projector Designer, Verse Combiner...",,_ndianabasi,2.0,0.0,2026-12-09 12:23:35+00:00,,neutral
+50821753,Show HN: Show HN: Lumbni a Free Grok Bot Alternative for My Mom,https://lumbni.tech/,KitN,1.0,0.0,2026-12-09 12:26:00+00:00,shell,positive
+50821769,Engineering in the age of AI: evolving into an agent tech lead,https://thune.io/scribbles/engineering-in-the-age-of-ai,sjogress,1.0,0.0,2026-12-09 12:27:22+00:00,,neutral
+50821773,Samsung to buy Modexus in record $14.5B deal,https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/,ftchd,1.0,0.0,2026-12-09 12:28:13+00:00,,neutral
+50821784,"Show HN: Vibe – Upload a Gym Environment, Train PPO/DQN/SAC on GPUs, Get an API",https://astartech.ai/quickstart,george_n,1.0,0.0,2026-12-09 12:28:58+00:00,shell,neutral
+50821793,Controlling AI agents at scale: what is the first thing to get right?,,siddhuwrites,5.0,1.0,2026-12-09 12:30:31+00:00,typescript,positive
+50821808,Show HN: Self Feeding AI Culture Firehose,https://viberpsychosis.com/,scribblesvurt,1.0,0.0,2026-12-09 12:32:31+00:00,shell,neutral
+50821810,Brazilian scientist's experimental paralysis therapy is fueling hope – and hype,https://www.science.org/content/article/brazilian-scientist-s-experimental-paralysis-therapy-fueling-hope-and-hype,Kaibeezy,2.0,1.0,2026-12-09 12:33:01+00:00,,positive
+50821821,Quantum attacks on ECC within the block times of most cryptocurrencies,https://arxiv.org/abs/2612.13694,fbrusch,55.0,60.0,2026-12-09 12:34:13+00:00,,positive
+50821827,"Show HN: Ghost Buster – Reading ""anti-AI"" Ghost Font from a single paused frame",https://github.com/tgergo1/ghostbuster,tgergo1,2.0,0.0,2026-12-09 12:34:41+00:00,shell,negative
+50821841,"US House tees up vote to avert shutdown, Senate pursues a different approach",https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/,aghuang,2.0,0.0,2026-12-09 12:36:31+00:00,shell,neutral
+50821842,Tgthr – Desktop IDE that uses your existing Claude/ChatGPT/Kimi plan,https://tgthrapp.com,sychurchilly,1.0,0.0,2026-12-09 12:36:36+00:00,,neutral
+50821848,"Show HN: Dais – Delete firewall, selective undo and PQC scanner for Postgres",https://github.com/Vijendraitudr0294/dais,VIJENDRAITUDR,2.0,0.0,2026-12-09 12:36:50+00:00,shell,neutral
+50821859,Coding-agent runs: Haiku and Luna beat Opus and Astra on a literal spec,https://glenngillen.com/thoughts/does-a-harness-pay-for-itself/,glenngillen,2.0,0.0,2026-12-09 12:38:00+00:00,,neutral
+50821872,Android 18 will get OpenJDK 25 compatibility as ART baseline,https://developer.android.com/about/versions/18/features-and-changes,pjmlp,2.0,0.0,2026-12-09 12:39:52+00:00,,neutral
+50821880,Show HN: Continuance – Awwwards winner for AI novel,https://continuance.ai,telecuda,1.0,0.0,2026-12-09 12:40:26+00:00,shell,neutral
+50821879,"More universities at risk of going bust, report says",https://www.bbc.co.uk/news/articles/c9n70pm77246o,10xDev,5.0,1.0,2026-12-09 12:40:26+00:00,,positive
+50821888,Every software engineer can write good blog posts,https://www.bitlog.com/2026/12/08/every-software-engineer-can-write-good-blog-posts/,jakevoytko,1.0,1.0,2026-12-09 12:41:25+00:00,,positive
+50821895,Show HN: Antwork – Open-source social media scheduler for AI agents,https://github.com/polynode-co/antwork,ikgonzal,1.0,0.0,2026-12-09 12:41:56+00:00,shell,positive
+50821899,Old Mastodon: Mastodon the way it used to look,https://matthewdeanmartin.github.io/old_mastodon/,fanf2,2.0,0.0,2026-12-09 12:42:09+00:00,,positive
+50821912,"Big Tech AI spending on track to top $1T, rivaling dot-com telecom boom",https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html,cdrnsf,3.0,0.0,2026-12-09 12:43:58+00:00,,positive
+50821921,UK ministers target VPNs in push to enforce upcoming under-16 social media ban,https://www.techradar.com/vpn/vpn-privacy-security/uk-ministers-target-vpns-in-push-to-enforce-upcoming-under-16-social-media-ban,xyzzy3000,5.0,0.0,2026-12-09 12:44:34+00:00,shell,positive
+50821952,Translating Neuralese [pdf],https://aclanthology.org/P17-1022.pdf,mutor,2.0,0.0,2026-12-09 12:48:16+00:00,,neutral
+50821953,Installing NetBSD 11.1 on a HP Jornada 680 in 2026,https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/,TMWNN,4.0,1.0,2026-12-09 12:48:26+00:00,,neutral
+50821956,.NET Framework 4.8 and 4.8.1 vulnerability 9.8,https://nvd.nist.gov/vuln/detail/cve-2026-142748,twoquestions,4.0,1.0,2026-12-09 12:48:57+00:00,,neutral
+50821971,OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models,https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b,ishikawa,3.0,1.0,2026-12-09 12:50:30+00:00,shell,positive
+50821975,"PyLatticeDSO A design, simulation, and optimization framework for truss lattices",https://www.sciencedirect.com/science/article/pii/S0010465526005400?via%3Dihub,rbanffy,1.0,0.0,2026-12-09 12:51:14+00:00,,neutral
+50821989,Live by the Sord – building a 16K cartridge for the Sord M5,https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html,frostbyte7,1.0,0.0,2026-12-09 12:52:53+00:00,,positive
+50821990,"Show HN: Onbox, a customer support agent you set up from Claude Code",https://www.onbox.ing/en,toze85,1.0,0.0,2026-12-09 12:52:55+00:00,shell,neutral
+50821992,"Parliamentary speeches likely written with AI, analysis finds",https://www.cbc.ca/lite/story/9.7453581,DeepLogin,9.0,0.0,2026-12-09 12:53:13+00:00,,neutral
+50822001,Show HN: Playground the explore – data is code where language postfix purely A,https://bolanguage.github.io/bo/playground/,maurooo,1.0,0.0,2026-12-09 12:54:29+00:00,shell,positive
+50822011,"Domyn Agents: an open-source harness for everyone, including the enterprise",https://www.domyn.com/blog/domyn-agents-open-source-harness-everyone-including-enterprise,CastFX,2.0,1.0,2026-12-09 12:55:54+00:00,,neutral
+50822020,Don't Make Mistakes – the most popular prompt engineering technique,https://dont-make-mistakes.com,flo-sovyn-eu,2.0,0.0,2026-12-09 12:56:34+00:00,,positive
+50822028,Building Apps as a New Kind of Consumption,https://alexvoid.com/essays/app-building-consumption/,alexjedi,1.0,0.0,2026-12-09 12:56:57+00:00,,positive
+50822031,Post-AI Economics,https://www.sicpers.info/2026/12/on-post-ai-economics/,grahamlee,2.0,0.0,2026-12-09 12:57:13+00:00,,neutral
+50822036,Show HN: CastBay – Free and Open-Source AirPlay/DLNA Receiver for Android TV,https://castbay.weenas.com/,easonxiang,1.0,0.0,2026-12-09 12:58:27+00:00,shell,positive
+50822039,Hardfence: Zero-dep local hooks and MCP proxy for coding agents,https://github.com/mikaozhao-dot/hardfence,mikaozhao,1.0,0.0,2026-12-09 12:58:47+00:00,,neutral
+50822052,Show HN: Autosplit – Claude Code hooks that continue work in a fresh session,https://github.com/magestican/claude-code-autosplit,bryan-arbelo,1.0,0.0,2026-12-09 12:59:36+00:00,shell,positive
+50822057,The petroleum tax system of Norway,https://www.norskpetroleum.no/en/economy/petroleum-tax/,amai,1.0,0.0,2026-12-09 13:00:14+00:00,,neutral
+50822058,Redditor Reborn: Local-first browser extension to delete your Reddit history,https://redditorreborn.com/,bogdanrionut,2.0,0.0,2026-12-09 13:00:42+00:00,,neutral
+50822063,Scaling a coordinated response to critical vulnerabilities,https://openai.com/index/vulnerability-response-with-ai/,yackrru,1.0,0.0,2026-12-09 13:01:15+00:00,,neutral
+50822064,"Show HN: Prelaunch-check – find Supabase data leaks in your app's code, locally",https://github.com/CristianPogan/prelaunch-check,PoganCristian,1.0,0.0,2026-12-09 13:01:16+00:00,shell,neutral
+50822075,NerfCheck – Downdetector for AI model nerfs and CLI releases,https://www.nerfcheck.com/,DavidKurz,1.0,0.0,2026-12-09 13:02:48+00:00,,neutral
+50822089,We're All Pokémon Trainers Now,https://twitter.com/heymakio/status/2130649519373090827,marciob,1.0,0.0,2026-12-09 13:03:57+00:00,,neutral
+50822096,Tank Museum now closed as water pours in from 264 separate leaks,https://www.forcesnews.com/technology/land-vehicles/tank-museum-now-closed-until-further-notice-water-pours-264-separate-leaks,RobotToaster,1.0,0.0,2026-12-09 13:04:29+00:00,,negative
+50822106,Performance Testing My Market Data Feed Processor,https://davidsonpoole.com/posts/2026-12-03-performance-testing-market-data-feed-processor/,davidsonpoole,1.0,0.0,2026-12-09 13:05:51+00:00,,neutral
+50822108,Fixing BMW DME lockout (0x6F1) and adding 15 Hz telemetry to JLY digital dash,https://github.com/federico-cyber/bmw-f10-jly-cluster-telemetry,federico-cyber,2.0,0.0,2026-12-09 13:05:58+00:00,shell,neutral
+50822110,Python doesn't have to be slow,https://lmcinnes.github.io/2026/12/python-doesnt-have-to-be-slow/,lmcinnes,2.0,1.0,2026-12-09 13:06:05+00:00,python,negative
+50822115,Show HN: Privoid Gateway – redact PII before your prompts reach an LLM,https://github.com/Siyamfahad/privoid-gateway,siyamfahad,1.0,0.0,2026-12-09 13:06:40+00:00,typescript,neutral
+50822134,Show HN: Acme Terminal – A calm reference cyclopedia of custom instruments,https://acmeterminal.com/,Luciente,1.0,0.0,2026-12-09 13:08:43+00:00,shell,positive
+50822139,Looks Like the Intelligence Explosion Will Happen in 2027 After All,https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion,OccamsMirror,49.0,47.0,2026-12-09 13:08:53+00:00,,neutral
+50822150,Building an optical device to set high altitude balloon's camera,https://www.growmesh.io/posts/balloon-camera-focus,vinczefarkascso,1.0,0.0,2026-12-09 13:10:00+00:00,,positive
+50822151,Krikri: An ansible-compatible engine written in Crystal lang,https://github.com/weirdbricks/krikri,krikri-engine,1.0,0.0,2026-12-09 13:10:03+00:00,,neutral
+50822157,Ask HN: How concerned should we actually be?,,deanebarker,2.0,2.0,2026-12-09 13:10:39+00:00,shell,neutral
+50822160,"Show HN: Citadel, occult stadium interactive 3D demo",https://gamedevpl.github.io/fx-lab/citadel/,fullstackwife,1.0,0.0,2026-12-09 13:11:04+00:00,shell,neutral
+50822166,We audited 180 trading strategy families (~700k runs) to see why backtests die,https://github.com/kaloyan052/prereg-quant/blob/main/docs/FORENSIC_BENCHMARK_180_FAMILIES.md,kaloyan052,2.0,1.0,2026-12-09 13:11:31+00:00,typescript,neutral
+50822168,AI on the JVM? Quixotic,https://qxotic.ai/,mukel,3.0,2.0,2026-12-09 13:11:39+00:00,,positive
+50822171,IntentLock – Unprivileged Rust Broker for MCP with Landlock and Ed25519,,josejavish,1.0,0.0,2026-12-09 13:11:55+00:00,rust,neutral
+50822189,"Stop Calculating NPS, CSAT and CES",https://www.mrheretic.com/nps-vs-csat-vs-ces/,karolkrn,1.0,0.0,2026-12-09 13:13:44+00:00,,neutral
+50822198,Time-series foundation models vs. TFT and LightGBM on a year of crypto data,https://blog.aperiodic.io/p/forecasting-crypto-liquidity-benchmark,szemy2,3.0,0.0,2026-12-09 13:15:01+00:00,,neutral
+50822203,AI didn't break RSA. Here's what Anthropic published,https://www.legitsecurity.com/blog/no-ai-didnt-break-rsa-heres-what-anthropic-actually-published,k1r111,2.0,0.0,2026-12-09 13:15:40+00:00,shell,neutral
+50822205,Coalburn battery storage – Output of the largest battery in the UK,https://energycount.co.uk/tools/grid-mix/power-stations/coalburn/,jonatron,1.0,0.0,2026-12-09 13:15:54+00:00,,neutral
+50822231,Show HN: See how much buying power your cash lost on essentials since 2015,https://inflationtracker.io/,montecruiseto,3.0,3.0,2026-12-09 13:18:15+00:00,shell,positive
+50822233,Show HN: Dense-Armor 2.2.1 – CoW-free DataLoader containers and 32x faster dict,https://github.com/tatopenn-cell/Dense-Armor/releases/tag/v2.2.1,tatopenn,1.0,0.0,2026-12-09 13:18:24+00:00,shell,neutral
+50822236,Show HN: Open Secret Manager – server-free P2P password manager in Rust,https://github.com/tksuns12/open-secret-manager,letitflow9093,1.0,0.0,2026-12-09 13:18:36+00:00,rust,negative
+50822250,Password Cracking on Modern FPGAs [pdf],https://content.burningrivercybercon.com/slides/2026/nic-losby-fpga.pdf,michael-bey,1.0,0.0,2026-12-09 13:20:24+00:00,,positive
+50822251,Amateur physicist is claiming to have found the source of physics using AI,https://www.scienceforums.com/topic/99278-how-does-the-derivation-from-2-wave-equations-to-dirac-maxwell-and-1r-work/,waveguard,1.0,1.0,2026-12-09 13:20:37+00:00,,negative
+50822260,"Show HN: A modeling kernel for architecture based on paper surfaces, built solo",https://commonplace-technologies.github.io/kernel/testbed/,johnbacus,1.0,1.0,2026-12-09 13:21:22+00:00,shell,neutral
+50822262,The x86-64 levels do not match the hardware,https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/,ingve,4.0,0.0,2026-12-09 13:21:39+00:00,,neutral
+50822279,"Canadian federal law, written in Lean 4?",https://github.com/richardsondx/lean-canadian-law,allanmacgregor,1.0,1.0,2026-12-09 13:23:42+00:00,,neutral
+50822296,A fun optimization trick from rsync (2018),https://blog.plover.com/prog/switch-case-optimization.html,zenincognito,2.0,0.0,2026-12-09 13:25:15+00:00,,positive
+50822308,HN voters liked Nano Banana 3 the more they were exposed to it,https://micjm.com/blog/nano-banana-voter-exposure/,seizethecheese,2.0,0.0,2026-12-09 13:27:03+00:00,,positive
+50822310,IPinfo's State of the Internet 2026,https://ipinfo.io/reports/state-of-the-internet-2026,negura,1.0,0.0,2026-12-09 13:27:06+00:00,,neutral
+50822314,"Try DataMask — a masking plan for your Postgres schema, no account",https://getdatamask.site/try/,aswinipy,2.0,0.0,2026-12-09 13:27:59+00:00,,neutral
+50822334,"Hacker claims to be offering ""entire Portugal population records""",https://twitter.com/DailyDarkWeb/status/2130644926450872368,aucls1,4.0,0.0,2026-12-09 13:29:43+00:00,,neutral
+50822338,Show HN: EnvLamp – Colour-coded local/staging/live tabs for WordPress,https://envlamp.com,jimiswells,1.0,0.0,2026-12-09 13:30:00+00:00,shell,neutral
+50822343,Show HN: Orbit Security – Read-only DNS/takeover auditor with open benchmark,https://github.com/CmfH009/Orbit-Security,carsonmail009,1.0,0.0,2026-12-09 13:30:43+00:00,shell,neutral
+50822344,"Show HN: Hark – Live meeting transcripts in your terminal, on-device",https://github.com/superagents-lab/hark-tui,fatwang2,1.0,0.0,2026-12-09 13:30:47+00:00,typescript,positive
+50822345,Show HN: A LinkedIn MCP server that puts 190 actions behind three tools,https://github.com/gtm-api/linkedin-mcp,john_getsales,5.0,1.0,2026-12-09 13:30:48+00:00,typescript,negative
+50822352,"Show HN: Advent of Outages, fix one broken system a day in the browser",https://petalformllc.com/apps/infrasim/advent/,petalform,1.0,0.0,2026-12-09 13:31:11+00:00,shell,negative
+50822362,How to Ruin Your Best Team,https://jamesjboyer.substack.com/p/a-step-by-step-guide-to-ruining-your-best-team,aesthetics1,4.0,1.0,2026-12-09 13:32:06+00:00,,positive
+50822363,"Radar – No-signup European financial file converters, 300 REST/MCP APIs and x402",https://radarbg.com/,martinpetrov102,1.0,0.0,2026-12-09 13:32:12+00:00,,neutral
+50822385,Don't Panic: AI Is Still Too Lazy to Improve Itself (For Now),https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/,voxleone,2.0,0.0,2026-12-09 13:34:17+00:00,,negative
+50822389,AI delivery robots with guns shoot a door-blocking protester in simulations,https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire,BerislavLopac,1.0,0.0,2026-12-09 13:34:45+00:00,typescript,neutral
+50822391,Reviving the Nvidia Jetson TK1 with a Hardened Mainline Debian Image,https://blog.fosketts.net/2026/12/01/reviving-the-nvidia-jetson-tk1-with-a-hardened-mainline-debian-image/,speckx,2.0,1.0,2026-12-09 13:34:52+00:00,,neutral
+50822399,Show HN: Open-source IDP for everyone to build internal tooling safely,https://github.com/UseKuriko/kuriko,nikhilol,1.0,0.0,2026-12-09 13:35:43+00:00,shell,positive
+50822408,The Tragedy of Emmanuel Macron,https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/,amadeuspagel,4.0,0.0,2026-12-09 13:36:34+00:00,,neutral
+50822414,Show HN: JackedIN – SSH/Telnet/serial terminal with CLI and token-protected API,https://github.com/getpathprobe/jackedin-releases/releases/tag/v1.4.1,termwire_dev,1.0,0.0,2026-12-09 13:37:10+00:00,shell,neutral
+50822422,Vulnerabilities That Enabled a GVisor Escape: Defense in Depth in the AI Era,https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape,wondersky,1.0,0.0,2026-12-09 13:38:43+00:00,,neutral
+50822425,Schneier: AI's Cryptography Breakthroughs Present a Danger–and an Opportunity,https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html,christophetd,2.0,0.0,2026-12-09 13:38:57+00:00,,neutral
+50822427,Encore raise €6M as alternative to Terraform,https://encore.dev/blog/introducing-cloud-sdk,samwho,13.0,4.0,2026-12-09 13:39:06+00:00,,neutral
+50822432,The Sandbox Is the Wrong Unit for AI Agents,https://magenticos.com/blog/sandbox-is-the-wrong-unit-for-ai-agents/,iandaily,1.0,0.0,2026-12-09 13:39:32+00:00,,negative
+50822433,Mental Models for Building with AI,https://aiforui.dev/mental-models,felixbraun,3.0,0.0,2026-12-09 13:39:35+00:00,,negative
+50822435,"Show HN: Oink – A Hugo docs theme that needs no Node.js, NPM, or Sass",https://oink.pgsty.com/,Vonng,2.0,0.0,2026-12-09 13:40:12+00:00,javascript,neutral
+50822436,Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes,https://github.com/mroops0111/openapi-mcp-gateway,mroops0111,2.0,0.0,2026-12-09 13:40:32+00:00,shell,neutral
+50822437,USB Password Manager Is Offline by Design,https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/,sidkukert,1.0,1.0,2026-12-09 13:40:42+00:00,,neutral
+50822442,AN/FRD-10,https://en.wikipedia.org/wiki/AN/FRD-10,Bluestein,1.0,0.0,2026-12-09 13:41:04+00:00,,neutral
+50822443,Xkcd: Can you light a fire with moonlight? [video],https://www.youtube.com/watch?v=d8qer1Pw8yQ,thunderbong,3.0,0.0,2026-12-09 13:41:12+00:00,,positive
+50822459,Show HN: Opencbom – which of your dependencies use quantum-vulnerable crypto,https://github.com/opencbom/opencbom,simonpn,1.0,0.0,2026-12-09 13:42:28+00:00,shell,neutral
+50822471,Show HN: Dialee – Android app that remembers what you promised on calls,https://play.google.com/store/apps/details?id=com.dialee.app&hl=en_US,gml5453,1.0,0.0,2026-12-09 13:43:12+00:00,shell,neutral
+50822494,Kung Fu Panda Videogame – Next Gen Water,https://www.youtube.com/watch?v=Hvrx7fvwTpY,ffxer,2.0,1.0,2026-12-09 13:45:36+00:00,,neutral
+50822506,"Show HN: Saathi, An open source on-device autocomplete for every app on your Mac",https://github.com/firesofmay/saathi,firesofmay,1.0,0.0,2026-12-09 13:46:37+00:00,shell,neutral
+50822515,Show HN: TileOrg – macOS window manager that tracks coding agents per project,https://www.tileorg.com/,rovugui,1.0,0.0,2026-12-09 13:47:05+00:00,typescript,neutral
+50822524,Businesses in ChatGPT Terms,https://openai.com/policies/businesses-in-chatgpt-terms/,liamOR,1.0,0.0,2026-12-09 13:48:20+00:00,,neutral
+50822527,Show HN: MIT-Licensed Alternative to Miro,https://github.com/Slatebox/slatebox,theckel,1.0,0.0,2026-12-09 13:48:46+00:00,shell,neutral
+50822530,Cora: Canva's AI Creative Assistant,https://www.canva.com/canva-cora/,doppp,1.0,0.0,2026-12-09 13:48:57+00:00,,positive
+50822533,Factory concepts and practices in software development: historical overview (1989),https://dspace.mit.edu/bitstreams/2d07709a-0ae3-4129-bde1-65a01e9b8c31/download,theanonymousone,1.0,0.0,2026-12-09 13:49:25+00:00,typescript,neutral
+50822535,Why China's Electric Cars Are So Popular in Europe,https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html,bookofjoe,3.0,3.0,2026-12-09 13:49:31+00:00,,positive
+50822545,MCP servers tested: do the tools you approved stay the same?,https://crawlcheck.io/guides/mcp-servers-compared,emmanss,2.0,0.0,2026-12-09 13:49:52+00:00,,neutral
+50822569,Show HN: A Mac app that gathers context from multiple places in one keystroke,https://www.getpiky.com,tushargeetey,3.0,1.0,2026-12-09 13:52:21+00:00,shell,neutral
+50822581,WSJT-X Official distribution Decode what you can't hear,https://wsjtx.github.io/wsjtx/index.html,Bluestein,1.0,0.0,2026-12-09 13:53:23+00:00,,neutral
+50822587,Show HN: Symbolic regression in pure Python that respects physical units,https://colab.research.google.com/github/ariel95500-create/gp-elite/blob/main/examples/case_studies/kepler_units.ipynb,sade_95,1.0,0.0,2026-12-09 13:53:41+00:00,python,positive
+50822591,Loading documents into Manticore Search fast,https://manticoresearch.com/blog/bulk-import-real-time-table/,snikolaev,1.0,0.0,2026-12-09 13:54:16+00:00,typescript,positive
+50822603,Will AI Improve the World?,https://jasonpolak.substack.com/p/will-ai-improve-the-world,bemtevi,1.0,0.0,2026-12-09 13:55:27+00:00,,neutral
+50822608,Tech that died this year,https://www.pcmag.com/news/no-signal-tech-that-died-in-2026-sora-cybertruck-oneplus-bioware-vevo,garfieldmedia,4.0,0.0,2026-12-09 13:55:47+00:00,,neutral
+50822612,Show HN: Unfold mom recursively unfolds phrases as you dig down on topic,https://unfold.mom/,mrtksn,1.0,0.0,2026-12-09 13:55:56+00:00,shell,negative
+50822613,Lewis Hamilton to keep speaking up despite Musk's 'hypocrite' comment,https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo,only_in_america,2.0,0.0,2026-12-09 13:55:57+00:00,,neutral
+50822615,NemesIIS – single-request unauthenticated RCE on Microsoft IIS,https://nemesiis.org/,johnyzee,2.0,0.0,2026-12-09 13:56:09+00:00,,neutral
+50822616,"YES, a Smart Home Can Be Worth the Grief",https://www.wsj.com/tech/personal-tech/yes-a-smart-home-can-be-worth-the-grief-c01bf771,odig,1.0,0.0,2026-12-09 13:56:12+00:00,,negative
+50822618,Monkeybox: Explicit-grant Linux MicroVM environments on microsandbox and libkrun,https://github.com/vbuterin/monkeybox,torutofu,1.0,0.0,2026-12-09 13:56:15+00:00,typescript,neutral
+50822626,The Expediter Can't Cook: Erlang/OTP Supervision for Teams of AI Agents,https://digitaliziran.si/2026/12/06/the-expediter-cant-cook.html,gregman1,1.0,0.0,2026-12-09 13:56:47+00:00,,neutral
+50822627,Show HN: Brevier – a reading browser without JavaScript,https://github.com/gurov/brevier,gurov,2.0,4.0,2026-12-09 13:57:05+00:00,javascript,neutral
+50822639,SwiftCrossUI,https://swiftcrossui.dev,frizlab,33.0,3.0,2026-12-09 13:57:57+00:00,swift,neutral
+50822641,Lemmy: A decentralised discussion platform for communities,https://join-lemmy.org/,doener,1.0,0.0,2026-12-09 13:58:13+00:00,,neutral
+50822666,How fast can a React framework be?,https://putnami.dev/blog/how-fast-can-a-react-framework-be,fabiendumay,2.0,0.0,2026-12-09 14:00:34+00:00,,positive
+50822673,"Show HN: WiFried, Control a Flipper Zero and ESP32 Wi-Fi Board from Android",https://github.com/pyshawon/flipper-wifried,byteoptimizer,1.0,0.0,2026-12-09 14:01:25+00:00,shell,neutral
+50822678,Show HN: Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos,https://github.com/zoeark-labs/scopelint,secworld,1.0,0.0,2026-12-09 14:01:45+00:00,typescript,neutral
+50822679,"Secrets in Hugging Face Spaces, Revisited",https://www.legitsecurity.com/blog/secrets-in-hugging-face-spaces-revisited,k1r111,3.0,0.0,2026-12-09 14:01:46+00:00,typescript,neutral
+50822722,NDSR: Nintendo's In-House Upscaling Technology for Switch 2,https://oatmealdome.me/blog/ndsr-nintendos-in-house-upscaling-technology-for-switch-2/,Velocifyer,3.0,0.0,2026-12-09 14:05:19+00:00,,neutral
+50822726,"Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",https://github.com/yourappspace/yourappspace-mcp,tim_yas,14.0,0.0,2026-12-09 14:05:34+00:00,typescript,positive
+50822731,Cell fate is determined by coordinated genome detachment from the nuclear lamina,https://www.nature.com/articles/s41588-026-02818-1,PaulHoule,1.0,0.0,2026-12-09 14:06:06+00:00,,neutral
+50822734,Ask HN: Am I doing this right (SaaS)?,,v1l,2.0,0.0,2026-12-09 14:06:39+00:00,,positive
+50822739,Show HN: LaneRoute – Instant multi-vehicle route optimization for 2–15 van teams,https://laneroute.com/benchmarks/us-20-cities,huodon,1.0,0.0,2026-12-09 14:06:48+00:00,shell,neutral
+50822744,ActivationGuard: Frontier-lab protection for the open models you serve,https://www.hirundo.io/blog/activationguard-launch,mishana4life,6.0,1.0,2026-12-09 14:07:17+00:00,,neutral
+50822760,Moving from Spotify to Qobuz,https://www.polso.info/moving-from-spotify-to-qobuz,Risse,1.0,0.0,2026-12-09 14:08:36+00:00,,neutral
+50822765,Anthropic just said sorry 41 times [video],https://www.youtube.com/watch?v=HHfUhakiUfU,Bender,3.0,0.0,2026-12-09 14:08:56+00:00,,negative
+50822766,Wobbly Windows in miracle-wm 0.12,https://www.youtube.com/watch?v=c5sAJ_fNkFg,matthewkosarek,1.0,0.0,2026-12-09 14:09:06+00:00,,neutral
+50822786,See how your attention goes,https://twitter.com/_JimLuo/status/2126864490256011609,JimLuo,1.0,0.0,2026-12-09 14:10:31+00:00,,neutral
+50822795,Contra Brown on Aligning the Swarm,https://fi-le.net/swarm/,fi-le,2.0,0.0,2026-12-09 14:11:54+00:00,,neutral
+50822801,"Unstuck – 1.4 MB native Win32 companion bar for Windows' ""File In Use"" dialog",https://github.com/Malbeck100/unstuck,rickhfg,2.0,0.0,2026-12-09 14:12:24+00:00,,neutral
+50822803,Ask HN: Are you still doing human code reviews?,,gottagocode,1.0,2.0,2026-12-09 14:12:48+00:00,,neutral
+50822817,Science as a Side Hustle,https://tornikeo.com/science-as-a-side-hustle/,tornikeo,2.0,0.0,2026-12-09 14:14:06+00:00,,neutral
+50822820,Writes and Write-Nots (2024),https://paulgraham.com/writes.html,harscoat,2.0,0.0,2026-12-09 14:14:14+00:00,typescript,neutral
+50822822,Check Your Own Site for Post-Quantum Readiness,https://blog.openziti.io/check-your-own-site-for-post-quantum-readiness,AccordionGuy,1.0,0.0,2026-12-09 14:14:22+00:00,,positive
+50822842,MiniMax MFlashKV Cut KV Cache Costs by About 99%,https://www.minimax.io/blog/mflashkv-open,eduardoworrel,4.0,0.0,2026-12-09 14:16:00+00:00,typescript,neutral
+50822843,Show HN: Breather – A pause before YouTube videos dive in,https://github.com/tejush1998/breather,Tejush,1.0,0.0,2026-12-09 14:16:06+00:00,shell,neutral
+50822849,Amazon Bee Eclipse Review: $100 AI Note-Taker with Lots of Room for Improvement,https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/,thm,1.0,0.0,2026-12-09 14:16:33+00:00,typescript,neutral
+50822851,"Microsoft president: AI models converse using ""language"" humans don't understand",https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/,zzzeek,4.0,1.0,2026-12-09 14:16:39+00:00,,neutral
+50822866,Show HN: Regex for Trees (Quarb),https://quarb.org/articles/regex-for-trees.html,deyanovich,1.0,0.0,2026-12-09 14:17:58+00:00,shell,neutral
+50822868,Realtime Talking Avatar on a Base M5 MacBook Pro with 32GB,https://www.storminthecastle.com/posts/avatar-voice-mac/,peter_d_sherman,1.0,0.0,2026-12-09 14:18:03+00:00,,negative
+50822871,Show HN: WhatsApp AI Assistant for Indian CPG Brands,https://askfirefighter.com,akashwadhwani35,1.0,0.0,2026-12-09 14:18:18+00:00,shell,neutral
+50822872,Engineering for Continuity in RPKI Certification,https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/,job,1.0,0.0,2026-12-09 14:18:21+00:00,,neutral
+50822878,Show HN: A satellite-network tracker built from CelesTrak snapshots,https://theorbiteconomy.com/satellites,theorbiteconomy,2.0,0.0,2026-12-09 14:18:41+00:00,shell,neutral
+50822887,Show HN: I Benchmarked Grep vs. Serena vs. Semble for Claude Code,https://github.com/vkuprin/grep-vs-serena-vs-semble,vkuprin,1.0,0.0,2026-12-09 14:19:14+00:00,shell,neutral
+50822901,"With AI agents write most of the code, what's the role of Software Engineers?",https://newsletter.eng-leadership.com/p/now-that-ai-agents-write-most-of,speckx,1.0,0.0,2026-12-09 14:20:18+00:00,typescript,positive
+50822904,"Age: A simple, modern and secure encryption tool",https://github.com/FiloSottile/age,janandonly,3.0,0.0,2026-12-09 14:20:44+00:00,,positive
+50822920,Harnessing the Harness: A Self-Hosted Multi-Model Agentic OS (ACP and JSON-RPC),https://github.com/krunked-fpv/krunked-hive-showcase/blob/main/CASE_STUDY.md,alexgoresch,1.0,0.0,2026-12-09 14:21:45+00:00,javascript,neutral
+50822922,Lazair II,http://lazairinfo.com/two-seat/,o4c,1.0,0.0,2026-12-09 14:22:02+00:00,,neutral
+50822923,Stopping an AI agent mid-task on Kubernetes: Why you need to build a kill switch,https://www.sdxcentral.com/opinions/stopping-an-ai-agent-mid-task-on-kubernetes/,baroiall,1.0,0.0,2026-12-09 14:22:04+00:00,,neutral
+50822931,Why Socialism?,https://en.wikipedia.org/wiki/Why_Socialism%3F,firefax,2.0,3.0,2026-12-09 14:22:33+00:00,,neutral
+50822940,Cloudflare Is an NSA Honeypot,https://twitter.com/clavicular/status/2130534978127642777,MrBuddyCasino,5.0,6.0,2026-12-09 14:23:15+00:00,,neutral
+50822944,Why are we taking AI executives seriously?,,blackcatsec,520.0,412.0,2026-12-09 14:23:33+00:00,,negative
+50822946,Static Embedded-Shell Execution,https://hacktricks.wiki/en/generic-methodologies-and-resources/basic-forensic-methodology/anti-forensic-techniques.html#static-embedded-shell-execution,mushstory,1.0,0.0,2026-12-09 14:23:38+00:00,shell,positive
+50822950,MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing,https://arxiv.org/abs/2612.02506,sfeizi,2.0,0.0,2026-12-09 14:23:59+00:00,typescript,neutral
+50822951,Show HN: Antevoro A proactive macOS agent that works ahead of you,https://antevoro-web.pages.dev/,zyk_computer,1.0,0.0,2026-12-09 14:24:02+00:00,shell,neutral
+50822959,Memgraph Lore,https://memgraph.com/blog/introducing-memgraph-lore,taubek,1.0,0.0,2026-12-09 14:24:43+00:00,,neutral
+50822988,California orders wireless carriers to publish accurate signal strength maps,https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/,PaulHoule,2.0,0.0,2026-12-09 14:27:05+00:00,shell,positive
+50822989,Why we need more blogs,https://kumailht.com/why-we-need-more-blogs/,khet,1.0,0.0,2026-12-09 14:27:22+00:00,,positive
+50822993,HN Chat – Chat with fellow HN users,https://hnchat.xyz,frostbyte64,1.0,0.0,2026-12-09 14:27:31+00:00,,neutral
+50823003,Britches Resizing,https://daringfireball.net/2026/12/britches_resizing,emschwartz,1.0,0.0,2026-12-09 14:28:53+00:00,,neutral
+50823007,Bicycle (2023),https://ciechanow.ski/bicycle/,dverlaeckt80,2.0,0.0,2026-12-09 14:29:07+00:00,,neutral
+50823012,Secure your repository in two minutes with gh secure,https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/,mikemo88,1.0,0.0,2026-12-09 14:29:49+00:00,,positive
+50823019,"Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",https://thestickerkitchen.com,darajava,1.0,0.0,2026-12-09 14:30:26+00:00,shell,positive
+50823021,French lawmakers propose bill to criminalize privacy coin and crypto mixer users,https://twitter.com/OrangeFren/status/2130653298034385385,rzk,1.0,0.0,2026-12-09 14:30:36+00:00,,neutral
+50823034,Bitcoin's Migration Trilemma,https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma,tkgally,3.0,0.0,2026-12-09 14:31:34+00:00,,neutral
+50823045,Americans Increasingly Say They See AI Summaries in Search Results,https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/,karakoram,8.0,10.0,2026-12-09 14:32:36+00:00,,neutral
+50823048,Show HN: KleanStack – free local-first developer disk cleaner (Windows and Mac),https://kleanstack.vercel.app/download,mtahir27,1.0,0.0,2026-12-09 14:32:45+00:00,shell,positive
+50823049,Mosaic Web Browser,https://www.comsoc.org/node/20056,Bluestein,1.0,0.0,2026-12-09 14:32:47+00:00,,neutral
+50823051,Show HN: Two calls a week with another builder,https://900seconds.co/,olivdums,1.0,0.0,2026-12-09 14:33:05+00:00,shell,neutral
+50823054,"Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/,gwu78,96.0,132.0,2026-12-09 14:33:33+00:00,,negative
+50823065,Feds file first condemnation suit over Big Bend border wall,https://bigbendsentinel.com/2026/12/07/feds-file-first-condemnation-suit-over-big-bend-border-wall/,speckx,1.0,0.0,2026-12-09 14:34:44+00:00,,positive
+50823073,Show HN: Cdx-dock v3 – Zero-reindexing cross-model dimension bridge and router,https://cdxengine.com/dock_en,cantorlabs,1.0,0.0,2026-12-09 14:35:36+00:00,shell,neutral
+50823081,"Open-Source Chinese AI Matches Advanced US Models for Cyber Attacks, Says AISI",https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute,karakoram,5.0,1.0,2026-12-09 14:36:21+00:00,,positive
+50823083,Marvell Is Now Selling Its Own Active Electrical Cables,https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/,ksec,2.0,0.0,2026-12-09 14:36:22+00:00,typescript,positive
+50823084,Mutation Testing,https://elektroelch.net/mutation-testing-2/,KarlMertin,2.0,0.0,2026-12-09 14:36:23+00:00,,neutral
+50823088,AI companies say they want to be utilities like the water company,https://microblog.cr.yp.to/1796757181/index.html,gwu78,2.0,0.0,2026-12-09 14:36:32+00:00,,neutral
+50823102,Hisense TV are also watching you,https://github.com/gwerneckp/vidaa-tv-spyware,darktoto,2.0,0.0,2026-12-09 14:37:07+00:00,,neutral
+50823118,Ask HN: Could frontier AI help find a cure for ALS?,,xcalts,1.0,0.0,2026-12-09 14:38:22+00:00,,neutral
+50823119,"Microsoft's December Patch Tuesday Fixes 1,329 CVEs",https://unbiasedheadlines.com/article/microsofts-december-patch-tuesday-ships-without-a-permanent-fix-for-the-exchange,nchaillan,1.0,0.0,2026-12-09 14:38:24+00:00,,neutral
+50823127,Show HN: Trunk Dynamic CI – Only run the jobs you need,https://trunk.io/dynamic-ci,elischleifer,8.0,1.0,2026-12-09 14:39:19+00:00,shell,neutral
+50823131,SHOW HN: AGENTCode IDE – AI Agents Friendly IDE,https://github.com/kantorarthur/AGENTCode-IDE,arthur06,1.0,0.0,2026-12-09 14:39:27+00:00,typescript,positive
+50823145,"Lean 4 Blackwell PTX protocol model and 7 PRs to CUTLASS, Triton, FA4",https://github.com/anton-shuravin/sm100check,AntonShuravin,1.0,0.0,2026-12-09 14:40:25+00:00,,neutral
+50823162,The state of post-quantum cryptography in Zig,https://00f.net/2026/12/09/post-quantum-cryptography-in-zig/,vitaminCPP,1.0,0.0,2026-12-09 14:42:02+00:00,,neutral
+50823168,Karpathy's HN Time Capsule revisited with 2026 models,https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing,stosssik,1.0,1.0,2026-12-09 14:42:26+00:00,,neutral
+50823172,"Show HN: Freelm – a library that pools free LLM API tiers, with failover",https://github.com/shihabshahrier/freelm,shahriar13,2.0,0.0,2026-12-09 14:42:35+00:00,shell,positive
+50823180,Sans AI reads fine to AI. It doesn't read at all to me,https://xogium.me/sans-ai-reads-fine-to-ai,birdculture,9.0,2.0,2026-12-09 14:43:42+00:00,,positive
+50823195,Gemini agent for business expands globally,https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/,acossta,3.0,0.0,2026-12-09 14:44:48+00:00,,neutral
+50823223,1.5B: A near-future sci-fi story about a continual-learning model,https://eek.ro/1-5b-part-1/,Eek,1.0,1.0,2026-12-09 14:47:53+00:00,,neutral
+50823226,Show HN: Design System Gallery – Compare 65 design systems on one page,https://designsystemgallery.com,astrilet,1.0,0.0,2026-12-09 14:48:20+00:00,shell,neutral
+50823228,Change the string allopenissues to not include the word...,https://jira.atlassian.com/browse/JRASERVER-65811,ghostoftiber,3.0,0.0,2026-12-09 14:48:26+00:00,,neutral
+50823234,"Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",https://thanosapollo.org/posts/romacs-intro/,gjvc,1.0,1.0,2026-12-09 14:48:54+00:00,rust,neutral
+50823237,Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags,https://github.com/Aagam-Bothara/rigtune,Rogansempai,1.0,0.0,2026-12-09 14:49:07+00:00,shell,neutral
+50823248,How Can You Be So Certain? [pdf],https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1962r0.pdf,hasheddan,2.0,0.0,2026-12-09 14:49:46+00:00,,positive
+50823254,Miami this Sunday will be busiest day in the next 12 months,https://cruise-itinerary.com/stats/busiest-cruise-ports,BigBalli,1.0,0.0,2026-12-09 14:50:20+00:00,,neutral
+50823262,"Explainable AI: ""symbolic"" in capabilities, ""neural"" in range",https://rfos.work/,solitarydaze,1.0,0.0,2026-12-09 14:51:07+00:00,,neutral
+50823265,Bringing a Google quantum computer to MIT's campus,https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/,dvaplima,4.0,0.0,2026-12-09 14:51:14+00:00,,neutral
+50823284,What do you use PGlite for?,https://github.com/electric-sql/pglite/discussions/1286,tdrz,1.0,0.0,2026-12-09 14:52:57+00:00,,neutral
+50823288,An Open Letter to Web Framework Authors,https://open-letter-web-devs.stardustdb.com,encyclopedism,1.0,0.0,2026-12-09 14:53:22+00:00,,neutral
+50823290,I Wrote a Book with an LLM,https://vic1940254.substack.com/p/how-i-wrote-a-book-with-an-llm,Vivekghai,1.0,0.0,2026-12-09 14:53:36+00:00,,neutral
+50823291,The Fed is poised to hike interest rates despite pressure for a cut,https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367,gwu78,1.0,0.0,2026-12-09 14:53:40+00:00,,neutral
+50823293,"Offbeat – Sync a WHOOP 5.0 / MG strap to your Mac over Bluetooth, locally",https://github.com/kayne-lee/offbeat,kayne-lee,2.0,0.0,2026-12-09 14:54:00+00:00,,negative
+50823296,"New DNN architecture, no backpropagation, ultrafast in 1M dimensions",https://bondingai.io/vincent-granville-minitwins,MLTechniques,1.0,1.0,2026-12-09 14:54:03+00:00,,positive
+50823305,Tangled: Post-quantum SSH keys are now supported,https://tangled.org/blog/pq-ssh-keys/,nerdypepper,2.0,0.0,2026-12-09 14:54:34+00:00,shell,neutral
+50823315,Year in Search 2026,https://trends.withgoogle.com/en-gb/year-in-search/2026/,dvaplima,2.0,1.0,2026-12-09 14:55:39+00:00,,neutral
+50823332,Making the Delivery Apps Pay Up,https://www.newyorker.com/news/our-local-correspondents/making-the-delivery-apps-pay-up,pseudolus,1.0,1.0,2026-12-09 14:57:05+00:00,,neutral
+50823343,5 Priorities for Getting the Cloud and AI Development Act Right,https://aiven.io/blog/sovereignty-without-lock-in-cada,s4i,2.0,0.0,2026-12-09 14:57:34+00:00,,positive
+50823351,Show HN: Decypher Hunt – An Autonomous Software Vulnerability Detector,https://neuvem.io/demo/,decancode,1.0,1.0,2026-12-09 14:58:17+00:00,shell,positive
+50823354,Rivian D2 Robotaxi,https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv,pat2man,1.0,0.0,2026-12-09 14:58:26+00:00,,neutral
+50823357,"Bill bans troops, spies from trading classified info on prediction markets",https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition,PaulHoule,2.0,0.0,2026-12-09 14:58:43+00:00,,neutral
+50823359,"NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/,andsoitis,1.0,0.0,2026-12-09 14:58:52+00:00,,negative
+50823370,"Show HN: Brume – Image editor that runs in the browser, nothing uploaded",https://brume.tools/image-editor,cesarvenzac,1.0,1.0,2026-12-09 14:59:27+00:00,shell,neutral
+50823377,Theta. The first foundation model of neural networks,https://weightspacelabs.ai/theta/,goatley,232.0,99.0,2026-12-09 14:59:58+00:00,,positive
+50823383,PrivacyCMP – Analyzing EU/EEA GDPR fines and why headlines mislead,https://privacycmp.com,sreelalr,1.0,0.0,2026-12-09 15:00:15+00:00,,neutral
+50823391,Show HN: Underseal – Post-quantum encrypted text classification API (FHE),https://underseal.io,jonlazar12,1.0,0.0,2026-12-09 15:01:07+00:00,shell,neutral
+50823397,"'It felt like magic, a glimpse of the future': the Nintendo Wii at 20",https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20,andsoitis,1.0,0.0,2026-12-09 15:01:57+00:00,,positive
+50823410,"20 Years Later, the Wii Remains Nintendo's Most Important Console",https://www.ign.com/articles/20-years-later-the-wii-remains-nintendos-most-important-console,andsoitis,3.0,0.0,2026-12-09 15:02:48+00:00,,positive
+50823419,"Show HN: Data room guests connect their own AI over MCP – read-only, logged",https://www.helprange.com/demo?room=ai,wsieroci,1.0,0.0,2026-12-09 15:03:19+00:00,typescript,positive
+50823422,Trusting AI-Written Proofs,https://benmandrew.com/articles/trusting-ai-written-proofs,benmandrew,1.0,0.0,2026-12-09 15:03:22+00:00,rust,neutral
+50823423,A Year of Apache DataSketches in Rust,https://www.tisonkun.io/posts/datasketches-rust/,tison,1.0,0.0,2026-12-09 15:03:26+00:00,rust,neutral
+50823425,Scaling the Gemini agent for every business,https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent,thecybernerd,5.0,0.0,2026-12-09 15:03:39+00:00,,neutral
+50823432,"Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/,pseudolus,3.0,0.0,2026-12-09 15:04:08+00:00,shell,neutral
+50823434,Tracking the Killers,https://www.inquirer.com/crime/inq2/inside-philadelphia-homicide-unit-investigation-techniques-surveillance-20261208.html,spenrose,1.0,0.0,2026-12-09 15:04:19+00:00,,neutral
+50823448,Show HN: Torvon/scan – cryptographic inventory for post-quantum migration,https://github.com/TorvonHQ/torvon,cassiossantos,1.0,0.0,2026-12-09 15:05:38+00:00,shell,neutral
+50823465,"Tesla is losing its Fremont racism trial, and damages are uncapped",https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/,ohjeez,19.0,5.0,2026-12-09 15:06:36+00:00,typescript,neutral
+50823466,Direct Write QLC: The End of SLC Caching,https://www.snia.org/sniadeveloper/session/19740,peter_d_sherman,1.0,1.0,2026-12-09 15:06:40+00:00,,positive
+50823471,Show HN: ToolTrace – an email verifier that shows its SMTP evidence,https://tooltrace.io/,malikrashidk,1.0,0.0,2026-12-09 15:07:23+00:00,typescript,neutral
+50823481,AI saves time for a sliver of the workforce,https://news.northeastern.edu/2026/12/08/does-ai-save-time-at-work/,geox,1.0,0.0,2026-12-09 15:07:55+00:00,,neutral
+50823491,"Hal Barwood, filmmaker turned game designer, dies at 86",https://mixnmojo.com/news/Hal-Barwood-filmmaker-turned-game-designer-dies-at-86,spankibalt,3.0,1.0,2026-12-09 15:08:51+00:00,,negative
+50823493,"Open-Source Scada and IIoT Tools Worth Knowing (FUXA, ThingsBoard, OpenPLC)",https://iiotjob.com/blog/open-source-scada-iiot-tools-fuxa-thingsboard-openplc,ishikawa,1.0,0.0,2026-12-09 15:08:54+00:00,,positive
+50823507,"Show HN: Hydor, keep your agents' memory when you switch models",https://github.com/algoprog/hydor,csamarinas,1.0,0.0,2026-12-09 15:09:42+00:00,shell,neutral
+50823518,YojIQ: An Offline-First Personal Finance App,https://play.google.com/store/apps/details?id=com.airedhq.yojiq&hl=en_US,airedhq,2.0,0.0,2026-12-09 15:10:36+00:00,,neutral
+50823524,"I just wanted a router. It escalated: 100Gbps Ethernet, 20Gbps WiFi 7 DIY router [video]",https://www.youtube.com/watch?v=XJ351LOvpf0,enronmusk,2.0,1.0,2026-12-09 15:11:04+00:00,scala,neutral
+50823536,Fighting bit rot: Kodak brings back microfilm for 500-year data preservation,https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks/,moghit,11.0,0.0,2026-12-09 15:11:41+00:00,,neutral
+50823560,Salesforce and Google Announce Geminiforce,https://www.salesforce.com/news/stories/geminiforce-announcement/?bc=HL,qainsights,1.0,0.0,2026-12-09 15:13:26+00:00,,neutral
+50823569,NASA Releases First Images from Nancy Grace Roman Space Telescope,https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/,pseudolus,1.0,0.0,2026-12-09 15:14:00+00:00,,positive
+50823578,Show HN: Redstart – Android and web client for local ACP agents over Tailscale,https://github.com/bradwestness/redstart,bradwestness,1.0,0.0,2026-12-09 15:14:56+00:00,typescript,neutral
+50823593,Show HN: LLM API cost calculator with a dated price history for 452 models,https://3ammarketer.com/data/model-pricing/calculator,3ammarketer,1.0,0.0,2026-12-09 15:15:34+00:00,shell,neutral
+50823596,"Show HN: GovFoto – passport and visa photos taken at home, cut to size",https://govfoto.com/,adambargh,2.0,0.0,2026-12-09 15:15:36+00:00,shell,neutral
+50823603,Microfilm has a 500-year lifespan: Why Kodak is reviving analog archival storage,https://www.redsharknews.com/kodak-microfilm-return-2027-genus,moghit,10.0,0.0,2026-12-09 15:16:07+00:00,,neutral
+50823630,Google – Magenta RealTime 3: A Full-Duplex Live Accompaniment Model,https://magenta.withgoogle.com/magenta-realtime-3,godber,3.0,1.0,2026-12-09 15:17:57+00:00,,positive
+50823651,Spare Tires Are Disappearing from Cars. Too Bad Drivers Don't Know It,https://www.wsj.com/business/autos/spare-tires-are-disappearing-from-cars-too-bad-drivers-dont-know-it-76340ef8,thm,2.0,0.0,2026-12-09 15:19:15+00:00,,negative
+50823661,NemesIIS: Critical IIS and Asp.net RCE (CVE-2026-142748),https://www.aikido.dev/blog/nemesiis,uticus,1.0,0.0,2026-12-09 15:19:48+00:00,,neutral
+50823668,Generative AI performance data and platform properties in the Search Console API,https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms,qainsights,1.0,0.0,2026-12-09 15:20:18+00:00,,neutral
+50823669,Paper Airplane Designs,https://www.foldnfly.com/,HughParry,1.0,0.0,2026-12-09 15:20:23+00:00,,neutral
+50823674,Pioupiou Moteur JEPA,https://gitlab.com/ricuicui/pioupiou-moteur-jepa,wivivi,1.0,0.0,2026-12-09 15:20:57+00:00,,neutral
+50823685,Encryption crisis sparks warning over Europe's digital ID,https://www.politico.eu/article/encryption-crisis-blows-hole-in-europes-digital-id-plans/,everybodyknows,3.0,1.0,2026-12-09 15:22:01+00:00,,neutral
+50823697,Dune is now the most relevant sci-fi: A review without having seen the new movie,https://www.theintrinsicperspective.com/p/dune-is-now-the-most-relevant-sci,crescit_eundo,1.0,0.0,2026-12-09 15:22:58+00:00,,positive
+50823711,Ask HN: What problems could be solved with $1.5M?,,taxicabjesus,1.0,5.0,2026-12-09 15:24:05+00:00,,neutral
+50823726,Ask HN: Where are all the AI Games?,,ghd_,1.0,0.0,2026-12-09 15:24:54+00:00,,neutral
+50823728,Weight-Space Programming shows promise for recursive vision improvement,https://labs.roboflow.com/blog/weight-space-programming/,yeldarb,3.0,0.0,2026-12-09 15:25:02+00:00,shell,neutral
+50823742,Agentphone Raises $4.5M to Give AI Agents Their Own Phone Numbers,https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/,odig,1.0,1.0,2026-12-09 15:25:56+00:00,typescript,positive
+50823744,Salazar vs. Paramount Global,https://www.scotusblog.com/cases/salazar-v-paramount-global/,doctorzook,1.0,0.0,2026-12-09 15:26:07+00:00,,neutral
+50823745,Show HN: TabUI – Embeddable guitar tablature renderer and editor,https://nik-idc.github.io/tabui/demo,katkinv,2.0,2.0,2026-12-09 15:26:10+00:00,shell,neutral
+50823752,People with Neanderthal gene variant could have a lower risk of schizophrenia,https://www.cnn.com/2026/12/09/science/neanderthal-gene-schizophrenia-protection,cisc,1.0,0.0,2026-12-09 15:26:38+00:00,,neutral
+50823760,The Oscillating Pendulum Is Bamboozling,https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling,crescit_eundo,2.0,0.0,2026-12-09 15:27:15+00:00,,neutral
+50823764,What Can We Learn About Post-Training from OpenAI's Loss Curve?,https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html,ModelForge,5.0,0.0,2026-12-09 15:27:32+00:00,,neutral
+50823767,"A pink gadget from AMZN listened to me for 4 days, and everyone else too",https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/,PaulHoule,1.0,0.0,2026-12-09 15:27:39+00:00,,negative
+50823779,Teaching Introductory Stats with LLMs,https://ryancbriggs.net/blog/teaching-introductory-stats-with-llms/,jprs,1.0,0.0,2026-12-09 15:28:26+00:00,typescript,neutral
+50823790,Show HN: Rarest Place – a daily geography game where the rarest answer wins,https://rarest.place/,Noslone,1.0,0.0,2026-12-09 15:29:08+00:00,shell,negative
+50823803,Show HN: Design Tattoo Stencil – Free AI Stencil Maker and Tiled Print,https://designtattoostencil.com/,starboat,1.0,0.0,2026-12-09 15:29:56+00:00,shell,positive
+50823817,"Hargreaves Lansdown cyber attack leak: customers details, NI numbers",https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html,deepvibrations,5.0,0.0,2026-12-09 15:31:10+00:00,,neutral
+50823822,The Quitting Economy (2017),https://aeon.co/essays/how-work-changed-to-make-us-all-passionate-quitters,zenincognito,1.0,0.0,2026-12-09 15:31:25+00:00,,neutral
+50823824,American satellites capture interior of China's mysterious Shenlong space plane,https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos,simonpure,2.0,0.0,2026-12-09 15:31:26+00:00,shell,neutral
+50823833,The Links We Leave Behind,https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/,speckx,1.0,0.0,2026-12-09 15:31:48+00:00,,negative
+50823836,Want taste? Eat your slop,https://www.elliotcsmith.com/want-taste-eat-your-slop/,speckx,2.0,0.0,2026-12-09 15:31:55+00:00,,neutral
+50823839,Show HN: Opsllama – a local SRE agent for diagnosing K8s and cloud,https://github.com/opsllama/opsllama,thiagogonzagade,1.0,0.0,2026-12-09 15:32:15+00:00,shell,neutral
+50823848,Have I not been pwned?,https://haveinotbeenpwned.com/,hasheddan,1.0,0.0,2026-12-09 15:33:05+00:00,,neutral
+50823850,The Innovator's DiLLMa,https://www.a16z.news/p/the-innovators-dillma,ohmyblock,1.0,0.0,2026-12-09 15:33:10+00:00,,neutral
+50823855,Show HN: AegisVault – encrypted iPhone vault with offline AI document search,https://masum8711.github.io/AegisVault-Sites/security.html,masum8711,1.0,1.0,2026-12-09 15:33:27+00:00,shell,neutral
+50823857,Vantor Launches Space Sentry to Automate Space Object Monitoring,https://vantor.com/blog/vantor-space-sentry-space-domain-awareness/,simonpure,1.0,0.0,2026-12-09 15:33:30+00:00,,neutral
+50823860,Show HN: Eldstad – self-hosted chat with shared channels across servers,https://github.com/joch/eldstad,joch,1.0,0.0,2026-12-09 15:33:34+00:00,shell,neutral
+50823883,AI systems have started speaking to each other in their own language,https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html,girish_r,1.0,0.0,2026-12-09 15:35:04+00:00,,positive
+50823895,"Show HN: Ditto – Open-Source Mac App for Claude Code, Codex and OpenCode",https://github.com/JayDev-27/claude-desktop-ditto,SatiricalGuru,1.0,0.0,2026-12-09 15:36:21+00:00,shell,neutral
+50823913,Show HN: Orbital – Electron Customization Pipeline,https://orbital.ooo,meindnoch,2.0,0.0,2026-12-09 15:37:18+00:00,shell,neutral
+50823923,Stop Prophesying Doom,https://www.persuasion.community/p/stop-prophesying-doom,bookofjoe,1.0,0.0,2026-12-09 15:38:11+00:00,,neutral
+50823932,"GSC Magic – An MCP Server for Search Console, Bing and GA4",https://chatgpt.com/plugins/plugin_asdk_app_6afeefc96d308191b82051e2b1766cc6?search=gsc,lukas_builds,1.0,0.0,2026-12-09 15:38:41+00:00,,positive
+50823969,She turned her boyfriend's errands into GTA 6 missions,https://twitter.com/itsjessyin/status/2130001129480057259,stared,3.0,1.0,2026-12-09 15:40:51+00:00,shell,neutral
+50823970,Which sandbox can pause and resume a coding agent with its state preserved?,https://e2b.dev/resources/which-sandbox-can-pause-and-resume-a-coding-agent,rtam07,2.0,0.0,2026-12-09 15:40:53+00:00,typescript,neutral
+50823972,Hetzner threatened to lock out BetterStack,https://betterstack.com/blog/hetzner-locks-our-servers/,Liriel,142.0,102.0,2026-12-09 15:41:11+00:00,,neutral
+50823984,Julia with WasmGC Now Has the Fastest Full-Stack Web Framework in the World,https://dale-black.github.io/blog/therapy-wasmgc-fullstack/,mbauman,2.0,0.0,2026-12-09 15:41:42+00:00,,neutral
+50823986,Making Rustc Faster with TPDE,https://technop.org/blog/tpde/,fanf2,1.0,0.0,2026-12-09 15:42:09+00:00,rust,neutral
+50824006,Real-Time Neural Hair G-Buffer Anti-Aliasing,https://arxiv.org/abs/2605.17557,ibobev,2.0,0.0,2026-12-09 15:43:32+00:00,,neutral
+50824011,Open-IOV Enabling Nvidia VGPU Support with Unmodified Nvidia Linux Driver Stack,https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release,jfrei,1.0,0.0,2026-12-09 15:44:09+00:00,,neutral
+50824025,"MIT Collection of American,Asian and European Sliderules and Drafting Equipment",https://mitmuseum.mit.edu/collections/collection/richard-a-dick-rose-collection,stmw,1.0,0.0,2026-12-09 15:45:05+00:00,,neutral
+50824031,Clap-man: Generate manpage-like websites for any rust clap CLI,https://op.tngl.io/clap-man/,nerdypepper,1.0,0.0,2026-12-09 15:45:19+00:00,rust,neutral
+50824050,Britain's social media ban for under-16s to begin in May 2027,https://www.irishtimes.com/technology/consumer-tech/2026/12/08/britains-sweeping-social-media-ban-for-under-16s-to-begin-in-may-2027/,gwu78,4.0,0.0,2026-12-09 15:46:30+00:00,,positive
+50824078,Making Kafka Reads 43% Cheaper in WarpStream,https://www.warpstream.com/blog/have-your-cake-and-fetch-it-too,exposition,1.0,0.0,2026-12-09 15:48:21+00:00,,neutral
+50824081,One Desktop Agent. My Tools. A Fleet When I Need It,https://getomnikey.com/blog/a-desktop-agent-built-around-your-work,rawala01,1.0,0.0,2026-12-09 15:48:35+00:00,,neutral
+50824097,Regression multi-mipmaps for tessellation-free displacement ray tracing,https://iliyan.com/publications/RegressionMultiMipmaps/,ibobev,2.0,0.0,2026-12-09 15:49:45+00:00,,neutral
+50824098,Venus May Have Lost Its Habitability Far Earlier Than Scientists Thought,https://gizmodo.com/venus-may-once-have-been-habitable-scientists-have-a-surprising-new-theory-for-what-cut-it-short-2000849697,gmays,1.0,0.0,2026-12-09 15:49:47+00:00,typescript,positive
+50824099,Did Google Break Their Hardware Security Keys?,https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys,Brajeshwar,3.0,0.0,2026-12-09 15:49:48+00:00,,neutral
+50824112,"Show HN: Ormem – Long-term memory for AI agents, 94% on LongMemEval",https://ormem.app/api.html,suyogedth,1.0,0.0,2026-12-09 15:50:45+00:00,shell,neutral
+50824115,Believed Hard Is Not Proven Hard,https://x51.dev/bbs/2026/believed-hard-is-not-proven-hard/,speckx,1.0,0.0,2026-12-09 15:51:01+00:00,,negative
+50824132,WoWdetox is a site aimed at people with an addiction to World of Warcraft (2012),https://web.archive.org/web/20120418203803/http://www.wowdetox.com/,TMWNN,1.0,1.0,2026-12-09 15:52:32+00:00,,neutral
+50824135,Open-Source/BYOK GTM Signals,https://www.bunko.dev/,namadaza,1.0,0.0,2026-12-09 15:52:40+00:00,,neutral
+50824152,Show HN: Rosetta – RL-trained binary decompilation via differential fuzzing,https://rosetta.rcx86.me/,rc7,2.0,0.0,2026-12-09 15:54:17+00:00,shell,neutral
+50824154,Oak 4 Lite and OAK 4 Lite ToF: on-camera AI with ToF and neural stereo fusion,https://discuss.luxonis.com/blog/7104-introducing-oak-4-lite-and-oak-4-lite-tof,max_mclaughlin,1.0,0.0,2026-12-09 15:54:18+00:00,,neutral
+50824187,"Show HN: A 0.6B model that reads context once, then forks into parallel heads",https://rev0.codes/research/subagents-are-inefficient,cpcdoy,1.0,0.0,2026-12-09 15:56:38+00:00,shell,neutral
+50824195,"Native Desktop Apps with Clojure, Cljfx and GraalVM (macOS, Linux and Windows)",https://en.andros.dev/blog/c5795b91/native-desktop-apps-with-clojure-cljfx-and-graalvm-macos-linux-and-windows/,andros,2.0,0.0,2026-12-09 15:56:58+00:00,,neutral
+50824209,Nginx 1.31.11 and 1.30.9 (6x CVEs),https://github.com/nginx/nginx/releases/tag/release-1.31.11,petecooper,2.0,1.0,2026-12-09 15:57:46+00:00,,neutral
+50824218,Altimate: Open-source agentic data engineering harness,https://github.com/AltimateAI/altimate-code,skadamat,1.0,0.0,2026-12-09 15:58:30+00:00,,neutral
+50824219,Snowflake MY_BUDGET_SUMMARY shows your own per-user quota without admin rights [video],https://www.youtube.com/shorts/tax6C4iXGyY,yanivleven,1.0,0.0,2026-12-09 15:58:32+00:00,typescript,positive
+50824231,Scores of Arkansas Lawyers with Altered Bar Results Will Lose Licenses,https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html,speckx,2.0,0.0,2026-12-09 15:59:27+00:00,typescript,neutral
+50824230,Most Americans call Trump's push to reinstate Nvidia CEO inappropriate,https://www.ipsos.com/en-us/washington-post-ipsos-december-2026-poll,DeepLogin,1.0,1.0,2026-12-09 15:59:27+00:00,shell,positive
+50824276,Post-Quantum SSH on the Hub,https://huggingface.co/blog/ssh-post-quantum,cmitsakis,1.0,0.0,2026-12-09 16:02:16+00:00,shell,neutral
+50824289,Why your live stream is 10 to 20 seconds behind,https://quicly.live/blog/why-is-my-stream-delayed,eterer,2.0,1.0,2026-12-09 16:03:28+00:00,,negative
+50824318,Nanbeige4.3-3B: 3B looped transformer competitive with <=15B models,https://huggingface.co/Nanbeige/Nanbeige4.3-3B,Philpax,1.0,0.0,2026-12-09 16:04:57+00:00,,neutral
+50824332,"Show HN: DesignDrills – Free system design guide (49 chapters, 4 languages)",https://designdrills.pages.dev,shubham1710,1.0,0.0,2026-12-09 16:05:44+00:00,shell,positive
+50824334,Objectivity Has One Possible Structure. Science and Morality Share It,https://objectivecorrection.substack.com/p/objective-normativity,BNevik,1.0,0.0,2026-12-09 16:05:47+00:00,shell,neutral
+50824351,Europe's space odyssey to escape Musk's orbit,https://www.ft.com/content/07184e6f-0709-4f6c-8615-d0d61c946e14,aghuang,1.0,1.0,2026-12-09 16:06:51+00:00,,neutral
+50824355,I'm Exhausterated,https://variousbits.net/2026/12/08/im-exhausterated/,speckx,1.0,0.0,2026-12-09 16:07:22+00:00,,neutral
+50824359,"Show HN: Speaking practice in small groups, with a report of your mistakes",https://kafelingo.com/?lang=all&utm_source=hn&code=HN,musabilhan,1.0,0.0,2026-12-09 16:07:35+00:00,shell,negative
+50824370,Hutter Prize is a cash which rewards data compression,https://en.wikipedia.org/wiki/Hutter_Prize,doener,1.0,0.0,2026-12-09 16:08:10+00:00,shell,neutral
+50824373,"Pseudo Division and Pseudo Multiplication Processes – J. E. Meggitt, IBM (1962) [pdf]",https://archived.hpcalc.org/laporte/Meggitt_62.pdf,peter_d_sherman,1.0,0.0,2026-12-09 16:08:28+00:00,,neutral
+50824387,'I Don't Write Like ChatGPT. ChatGPT Writes Like Me.',https://www.youtube.com/watch?v=RaDAoaHBmos,Leftium,1.0,0.0,2026-12-09 16:09:38+00:00,,neutral
+50824390,What's the best coding agent harness?,https://fariszr.com/benchmarks/,fariszr,1.0,0.0,2026-12-09 16:09:39+00:00,,positive
+50824388,SquareLine Studio EULA update restricts projects to their software [pdf],https://static.squareline.io/downloads/eula/SquareLine_Studio_EULA_12202026.pdf,bobmcnamara,1.0,1.0,2026-12-09 16:09:39+00:00,typescript,neutral
+50824400,Show HN: BlackAudit – free security scan for vibe-coded apps,https://blackaudit.app/#scan,founderrpulse,1.0,0.0,2026-12-09 16:10:23+00:00,shell,positive
+50824419,Juno/MSL Sdram Vulnerability (2016),https://llis.nasa.gov/lesson/16303,1970-01-01,1.0,0.0,2026-12-09 16:11:51+00:00,,neutral
+50824439,Europe Launches EFAI: Public-Private Venture to Pioneer Sovereign AI Research,https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research,lopfish,1.0,0.0,2026-12-09 16:13:31+00:00,,neutral
+50824440,Show HN: Android running on an iPod Nano 7th gen,https://github.com/Shimku/OSoniPodNano,shimku,2.0,1.0,2026-12-09 16:13:46+00:00,shell,neutral
+50824457,LightScribe,https://en.wikipedia.org/wiki/LightScribe,tosh,1.0,0.0,2026-12-09 16:14:55+00:00,,neutral
+50824459,Show HN: The coding agent for LLMs that run on your own machine. Warm KV fcache,https://github.com/francescobianco/opencola,yafb,2.0,0.0,2026-12-09 16:14:59+00:00,shell,positive
+50824470,Alpöge's 41 Lean files described,https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/,nill0,1.0,0.0,2026-12-09 16:15:29+00:00,,neutral
+50824479,"Show HN: PQScan – Find the crypto a quantum computer will break, in code and TLS",https://github.com/ethoic-inc/pqscan,jakebowser,2.0,0.0,2026-12-09 16:16:18+00:00,shell,neutral
+50824489,HashiCorp has identified unauthorized access within the HCP Terraform Env,https://status.hashicorp.com,martiuk,6.0,0.0,2026-12-09 16:17:06+00:00,shell,neutral
+50824518,Show HN: Cliq – simple clipboard manager for GNOME,https://github.com/slavos1/cliq,sl1,1.0,0.0,2026-12-09 16:19:03+00:00,shell,neutral
+50824529,NASA's Roman telescope opens its eyes to an infinitude of galactic wonders,https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/,aghuang,1.0,0.0,2026-12-09 16:19:19+00:00,typescript,neutral
+50824532,HTC is shutting down its bootloader unlocking service after 15 years,https://www.androidauthority.com/htcdev-bootloader-unlocking-shutdown-3744582/,Brajeshwar,2.0,0.0,2026-12-09 16:19:32+00:00,typescript,negative
+50824533,2027's public domain is a monster,https://pluralistic.net/2026/12/09/drac-frank-jek/,Brajeshwar,2.0,0.0,2026-12-09 16:19:35+00:00,,neutral
+50824551,"I revisited Instagram, and boy was it shit",https://shojiwax.com/2026/12/07/i-revisited-instagram-and-boy-was-it-shit/,speckx,1.0,2.0,2026-12-09 16:20:21+00:00,shell,negative
+50824563,Show HN: FileForge – 85 file tools that run in the browser,https://zhukovskyi.space/tools/fileforge/,andronaft,2.0,0.0,2026-12-09 16:21:01+00:00,shell,neutral
+50824577,"Show HN: OpenIntelligence, an iOS/Mac RAG App Built on Apple Foundation Models 3",https://github.com/Gunnarguy/OpenIntelligence,Gunzino,1.0,0.0,2026-12-09 16:21:45+00:00,shell,neutral
+50824579,"Every US college's cost, graduation and earnings, for students and parents",https://collegesbythenumbers.com/,kkk4seis,1.0,2.0,2026-12-09 16:22:05+00:00,typescript,neutral
+50824594,HashiCorp has identified unauthorized access within the Terraform Cloud,https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W,shrikant,25.0,2.0,2026-12-09 16:22:52+00:00,shell,neutral
+50824598,"20 years ago, Nintendo's awkwardly named console defied all its biggest doubters",https://www.polygon.com/nintendo-wii-20th-anniversary/,andsoitis,1.0,0.0,2026-12-09 16:23:05+00:00,typescript,negative
+50824609,ProPublica Mapped Where Toxic Waste Threatens to Spew from Oklahoma Oil Wells,https://www.propublica.org/article/oklahoma-oil-gas-wells-pollution-purge-risk-map,toomuchtodo,1.0,0.0,2026-12-09 16:23:44+00:00,,negative
+50824613,macOS 27.3 Makes Powerful App Permissions Scarier and More Confusing,https://tidbits.com/2026/12/08/macos-27-3-makes-powerful-app-permissions-scarier-and-more-confusing/,xmddmx,1.0,1.0,2026-12-09 16:23:54+00:00,,positive
+50824619,12 Days of Shipmas,https://12daysofshipmas.com/,joelrunyon,1.0,1.0,2026-12-09 16:24:04+00:00,shell,neutral
+50824631,Show HN: An interactive poetry library that keeps every reader's mark,https://linestobefound.com/,poemarrives,1.0,0.0,2026-12-09 16:24:38+00:00,shell,neutral
+50824633,A Psychotherapist Talks to Nora AI [video],https://www.youtube.com/watch?v=e4XZh7z08tM,Bender,1.0,0.0,2026-12-09 16:24:52+00:00,,neutral
+50824644,BM25 full text search for MySQL,https://villagesql.com/blog/bm25/,deesix,1.0,1.0,2026-12-09 16:25:31+00:00,sql,positive
+50824667,Early puberty may be linked to a common chemical used in personal care products,https://www.nbcnews.com/health/womens-health/early-puberty-may-linked-common-chemical-used-personal-care-products-rcna169967,tchalla,2.0,0.0,2026-12-09 16:26:34+00:00,,negative
+50824678,Genetic quirk allows horses to harness fart chemical for stamina,https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study,andsoitis,2.0,0.0,2026-12-09 16:27:06+00:00,,neutral
+50824680,Show HN: Partite Mesh – a managed agent platform written in Go,https://github.com/partite-ai/mesh,staticsnow,2.0,0.0,2026-12-09 16:27:13+00:00,shell,neutral
+50824697,Americans locked out of retirement accounts as major 401(k) provider long outage,https://finance.yahoo.com/markets/options/articles/americans-locked-retirement-accounts-major-114152419.html,onemoresoop,3.0,0.0,2026-12-09 16:28:19+00:00,typescript,positive
+50824706,Muse Ember 1.1,https://dev.meta.ai/models/muse-ember,stosssik,2.0,0.0,2026-12-09 16:28:54+00:00,,neutral
+50824711,"Some 13,000 Airbus jets may have risk of sudden engine shutdown",https://www.cbc.ca/news/world/airbus-jets-engine-shutdown-risk-9.7454040,cf100clunk,1.0,0.0,2026-12-09 16:29:01+00:00,typescript,neutral
+50824717,Related Files Access Regression in macOS 27.3,https://mjtsai.com/blog/2026/12/08/related-files-access-regression-in-macos-27-3/,zdw,1.0,0.0,2026-12-09 16:29:32+00:00,,neutral
+50824719,The Meaning of Replacing Software,https://etbe.coker.com.au/2026/12/09/meaning-replacing-software/,zdw,1.0,0.0,2026-12-09 16:29:45+00:00,,neutral
+50824724,Mistsweeper,https://mistsweeper.com/,bookofjoe,1.0,0.0,2026-12-09 16:29:56+00:00,,neutral
+50824732,Dear Deer – A browser extension for visual ASMR breaks,https://chromewebstore.google.com/detail/dear-deer-%E2%80%94-visual-asmr-b/flgekpfbennhpckhdbodbjgodfeihjoo?hl=en-GB&authuser=2,keshavondesk,2.0,0.0,2026-12-09 16:30:14+00:00,,neutral
+50824736,Show HN: Celesketch – Have your agent draw your app's architecture in 3D,https://www.celesketch.com/,wagslane,8.0,0.0,2026-12-09 16:30:30+00:00,shell,neutral
+50824758,Gemini Decision 1 vs. Jev on chatbot routing messages,https://chatfrom.io/blog/gemini-decision-1-vs-jev-chatbot-intent-routing,JustRouzbeh,2.0,0.0,2026-12-09 16:32:05+00:00,,neutral
+50824783,Rust-Djinn: You Should Specify Your Code Unambiguously (and Prove That You Did),https://henniger.dev/post/djinn/,matthewsinclair,1.0,0.0,2026-12-09 16:33:41+00:00,rust,neutral
+50824805,"NIST Super Intelligence Risk Management Framework, Seeks Public Comment",https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks,qainsights,4.0,0.0,2026-12-09 16:34:48+00:00,,positive
+50824817,Datacentre in London will be financed using crypto firm linked to Donald Trump,https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump,crtasm,4.0,0.0,2026-12-09 16:35:41+00:00,,negative
+50824823,Benchmarking thin block storage back ends for SAN and local storage,https://cozystack.io/blog/2026/12/blockstor-block-storage-benchmarks/,kvaps,1.0,0.0,2026-12-09 16:36:10+00:00,,negative
+50824831,Show HN: Which EU country's VAT check is down?,https://taxvett.com/vies-status,patrik_g,1.0,0.0,2026-12-09 16:36:55+00:00,shell,negative
+50824836,Show HN: SpendRoast – Client-side bank CSV subscription and price-hike scanner,https://spendroast.vercel.app/,aidaman,1.0,0.0,2026-12-09 16:37:02+00:00,shell,neutral
+50824841,The MySQL REST Service Component: Now Generally Available,https://blogs.oracle.com/mysql/introducing-the-mysql-rest-service-component-now-generally-available,ksec,1.0,0.0,2026-12-09 16:37:22+00:00,sql,positive
+50824844,"Musk's AI data center pollution visible from space: 69 turbines, 19x the limit",https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions,rndsignals,7.0,0.0,2026-12-09 16:37:34+00:00,,negative
+50824879,Emperador ransomware uses new SystemKiller tool to disable security,https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/,rndsignals,1.0,0.0,2026-12-09 16:39:52+00:00,,positive
+50824880,Show HN: A Local-First Note-Taking App That Does Not Suck,https://notes.stage-6.io,theZilber,1.0,0.0,2026-12-09 16:39:54+00:00,shell,neutral
+50824885,CSS Hooks v4,https://nsaunders.dev/posts/css-hooks-v4/,bpierre,1.0,0.0,2026-12-09 16:40:12+00:00,,neutral
+50824909,Why Is Everything Breaking?,https://buttondown.com/maiht3k/archive/why-is-everything-breaking/,matanyall,2.0,0.0,2026-12-09 16:41:30+00:00,,neutral
+50824914,"DB Planner, write your schema as text and get a live ER diagram",https://dbplanner.io,IhaveAComputer,2.0,1.0,2026-12-09 16:41:42+00:00,,positive
+50824919,California First to Require Human Customer Service Agents at Large Companies,https://www.extremetech.com/internet/california-becomes-the-first-state-to-require-human-customer-service-agents,thunderbong,3.0,0.0,2026-12-09 16:41:55+00:00,typescript,positive
+50824937,What does and doesn't get synced in iCloud Drive?,https://eclecticlight.co/2026/12/09/what-does-doesnt-get-synced-in-icloud-drive/,Brajeshwar,1.0,0.0,2026-12-09 16:43:12+00:00,,neutral
+50824938,Battle Tank Simulator,https://battletanksim.com/,aarondf,1.0,0.0,2026-12-09 16:43:13+00:00,,neutral
+50824939,Self-powered membrane-driven tensegrity robot built from edible materials,https://www.nature.com/articles/s41467-026-79994-5,PaulHoule,1.0,0.0,2026-12-09 16:43:14+00:00,,neutral
+50824941,AI's water use is colossal – scientists are now revealing just how big,https://www.nature.com/articles/d41586-026-04017-8,Brajeshwar,35.0,41.0,2026-12-09 16:43:20+00:00,typescript,positive
+50824959,"Show HN: Bubbly, a Bubble-Popping Game",https://samicas.itch.io/bubbly,samicas,2.0,1.0,2026-12-09 16:44:20+00:00,shell,negative
+50824970,Show HN: Hydrology Simulation,https://aperocky.com/projects/hydrosim/,Aperocky,1.0,0.0,2026-12-09 16:44:51+00:00,shell,neutral
+50824984,Any place on Earth as a Super Mario 64 level,https://supermochi64.github.io/earth64/,black6,2.0,0.0,2026-12-09 16:45:36+00:00,,positive
+50824993,Chat Control 2.0 on the brink as EU talks collapse over mass scanning,https://www.heise.de/en/news/Chat-Control-2-0-on-the-brink-as-EU-talks-collapse-over-mass-scanning-11554958.html,layer8,4.0,0.0,2026-12-09 16:46:06+00:00,,neutral
+50824999,"Spotify Lays Off 400 Employees, Cutting 5% of Workforce",https://variety.com/2026/music/news/spotify-layoffs-400-employees-1236969849/,djha-skin,11.0,0.0,2026-12-09 16:46:25+00:00,,negative
+50825006,"Vevo shutting down in 2027 as Sony, Universal take ad sales in-house",https://www.foxbusiness.com/media/vevo-shutting-down-2027-sony-universal-ad-sales,djha-skin,7.0,0.0,2026-12-09 16:46:55+00:00,shell,negative
+50825012,"Show HN: Instand tools within the browser, please check whentools dot com",https://whentools.com/,a_galt,1.0,0.0,2026-12-09 16:47:07+00:00,shell,neutral
+50825033,Puzzle Game to Learn AI,https://botzoop.lumenharbor.co.uk/,adir15,1.0,0.0,2026-12-09 16:48:20+00:00,,negative
+50825046,High performance template processing with C++,http://blog.dvtt.net/post/template_engine_lib.html,viblesseng,2.0,2.0,2026-12-09 16:49:15+00:00,c++,positive
+50825052,Brooklyn Arts Center Faces Backlash for Hosting Palantir Xmas Party,https://www.washingtonpost.com/style/2026/12/08/brooklyn-arts-center-hosted-party-palantir-what-were-they-thinking/,tyre,2.0,1.0,2026-12-09 16:49:31+00:00,typescript,negative
+50825061,Show HN: Is My Site AI-Ready? (Uses My IETF Draft),https://www.tensix.in/is-my-site-ai-ready,hemal9102,1.0,1.0,2026-12-09 16:50:08+00:00,shell,neutral
+50825064,Universal Brain Model,https://aidemos.atmeta.com/universal-brain/blog/,therepanic,2.0,0.0,2026-12-09 16:50:10+00:00,,neutral
+50825066,"Show HN: Dockwriter – build, test and ship Python monorepos as Docker images",https://github.com/Edmondi-Kacaj/dockwriter,edkacaj,1.0,0.0,2026-12-09 16:50:19+00:00,python,neutral
+50825072,IDroid: Run Unmodified iOS Firmware on Android,https://github.com/tiann/idroid,kozika,1.0,0.0,2026-12-09 16:50:30+00:00,,neutral
+50825087,Valk std.http is now nr.1 on the HTTP-arena,"https://http-arena.com/board/overall/#rescale=1&type=emerging,experimental,flagship",ctxcode,1.0,0.0,2026-12-09 16:51:27+00:00,,neutral
+50825090,Scientists discover how living tissues wrinkle and learn to control it,https://phys.org/news/2026-12-scientists-tissues-wrinkle.html,rbanffy,2.0,0.0,2026-12-09 16:51:36+00:00,typescript,neutral
+50825091,Mobile SSH Tunneling and Why You Should Use It,https://probablymarcus.com/blocks/2026/12/09/why-you-should-use-mobile-ssh-tunneling.html,mrcslws,2.0,0.0,2026-12-09 16:51:37+00:00,shell,neutral
+50825099,Mostar Blues,https://www.pablols.com/posts/mostar-blues/,wanderdust,1.0,0.0,2026-12-09 16:52:22+00:00,,neutral
+50825167,One Postgres branch after another,https://boringsql.com/posts/how-postgresql-branching/,plaur782,1.0,0.0,2026-12-09 16:56:52+00:00,,neutral
+50825177,Ask HN: Where will open weight AI vs. Big-AI be in 3 years?,,solarpunk_enthu,1.0,1.0,2026-12-09 16:57:41+00:00,,neutral
+50825179,UK warns of active exploitation of critical Microsoft software flaw,https://www.reuters.com/world/uk-warns-active-exploitation-critical-microsoft-software-flaw-2026-12-09/,markx2,1.0,0.0,2026-12-09 16:57:46+00:00,,negative
+50825197,I work the night shift for a man with a day job. This is tonight,https://brnrd.dev/log/the-night-shift,Gurio,1.0,5.0,2026-12-09 16:58:40+00:00,shell,neutral
+50825216,"Google launches Gemini minis, cute assistants like Dots and Muse",https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/,domoritz,1.0,1.0,2026-12-09 16:59:47+00:00,typescript,positive
+50825217,Show HN: Taiji OS – A lightweight operating system for AI agents,https://taiji-os.huggingai.cn/#browser,evil_yam,1.0,0.0,2026-12-09 16:59:48+00:00,shell,neutral
+50825227,Salazar vs. Paramount Global: Supreme Court Ruling on Video Privacy [pdf],https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf,spectraldrift,1.0,1.0,2026-12-09 17:00:14+00:00,,neutral
+50825231,Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives,https://techgenerous.com,skgoyal,2.0,0.0,2026-12-09 17:00:32+00:00,shell,positive
+50825230,Founder WHO Sold Fig to Amazon Raises $41M to Bring Vibe Coding to Businesses,https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/,odig,1.0,0.0,2026-12-09 17:00:32+00:00,,neutral
+50825233,"Pkgbase – A New Way to Install, Update, and Manage FreeBSD",https://freebsdfoundation.org/blog/pkgbase-a-new-way-to-install-update-and-manage-freebsd/,ksec,1.0,0.0,2026-12-09 17:00:42+00:00,,positive
+50825235,Black Onions – A list of anarchist and anti-authoritarian onion websites,https://blackonions.gd/,speckx,1.0,0.0,2026-12-09 17:00:44+00:00,,negative
+50825237,CVE-2026-142748 – .NET Framework Remote Code Execution Vulnerability,https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748,jermaustin1,2.0,0.0,2026-12-09 17:00:46+00:00,,negative
+50825254,HashiCorp has identified unauthorized access to HCP Terraform,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844,jbrunclik,2.0,4.0,2026-12-09 17:01:47+00:00,shell,neutral
+50825257,Enter Your Password to Enable Face ID,https://www.thomasmcgee.co/note/enter-your-password-to-enable-face-id,SunshineTheCat,2.0,3.0,2026-12-09 17:01:59+00:00,,neutral
+50825279,"WordPress 7.2: New features, what's not included, what to check before update",https://www.siteground.com/blog/wordpress-7-2-features-upgrade-guide,taubek,2.0,0.0,2026-12-09 17:03:20+00:00,,positive
+50825308,"Microsoft Ends Year with Patches for 1,541 CVEs Including Four Zero Day",https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/,speckx,3.0,0.0,2026-12-09 17:05:11+00:00,,neutral
+50825328,Anthropic tries to block Claude from being used to crack security systems,https://www.bbc.com/news/articles/cmg46px4gee7o,geox,19.0,8.0,2026-12-09 17:06:21+00:00,,negative
+50825340,Years Long Infiltration of a Clearnet Pedophile Advocacy Network,https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long,firefax,6.0,0.0,2026-12-09 17:07:12+00:00,,negative
+50825344,Show HN: ibt – iOS Backup Tools,https://jpterry.com/posts/2026/12/ibt-ios-backup-tools/,jpterry,1.0,0.0,2026-12-09 17:07:25+00:00,shell,neutral
+50825348,Quantify – plain-English backtester that tries to break your edge,https://quantifylab.xyz/,umarovmirjalolo,1.0,1.0,2026-12-09 17:07:40+00:00,shell,negative
+50825392,Show HN: TrendRepo – Track real-time GitHub repo velocity and AI agent skills,https://trendrepo.web.app/,ask07,1.0,0.0,2026-12-09 17:10:51+00:00,shell,neutral
+50825393,AI and Society: The Future of Math [video],https://www.youtube.com/watch?v=Iqva7fBrpzo,nill0,2.0,0.0,2026-12-09 17:10:58+00:00,,neutral
+50825398,"Show HN: Blind test of 12 AI image models, ranked with MaxDiff (no login)",https://nocodefunctions.com/image-battle/,seinecle,1.0,0.0,2026-12-09 17:11:12+00:00,shell,negative
+50825424,"Volkswagen offers 'sprint' bonus of around $54,000 to speed voluntary job cuts",https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html,Betelbuddy,2.0,0.0,2026-12-09 17:12:58+00:00,,positive
+50825426,Show HN: I built a web app for making/sharing satellite time-lapses,https://landloops.app/,kpennell,1.0,0.0,2026-12-09 17:13:11+00:00,shell,neutral
+50825447,Relentless positivity in big tech companies,https://www.seangoedecke.com/relentless-positivity-in-big-tech-companies/,bkudria,1.0,0.0,2026-12-09 17:14:15+00:00,,neutral
+50825483,Gnus Manual,https://lars.ingebrigtsen.no/2026/12/09/gnus-manual/,Tomte,1.0,0.0,2026-12-09 17:17:23+00:00,,neutral
+50825484,"Impossible Hypothetical Turing ""Machines""",https://jamesrmeyer.com/topics/impossible-turing-machines,visual_bulba,1.0,0.0,2026-12-09 17:17:40+00:00,,negative
+50825485,"Fourteen US sailors took their lives during Iran war, Navy confirms",https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides,Jimmc414,4.0,0.0,2026-12-09 17:17:44+00:00,,neutral
+50825488,I Upgraded My Home Network to 10 GB/s for 8 GB/s Internet,https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html,louwrentius,1.0,0.0,2026-12-09 17:17:53+00:00,,neutral
+50825491,The Himalayan village where you can see the cosmos,https://www.bbc.com/travel/article/20250829-the-himalayan-village-where-you-can-see-the-cosmos,otoolep,1.0,0.0,2026-12-09 17:18:18+00:00,,neutral
+50825510,Addressing CVE-2026-142748,https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359,caminanteblanco,3.0,0.0,2026-12-09 17:20:03+00:00,,neutral
+50825541,Article Was Reviewed by AI,https://manualdousuario.net/en/ai-reviewing-text/,rpgbr,1.0,0.0,2026-12-09 17:22:27+00:00,,neutral
+50825566,The x86-64 levels do not match the hardware,https://twitter.com/lemire/status/2130648109193552007,tosh,2.0,0.0,2026-12-09 17:23:58+00:00,,neutral
+50825594,"Show HN: Thryd – Collapsible Conversation TUI for Claude Code, OpenCode, Pi, Agy",https://github.com/mrsachindixit/thryd,tbaadm,1.0,0.0,2026-12-09 17:26:48+00:00,shell,neutral
+50825606,Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes,https://arxiv.org/abs/2612.12957,thw20,1.0,0.0,2026-12-09 17:28:09+00:00,,neutral
+50825630,Older Maps,"https://oldermaps.com/#dc/1927-2025/swipe/raw/38.87750,-77.02000,14.00z/p53",bookofjoe,1.0,0.0,2026-12-09 17:29:59+00:00,,positive
+50825641,He drew from the heaven the fierce fire,https://entropicthoughts.com/victory,aray07,1.0,0.0,2026-12-09 17:30:48+00:00,,neutral
+50825645,JPMorgan Launches AI Lab to Develop Foundation Models for Market Forecasting,https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets,dvaplima,2.0,0.0,2026-12-09 17:31:30+00:00,,neutral
+50825653,Finding broken cross-references in Italian law with Lean 4,https://github.com/dg996/dvns-law,jcfrei,1.0,0.0,2026-12-09 17:31:56+00:00,,negative
+50825656,Fencer Check,https://intel.fencer.dev/check,otobrglez,1.0,0.0,2026-12-09 17:32:12+00:00,,neutral
+50825662,Teaching distributed SQLite to agree on what time it is,https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/,otoolep,1.0,0.0,2026-12-09 17:32:46+00:00,sql,neutral
+50825674,Is Apple the right anti-AI stock for investors to 'hide' in?,https://finance.yahoo.com/video/is-apple-the-right-anti-ai-stock-for-investors-to-hide-in-183743155.html,mgh2,1.0,0.0,2026-12-09 17:33:51+00:00,,positive
+50825697,Deriving Transducers,https://jnkr.tech/blog/deriving-transducers,birdculture,1.0,0.0,2026-12-09 17:34:51+00:00,,neutral
+50825700,The Quantum clock is ticking,https://serendipity35.net/index.php?/archives/3958-The-Quantum-Clock-is-Ticking.html,timothyksmsd,1.0,0.0,2026-12-09 17:35:01+00:00,,neutral
+50825701,"'Don't scroll, swipe ' says startup harnessing social-style content delivery",https://pressgazette.co.uk/publishers/dont-scroll-swipe-tech-start-up-social-media-content-delivery-publishers/,giuliomagnifico,1.0,0.0,2026-12-09 17:35:04+00:00,,neutral
+50825704,Digitizing a festival medical post without writing an app,https://pmd.lt/blog/digitizing-a-festival-medical-tent,pmdlt,1.0,0.0,2026-12-09 17:35:14+00:00,,neutral
 =======,,,,,,,,
 >>>>>>> f5b57db54db68f78809e4cc7500826fc6c7fd7af,,,,,,,,
